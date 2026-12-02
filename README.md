@@ -1573,16 +1573,16 @@ A dedicated zero-dependency terminal companion to search 500+ apps, inspect meta
 
 | App | Developer | Version | Released | APK | Upstream |
 |:---|:---|:---|:---|:---|:---|
-| ⚡ **mywork** | z2846852 | `v0.2.419` | 2026-12-01 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/mywork-v0.2.419) | [Upstream](https://github.com/z2846852/mywork/releases) |
-| ⚡ **Quve** | nanbeimerco | `v1.10.1` | 2026-12-01 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/quve-v1.10.1) | [Upstream](https://github.com/nanbeimerco/Quve/releases) |
-| ⚡ **Bloo** | ServerReset | `build-4518` | 2026-12-01 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/bloo-build-4518) | [Upstream](https://github.com/ServerReset/Bloo/releases) |
-| ⚡ **WG Tunnel** | wgtunnel | `5.10.0` | 2026-12-01 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/wg-tunnel-5.10.0) | [Upstream](https://github.com/wgtunnel/wgtunnel/releases) |
-| ⚡ **android** | wgtunnel | `5.10.0` | 2026-12-01 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/android-5.10.0) | [Upstream](https://github.com/wgtunnel/android/releases) |
-| ⚡ **Aharou** | 520huxiangli | `v2.81.0` | 2026-12-01 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/aharou-v2.81.0) | [Upstream](https://github.com/520huxiangli/Aharou/releases) |
-| ⚡ **VantaCode-Desktop** | Hye-steam | `v5.9.15` | 2026-12-01 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/vantacode-desktop-v5.9.15) | [Upstream](https://github.com/Hye-steam/VantaCode-Desktop/releases) |
-| ⚡ **live-subtitle** | steve19860004 | `build-26` | 2026-12-01 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/live-subtitle-build-26) | [Upstream](https://github.com/steve19860004/live-subtitle/releases) |
-| ⚡ **shiroikuma-jiyusagyoban** | ShiroiKuma0 | `1.0.0+2026-11-26.20-07.g734d4dbe+031` | 2026-12-01 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/shiroikuma-jiyusagyoban-1.0.0-2026-11-26.20-07.g734d4dbe-031) | [Upstream](https://github.com/ShiroiKuma0/shiroikuma-jiyusagyoban/releases) |
-| ⚡ **Shuttle** | jawsh207 | `v0.2.7` | 2026-12-01 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/shuttle-v0.2.7) | [Upstream](https://github.com/jawsh207/Shuttle/releases) |
+| ⚡ **SIP2IM** | copypasteltd | `v0.1.0` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/sip2im-v0.1.0) | [Upstream](https://github.com/copypasteltd/SIP2IM/releases) |
+| ⚡ **AnyShot** | matheeshaera-beep | `v3.7.2` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/anyshot-v3.7.2) | [Upstream](https://github.com/matheeshaera-beep/AnyShot/releases) |
+| ⚡ **RocoEQ** | RocoPlayer | `v0.1.0` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/rocoeq-v0.1.0) | [Upstream](https://github.com/RocoPlayer/RocoEQ/releases) |
+| ⚡ **Liubai** | nlhaiuy | `v1.0.109` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/liubai-v1.0.109) | [Upstream](https://github.com/nlhaiuy/Liubai/releases) |
+| ⚡ **Android-Virtual-Gamepad** | vumaquan | `v2.7.0` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/android-virtual-gamepad-v2.7.0) | [Upstream](https://github.com/vumaquan/Android-Virtual-Gamepad/releases) |
+| ⚡ **GhostPad** | Foxnet-Lab | `v3.1` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/ghostpad-v3.1) | [Upstream](https://github.com/Foxnet-Lab/GhostPad/releases) |
+| ⚡ **SysReadout-Monitor** | AndSni | `v0.2.0` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/sysreadout-monitor-v0.2.0) | [Upstream](https://github.com/AndSni/SysReadout-Monitor/releases) |
+| ⚡ **NukeColoros** | Aashu731 | `1.2` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/nukecoloros-1.2) | [Upstream](https://github.com/Aashu731/NukeColoros/releases) |
+| ⚡ **Bug-Passport** | Mohit007Jahan | `v1.0.0` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/bug-passport-v1.0.0) | [Upstream](https://github.com/Mohit007Jahan/Bug-Passport/releases) |
+| ⚡ **ShizuTalk** | yogevx | `v0.3.0` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/shizutalk-v0.3.0) | [Upstream](https://github.com/yogevx/ShizuTalk/releases) |
 
 </details>
 <!-- RECENT-UPDATES-END -->
