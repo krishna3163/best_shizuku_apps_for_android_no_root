@@ -1602,16 +1602,16 @@ A dedicated zero-dependency terminal companion to search 500+ apps, inspect meta
 
 | App | Developer | Version | Released | APK | Upstream |
 |:---|:---|:---|:---|:---|:---|
-| ⚡ **SIP2IM** | copypasteltd | `v0.1.0` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/sip2im-v0.1.0) | [Upstream](https://github.com/copypasteltd/SIP2IM/releases) |
-| ⚡ **AnyShot** | matheeshaera-beep | `v3.7.2` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/anyshot-v3.7.2) | [Upstream](https://github.com/matheeshaera-beep/AnyShot/releases) |
-| ⚡ **RocoEQ** | RocoPlayer | `v0.1.0` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/rocoeq-v0.1.0) | [Upstream](https://github.com/RocoPlayer/RocoEQ/releases) |
-| ⚡ **Liubai** | nlhaiuy | `v1.0.109` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/liubai-v1.0.109) | [Upstream](https://github.com/nlhaiuy/Liubai/releases) |
-| ⚡ **Android-Virtual-Gamepad** | vumaquan | `v2.7.0` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/android-virtual-gamepad-v2.7.0) | [Upstream](https://github.com/vumaquan/Android-Virtual-Gamepad/releases) |
-| ⚡ **GhostPad** | Foxnet-Lab | `v3.1` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/ghostpad-v3.1) | [Upstream](https://github.com/Foxnet-Lab/GhostPad/releases) |
-| ⚡ **SysReadout-Monitor** | AndSni | `v0.2.0` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/sysreadout-monitor-v0.2.0) | [Upstream](https://github.com/AndSni/SysReadout-Monitor/releases) |
-| ⚡ **NukeColoros** | Aashu731 | `1.2` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/nukecoloros-1.2) | [Upstream](https://github.com/Aashu731/NukeColoros/releases) |
-| ⚡ **Bug-Passport** | Mohit007Jahan | `v1.0.0` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/bug-passport-v1.0.0) | [Upstream](https://github.com/Mohit007Jahan/Bug-Passport/releases) |
-| ⚡ **ShizuTalk** | yogevx | `v0.3.0` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/shizutalk-v0.3.0) | [Upstream](https://github.com/yogevx/ShizuTalk/releases) |
+| ⚡ **ns125la-carwith** | zs1211 | `v0.3.11` | 2026-12-03 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/ns125la-carwith-v0.3.11) | [Upstream](https://github.com/zs1211/ns125la-carwith/releases) |
+| ⚡ **March7thAssistant-Android** | whr0115 | `v2026.12.2-android-cloud.5` | 2026-12-03 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/march7thassistant-android-v2026.12.2-android-cloud.5) | [Upstream](https://github.com/whr0115/March7thAssistant-Android/releases) |
+| ⚡ **MotoScreen** | super-band | `v1.0.17` | 2026-12-03 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/motoscreen-v1.0.17) | [Upstream](https://github.com/super-band/MotoScreen/releases) |
+| ⚡ **Vertex-android-ai-agent** | ethan71950701 | `build-1914-328b755` | 2026-12-03 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/vertex-android-ai-agent-build-1914-328b755) | [Upstream](https://github.com/ethan71950701/Vertex-android-ai-agent/releases) |
+| ⚡ **pulse-agent** | uiwcvb | `v4.0.60` | 2026-12-03 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/pulse-agent-v4.0.60) | [Upstream](https://github.com/uiwcvb/pulse-agent/releases) |
+| ⚡ **MAA_Punish** | overflow65537 | `v3.13.2` | 2026-12-03 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/maa-punish-v3.13.2) | [Upstream](https://github.com/overflow65537/MAA_Punish/releases) |
+| ⚡ **crash-diagnoser** | Ali-awwww | `v1.0.6` | 2026-12-03 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/crash-diagnoser-v1.0.6) | [Upstream](https://github.com/Ali-awwww/crash-diagnoser/releases) |
+| ⚡ **exteragram-plugin-scanner** | BadPrivacyclub | `v1.0.1` | 2026-12-03 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/exteragram-plugin-scanner-v1.0.1) | [Upstream](https://github.com/BadPrivacyclub/exteragram-plugin-scanner/releases) |
+| ⚡ **vivo-netmode** | Gamchikot | `v2.0.1` | 2026-12-03 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/vivo-netmode-v2.0.1) | [Upstream](https://github.com/Gamchikot/vivo-netmode/releases) |
+| ⚡ **qwen-android** | Yhoanes | `v0.29.2-r2` | 2026-12-03 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/qwen-android-v0.29.2-r2) | [Upstream](https://github.com/Yhoanes/qwen-android/releases) |
 
 </details>
 <!-- RECENT-UPDATES-END -->
