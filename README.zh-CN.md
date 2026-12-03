@@ -224,10 +224,20 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 
 | 应用名称 | 功能介绍与 Shizuku 用例 | 开源许可 | 相关链接 |
 |:---|:---|:---|:---|
-| **[Bug-Passport](https://github.com/Mohit007Jahan/Bug-Passport)** | 与 Shizuku 兼容的 Android 工具。 | MIT | [GitHub 源码](https://github.com/Mohit007Jahan/Bug-Passport) • [下载发布](https://github.com/Mohit007Jahan/Bug-Passport/releases) |
+| **[PerfCat-OSS](https://github.com/system32crowdstrikewin11/PerfCat-OSS)** | 一款适用于 Android 的性能监控和调优工具套件，可在大多数设备上与 Basic、Wireless ADB、Shizuku 和 Root 配合使用，并为受支持的芯片组提供额外的硬件功能。 | See project | [GitHub 源码](https://github.com/system32crowdstrikewin11/PerfCat-OSS) • [下载发布](https://github.com/system32crowdstrikewin11/PerfCat-OSS/releases) |
+| **[screen_resolution_helper](https://github.com/j796160836/screen_resolution_helper)** | 屏幕分辨率助手是一款安卓实用工具，用于调整屏幕密度（DPI），以改变界面元素的大小以及屏幕上可容纳的内容量。 | MIT | [GitHub 源码](https://github.com/j796160836/screen_resolution_helper) • [下载发布](https://github.com/j796160836/screen_resolution_helper/releases) |
 | **[Shizako](https://github.com/cr1437/Shizako)** | 猫耳看板娘的系统权限助手：不 Root 也能用特权 API，兼容 Shizuku-API 生态（官方 SDK 应用零改动直连）\| A catgirl-mascot privileged-API assistant for Android. Shizuku-API compatible — apps built on the official SDK connect unchanged. Apache-2.0 | Apache-2.0 | [GitHub](https://github.com/cr1437/Shizako) • [Releases](https://github.com/cr1437/Shizako/releases) |
-| **[smart-unlock-ynhy](https://github.com/cynhy/smart-unlock-ynhy)** | 一个相比原本安卓设备更加丰富的智能设备解锁方案（可依赖蓝牙和 WIFI）。 | BSD-3-Clause | [GitHub 源码](https://github.com/cynhy/smart-unlock-ynhy) • [下载发布](https://github.com/cynhy/smart-unlock-ynhy/releases) |
-| **[STICKER-ANDROID-APK](https://github.com/Dujani/STICKER-ANDROID-APK)** | Sticker Whatsapp Android - 用于创建图片和视频/动态贴纸包、将其添加到WhatsApp并分享的Android应用程序（Termux） | See project | [GitHub 源码](https://github.com/Dujani/STICKER-ANDROID-APK) • [下载发布](https://github.com/Dujani/STICKER-ANDROID-APK/releases) |
+| **[Task-Process-Manager-Development-](https://github.com/algahalis-coder/Task-Process-Manager-Development-)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/algahalis-coder/Task-Process-Manager-Development-) • [下载发布](https://github.com/algahalis-coder/Task-Process-Manager-Development-/releases) |
+| **[NotiFix](https://github.com/netzsworth/NotiFix)** | 解决您在中国小米设备上遇到的通知问题 | GPL-3.0 | [GitHub 源码](https://github.com/netzsworth/NotiFix) • [下载发布](https://github.com/netzsworth/NotiFix/releases) |
+| **[AppLocator](https://github.com/marcorighi/AppLocator)** | 用于在启动器文件夹中定位应用的Android应用程序 | GPL-3.0 | [GitHub 源码](https://github.com/marcorighi/AppLocator) • [下载发布](https://github.com/marcorighi/AppLocator/releases) |
+| **[DroidCar](https://github.com/ezn24/DroidCar)** | DroidCar 让安卓手机像 iPhone 一样连接到 CarPlay 主机，无需 Root。 | GPL-3.0 | [GitHub 源码](https://github.com/ezn24/DroidCar) • [下载发布](https://github.com/ezn24/DroidCar/releases) |
+| **[MotoScreen](https://github.com/super-band/MotoScreen)** | 与 Shizuku 兼容的 Android 工具。 | AGPL-3.0 | [GitHub 源码](https://github.com/super-band/MotoScreen) • [下载发布](https://github.com/super-band/MotoScreen/releases) |
+| **[peace-quality-assistant](https://github.com/shblock1680/peace-quality-assistant)** | Peace画质助手/PUBG画质助手：基于Shizuku的安卓免root游戏画质与帧率解锁工具，内置AI助手、浏览器和下载管理。 | MIT | [GitHub 源码](https://github.com/shblock1680/peace-quality-assistant) • [下载发布](https://github.com/shblock1680/peace-quality-assistant/releases) |
+| **[YouTube-Auto](https://github.com/naman29nd/YouTube-Auto)** | 适用于Android Auto的YouTube Auto（YT Auto），由naman29nd开发——手机搜索遥控、一键式Shizuku设置、方向盘同步和倒车影像状态保存。 | See project | [GitHub 源码](https://github.com/naman29nd/YouTube-Auto) • [下载发布](https://github.com/naman29nd/YouTube-Auto/releases) |
+| **[MAA_Punish](https://github.com/overflow65537/MAA_Punish)** | 战双帕弥什每日任务自动化 \| Assistant For Punishing Gray Raven | MIT | [GitHub](https://github.com/overflow65537/MAA_Punish) • [Releases](https://github.com/overflow65537/MAA_Punish/releases) |
+| **[qwen-android](https://github.com/Yhoanes/qwen-android)** | 独立 Qwen Code（v0.29.1）自主编码 IDE 和原生 ARM64 Android APK — 无 PRoot、无 Electron、无 Gradle，提供实时 GitHub ARM64 MCP 插件市场和 OTA 更新。 | See project | [GitHub 源码](https://github.com/Yhoanes/qwen-android) • [下载发布](https://github.com/Yhoanes/qwen-android/releases) |
+| **[crash-diagnoser](https://github.com/Ali-awwww/crash-diagnoser)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/Ali-awwww/crash-diagnoser) • [下载发布](https://github.com/Ali-awwww/crash-diagnoser/releases) |
+| **[-](https://github.com/hamziboos/-)** | Android 应用程序可在 Shizuku 支持下发现并启动隐藏的系统设置和活动。 | See project | [GitHub 源码](https://github.com/hamziboos/-) |
 | **[-AI](https://github.com/mnbvcxz12QW/-AI)** | 与 Shizuku 兼容的 Android 工具。 | AGPL-3.0 | [GitHub 源码](https://github.com/mnbvcxz12QW/-AI) |
 | **[2](https://github.com/Buwrt/2)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/Buwrt/2) |
 | **[8002CleanUp-Android](https://github.com/salmanbashir80/8002CleanUp-Android)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/salmanbashir80/8002CleanUp-Android) |
@@ -244,6 +254,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[activity-manager](https://github.com/ycm50/activity-manager)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/ycm50/activity-manager) |
 | **[ActivityLock](https://github.com/rrrRex1336/ActivityLock)** | Locky · Material You 专为音游设计的专注锁定。仅限 Root 的手势屏蔽、一键解锁/切换，支持英语和中文。 | MIT | [GitHub 源码](https://github.com/rrrRex1336/ActivityLock) |
 | **[ActivityLocking](https://github.com/Whyms1998/ActivityLocking)** | Shizuku 版 Android 界面锁定 + 自律工具：锁住任意 App 的任意界面（推荐流/朋友圈），突破到点锁死，数据可云端迁移。 | GPL-3.0 | [GitHub 源码](https://github.com/Whyms1998/ActivityLocking) |
+| **[adb-auto-connect](https://github.com/hrvsdev/adb-auto-connect)** | 轻量级原生 macOS 菜单栏应用，用于 Android 无线调试自动连接和二维码配对 | See project | [GitHub 源码](https://github.com/hrvsdev/adb-auto-connect) |
 | **[adb-awake](https://github.com/Nishikinonakai/adb-awake)** | Android 无线 ADB 屏幕唤醒应用程序，带有快速设置图块和 macOS 帮助程序 | See project | [GitHub 源码](https://github.com/Nishikinonakai/adb-awake) |
 | **[adb-control-android](https://github.com/aelrased/adb-control-android)** | 适用于 Android 10+ 的开源自 ADB 应用管理器（Kotlin/Compose）：多设备、精简、APK 备份/安装、远程图标。 | GPL-3.0 | [GitHub 源码](https://github.com/aelrased/adb-control-android) |
 | **[adb-install-script-v2](https://github.com/Praashon/adb-install-script-v2)** | 用于从 Windows 管理 Android 设备的桌面应用程序。通过拖放安装 APK、使用内置 SCCPY 镜像和控制屏幕、无线配对设备、安装前检查 APK 权限以及监控实时 logcat 输出。 | See project | [GitHub 源码](https://github.com/Praashon/adb-install-script-v2) |
@@ -282,6 +293,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[ai.js-pro](https://github.com/Jdkshen/ai.js-pro)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/Jdkshen/ai.js-pro) |
 | **[AiCode](https://github.com/jieapi/AiCode)** | 在Android上运行的AI编程代理，内置Linux终端与代码编辑器，支持MCP协议扩展。 | GPL-3.0 | [GitHub 源码](https://github.com/jieapi/AiCode) |
 | **[Air-Force](https://github.com/aswadhkrishna22-prog/Air-Force)** | Air-Force：BGMI 助推器、RadioOff 和实时遥测 Android 应用（Shizuku + Root） | See project | [GitHub 源码](https://github.com/aswadhkrishna22-prog/Air-Force) |
+| **[Air-Force](https://github.com/aswadhkrishna/Air-Force)** | Air-Force：BGMI 助推器、RadioOff 和实时遥测 Android 应用（Shizuku + Root） | See project | [GitHub 源码](https://github.com/aswadhkrishna/Air-Force) |
 | **[airi](https://github.com/wonderhoy-labs/airi)** | Android启动器上的Linux应用。 | Apache-2.0 | [GitHub 源码](https://github.com/wonderhoy-labs/airi) |
 | **[airplay-cast-bridge](https://github.com/Picazsoo/airplay-cast-bridge)** | 从 Android TV / Google TV 盒子通过 AirPlay 播放至 Chromecast 扬声器，无需 root。将 AirConnect 的广播作为应用程序运行。 | See project | [GitHub 源码](https://github.com/Picazsoo/airplay-cast-bridge) |
 | **[AirTether](https://github.com/onear233/AirTether)** | 通过蓝牙将手机连接到电脑的连接器 | See project | [GitHub 源码](https://github.com/onear233/AirTether) |
@@ -330,7 +342,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[android-theme-tool](https://github.com/KIDA-Nya/android-theme-tool)** | 把.theme/.mtz/.hwt/.itz主题包真正装进手机：ColorOS直接投递，MIUI/华为/荣耀/vivo作业仓库导入；含混搭、快照、检查 | See project | [GitHub 源码](https://github.com/KIDA-Nya/android-theme-tool) |
 | **[android-tv-speed-compiler](https://github.com/k45sle/android-tv-speed-compiler)** | 自托管 Android TV 应用程序编译自动化，具有无线 ADB、空闲感知队列和友好的仪表板。 | See project | [GitHub 源码](https://github.com/k45sle/android-tv-speed-compiler) |
 | **[Android-Universal-Debloat](https://github.com/myruldev/Android-Universal-Debloat)** | 🤖 工具 Debloat 通用 untuk 24+ merek HP（三星、Oppo、Vivo、Realme、dll）TANPA ROOT。 Fitur：模式模拟、自动备份和数据库应用程序。 | See project | [GitHub 源码](https://github.com/myruldev/Android-Universal-Debloat) |
-| **[Android-Virtual-Gamepad](https://github.com/vumaquan/Android-Virtual-Gamepad)** | 适用于Galaxy Z Fold和Android折叠屏手机的轻量级虚拟手持游戏手柄和双屏翼形控制器 | MIT | [GitHub 源码](https://github.com/vumaquan/Android-Virtual-Gamepad) • [下载发布](https://github.com/vumaquan/Android-Virtual-Gamepad/releases) |
+| **[Android-Virtual-Gamepad](https://github.com/vumaquan/Android-Virtual-Gamepad)** | 适用于Galaxy Z Fold和Android折叠屏手机的轻量级虚拟手持游戏手柄和双屏翼形控制器 | MIT | [GitHub 源码](https://github.com/vumaquan/Android-Virtual-Gamepad) |
 | **[android-wifi-migrate](https://github.com/YesterdayDreamer/android-wifi-migrate)** | 从Windows PC进行跨品牌Android Wi-Fi迁移。使用多种方法导入、组织、转换和传输保存的Wi-Fi网络。 | MIT | [GitHub 源码](https://github.com/YesterdayDreamer/android-wifi-migrate) |
 | **[androidagent](https://github.com/mateuszsury/androidagent)** | 在 Android 上运行 Codex 和 Claude Code：嵌入式终端、MCP 电话工具、可选 Docker 环境和 USB UART/ADB 访问。 | Apache-2.0 | [GitHub 源码](https://github.com/mateuszsury/androidagent) |
 | **[Androidapk](https://github.com/chappidivinod4444/Androidapk)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/chappidivinod4444/Androidapk) |
@@ -352,8 +364,9 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[antigravity-go](https://github.com/dwicao/antigravity-go)** | 适用于 Android 的 Google Antigravity 移动端线束（针对 Samsung DeX 进行了优化） | See project | [GitHub 源码](https://github.com/dwicao/antigravity-go) |
 | **[anyapk](https://github.com/sam1am/anyapk)** | 在您拥有的设备上安装任何apk。 | See project | [GitHub 源码](https://github.com/sam1am/anyapk) |
 | **[AnyAuto](https://github.com/GitMag/AnyAuto)** | Android Auto 屏幕上的普通手机应用程序，来自 Shizuku | See project | [GitHub 源码](https://github.com/GitMag/AnyAuto) |
-| **[AnyShot](https://github.com/matheeshaera-beep/AnyShot)** | 屏幕截图管理器 | GPL-3.0 | [GitHub 源码](https://github.com/matheeshaera-beep/AnyShot) • [下载发布](https://github.com/matheeshaera-beep/AnyShot/releases) |
+| **[AnyShot](https://github.com/matheeshaera-beep/AnyShot)** | 屏幕截图管理器 | GPL-3.0 | [GitHub 源码](https://github.com/matheeshaera-beep/AnyShot) |
 | **[anytool](https://github.com/838288383838383/anytool)** | 由 Shizuku/Dhizuku 提供支持的 Android 多功能工具 — debloat、调整、调试、Linux 沙箱终端等 | See project | [GitHub 源码](https://github.com/838288383838383/anytool) |
+| **[anztdroid](https://github.com/anztdree/anztdroid)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/anztdree/anztdroid) • [下载发布](https://github.com/anztdree/anztdroid/releases) |
 | **[aoooa-adb-android](https://github.com/aoooa101/aoooa-adb-android)** | 手机本地运行的 ADB / Fastboot 调试工具：OTG 变焦调试、无线宽带、Scrcpy 投屏控制、Logcat 日志与 MCP 服务，采集电脑 | GPL-3.0 | [GitHub 源码](https://github.com/aoooa101/aoooa-adb-android) |
 | **[aoooa-webadb](https://github.com/aoooa101/aoooa-webadb)** | WebADB 浏览器端 Android ADB 工具：通过 WebUSB 连接手机，支持 Shizuku/Dhizuku 激活、无线 ADB 开关与自定义 Shell 命令。纯前端，中英双语，无需安装 ADB 客户端。基于浏览器的 Android ADB 工具。 | See project | [GitHub 源码](https://github.com/aoooa101/aoooa-webadb) |
 | **[aospgsi.insight](https://github.com/niksavc/aospgsi.insight)** | Apktool 适配器、包安装程序和特权集成有意成为接口/存根，直到验证其依赖项版本、许可证和平台行为。 | See project | [GitHub 源码](https://github.com/niksavc/aospgsi.insight) |
@@ -365,6 +378,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[apkup](https://github.com/DurchEins/apkup)** | 现代开源 Material 3 Android APK 更新程序和积极维护的 APKUpdater 继任者。支持 Google Play、F-Droid 和 IzzyOnDroid（索引 V2）、APKMirror、GitHub、GitLab 和 Codeberg，带签名验证、Watchlist、Obtainium 同步和静默 Shizuku/Root。 | GPL-3.0 | [GitHub 源码](https://github.com/DurchEins/apkup) |
 | **[apkupdateross](https://github.com/EikeiDev/apkupdateross)** | APKUpdater OSS - это инструмент с открытым исходным кодом, который упрощает процесс поиска обновлений для установленных вами приложений。 | GPL-3.0 | [GitHub 源码](https://github.com/EikeiDev/apkupdateross) |
 | **[app-commander](https://github.com/amroalhamedi2022-hue/app-commander)** | 支持 Shizuku 的私人 Android 应用程序管理器和任务控制器 | See project | [GitHub 源码](https://github.com/amroalhamedi2022-hue/app-commander) |
+| **[app-killer](https://github.com/ipp-agent/app-killer)** | 基于 Shizuku 的 Android 进程管理工具：查看正在运行的应用、一键强杀，支持按 N 分钟后或每天固定时间自动关闭应用。 | See project | [GitHub 源码](https://github.com/ipp-agent/app-killer) |
 | **[app-racha-limites](https://github.com/ulises47123/app-racha-limites)** | Racha y Límites：一款能够保持TikTok连胜并限制应用程序使用时间的Android应用程序（Shizuku） | See project | [GitHub 源码](https://github.com/ulises47123/app-racha-limites) |
 | **[app-updater](https://github.com/Darkstar085-dev/app-updater)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/Darkstar085-dev/app-updater) |
 | **[app-updater](https://github.com/Darkstar085/app-updater)** | Android 应用发布自动化跟踪器 | See project | [GitHub 源码](https://github.com/Darkstar085/app-updater) |
@@ -396,6 +410,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[auto-hotspot](https://github.com/yudshj/auto-hotspot)** | Android 应用程序：自动关闭选定 Wi-Fi 上的热点，切换到移动数据时将其重新打开（通过 Shizuku） | See project | [GitHub 源码](https://github.com/yudshj/auto-hotspot) |
 | **[auto-ledger](https://github.com/yuanxing109/auto-ledger)** | Android自动记账App（Kotlin + Compose/Miuix，Room + Flow，通知/截屏AI自动记账，收支报表） | See project | [GitHub 源码](https://github.com/yuanxing109/auto-ledger) |
 | **[Auto-Security-Mode](https://github.com/dragonslayers-k/Auto-Security-Mode)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/dragonslayers-k/Auto-Security-Mode) |
+| **[AutoDora-NEXT](https://github.com/CloverKing/AutoDora-NEXT)** | 新一代无Root智能解谜器和神魔之塔自动滑动助手（C++20动态棋盘解谜器、MediaProjection + AccessibilityService、CV/AI混合视觉） | See project | [GitHub 源码](https://github.com/CloverKing/AutoDora-NEXT) • [下载发布](https://github.com/CloverKing/AutoDora-NEXT/releases) |
 | **[AutoFlow](https://github.com/funny8kids/AutoFlow)** | 与 Shizuku 兼容的 Android 工具。 | MIT | [GitHub 源码](https://github.com/funny8kids/AutoFlow) |
 | **[AutoJs6-Plugin-ImGui](https://github.com/SuperMonster003/AutoJs6-Plugin-ImGui)** | 亲爱的 AutoJs6 的 ImGui 运行时插件 | MPL-2.0 | [GitHub 源码](https://github.com/SuperMonster003/AutoJs6-Plugin-ImGui) |
 | **[AutoJs6-Plugin-Three-Adapt-A11y](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Adapt-A11y)** | 适用于 AutoJs6 的隐私最小化无障碍兼容性触发插件 | MPL-2.0 | [GitHub 源码](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Adapt-A11y) |
@@ -458,6 +473,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[bubble-notice-android](https://github.com/GraceThings/bubble-notice-android)** | 一款适用于安卓手机的轻量级气泡通知工具，无需“Root/Shizuku”。 | See project | [GitHub 源码](https://github.com/GraceThings/bubble-notice-android) |
 | **[Budi](https://github.com/Sammeeeeeeee/Budi)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/Sammeeeeeeee/Budi) |
 | **[BudsFirst](https://github.com/saikiran9185/BudsFirst)** | 阻止Android将您的音乐和呼叫移动到每个连接的蓝牙设备。对您的设备进行排名；其余设备保持待机状态。 | MIT | [GitHub 源码](https://github.com/saikiran9185/BudsFirst) |
+| **[Bug-Passport](https://github.com/Mohit007Jahan/Bug-Passport)** | 与 Shizuku 兼容的 Android 工具。 | MIT | [GitHub 源码](https://github.com/Mohit007Jahan/Bug-Passport) |
 | **[Bulwark](https://github.com/SaiStyles/Bulwark)** | 从库存的Android手机中剥离臃肿软件、跟踪器和权限-没有根目录，没有解锁的引导加载程序。Shizuku驱动，无网络权限。 | See project | [GitHub 源码](https://github.com/SaiStyles/Bulwark) |
 | **[bunnylock-private](https://github.com/717998477/bunnylock-private)** | bunnylock 的私人修补叉子 | GPL-3.0 | [GitHub 源码](https://github.com/717998477/bunnylock-private) |
 | **[BuriqTools](https://github.com/rapyzxx-droid/BuriqTools)** | 一款将游戏画面变为像素风格的安卓应用，支持Root和Shizuku。专注于《Free Fire》（FF）。 | See project | [GitHub 源码](https://github.com/rapyzxx-droid/BuriqTools) |
@@ -556,7 +572,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[cve-2026-98260-tb710fu](https://github.com/aoxzh/cve-2026-98260-tb710fu)** | CVE-2026-98260 一键临时 Root，适用于联想平板电脑 TB710FU（Android 16，内核 6.1.128）+ KernelSU LKM 延迟加载：设备上 .ko 补丁（kallsyms 重定位、vermagic、__versions），管理器升级为“正常运行”[越狱模式]，su 在 u:r:ksu:s0 中。 | MIT | [GitHub 源码](https://github.com/aoxzh/cve-2026-98260-tb710fu) |
 | **[cve-2026-98260-vivo-x200-ultra-temproot](https://github.com/aoxzh/cve-2026-98260-vivo-x200-ultra-temproot)** | CVE-2026-98260 · 一键临时 Root vivo X200 Ultra（V2454A/PD2454）+ KernelSU LKM 晚加载；不解锁 bootloader、不写分区，重启即恢复 | MIT | [GitHub 源码](https://github.com/aoxzh/cve-2026-98260-vivo-x200-ultra-temproot) |
 | **[czmtsphone](https://github.com/martintobola-cz/czmtsphone)** | 基于SimpleMobile的Android电话/拨号器。智能、快速、安全，无需互联网权限。 | GPL-3.0 | [GitHub 源码](https://github.com/martintobola-cz/czmtsphone) |
-| **[Dalal](https://github.com/ganeshgfx/Dalal)** | 与 Shizuku 兼容的 Android 工具。 | MIT | [GitHub 源码](https://github.com/ganeshgfx/Dalal) • [下载发布](https://github.com/ganeshgfx/Dalal/releases) |
+| **[Dalal](https://github.com/ganeshgfx/Dalal)** | 与 Shizuku 兼容的 Android 工具。 | MIT | [GitHub 源码](https://github.com/ganeshgfx/Dalal) |
 | **[dash-nav](https://github.com/hateme-loveme-idc/dash-nav)** | Himalayan 450 Tripper仪表盘上的Google地图导航（Android） | See project | [GitHub 源码](https://github.com/hateme-loveme-idc/dash-nav) |
 | **[Dashwheel](https://github.com/deviloufr-ai/Dashwheel)** | DashWheel：免费的 Android 汽车仪表板 | See project | [GitHub 源码](https://github.com/deviloufr-ai/Dashwheel) |
 | **[DATACLIAR](https://github.com/parvez-devs/DATACLIAR)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/parvez-devs/DATACLIAR) |
@@ -565,6 +581,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[Debloat-app-android](https://github.com/j0p3s/Debloat-app-android)** | 使用 Shizuku 的 Android debloater 和缓存清理器，具有制造商列表、包备份、缓存扫描和排序。 | See project | [GitHub 源码](https://github.com/j0p3s/Debloat-app-android) |
 | **[Debloat-HyperOS-App](https://github.com/AnasAbdullh/Debloat-HyperOS-App)** | Open-source Android app to safely debloat Xiaomi & HyperOS devices using Shizuku. No root required. | See project | [GitHub 源码](https://github.com/AnasAbdullh/Debloat-HyperOS-App) |
 | **[Debloater](https://github.com/emilwang0508/Debloater)** | Debloater | See project | [GitHub 源码](https://github.com/emilwang0508/Debloater) |
+| **[DebloatMyPhone](https://github.com/pkunajak/DebloatMyPhone)** | 一款 Android 应用，用于检查固件、冻结/删除捆绑软件、清理垃圾、优化性能，并通过 Shizuku 或 Root 将应用 AOT 编译为原生机器码。 | See project | [GitHub 源码](https://github.com/pkunajak/DebloatMyPhone) |
 | **[debugger-kit](https://github.com/cuongdev/debugger-kit)** | 从气泡、快速设置图块或每个应用规则切换USB调试、无线调试和开发人员选项。Android、MIT。 | See project | [GitHub 源码](https://github.com/cuongdev/debugger-kit) |
 | **[deepseek-ai](https://github.com/hf805864818/deepseek-ai)** | Deepseek智能体 | GPL-3.0 | [GitHub 源码](https://github.com/hf805864818/deepseek-ai) |
 | **[deepseek-android](https://github.com/Yhoanes/deepseek-android)** | 独立版 DeepSeek Harness Desktop（@deepseek-ai/dsh）自主编码 IDE 和原生 ARM64 Android APK — 无 PRoot、无云端中继、无 Gradle。 | See project | [GitHub 源码](https://github.com/Yhoanes/deepseek-android) |
@@ -632,6 +649,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[dsha-island](https://github.com/Ralsei1337/dsha-island)** | HyperOS 4 Super Island for DSHA — LSPod 模块 + 无根 Lite 伴侣 | MIT | [GitHub 源码](https://github.com/Ralsei1337/dsha-island) |
 | **[DSHAPP](https://github.com/pht88888888/DSHAPP)** | DSH Android 客户端：内置Termux环境运行节点，在Node上运行DSH引擎，WebView加载官方Web GUI | MIT | [GitHub 源码](https://github.com/pht88888888/DSHAPP) |
 | **[DSHBox](https://github.com/WSK-build/DSHBox)** | DSHBox — 在 Android 手机和平板电脑上本地运行 DeepSeek Harness。它将DSH、PRoot、WebView、Debian和Node.js以及终端、文件管理器、浏览器和其他工具集成和协调成一个个人AI工作台。没有 root 访问权限，也没有单独的 Termux 安装。 | See project | [GitHub 源码](https://github.com/WSK-build/DSHBox) |
+| **[DSHGoXpandh](https://github.com/hehe15855/DSHGoXpandh)** | 在其他应用运行时修改 Java 方法、抓取加密/解密明文、注入网页 JS、解密浏览器 Cookie。支持 Root（LSPosed）和免 Root（NPatch/LSPatch + Shizuku）运行，不触碰原生 .so 文件。原生层交给 Frida 处理。 | See project | [GitHub 源码](https://github.com/hehe15855/DSHGoXpandh) |
 | **[DSU-Next](https://github.com/OhMyDitzzy/DSU-Next)** | 使用Android的DSU功能安装自定义通用系统映像 | Apache-2.0 | [GitHub 源码](https://github.com/OhMyDitzzy/DSU-Next) |
 | **[DSUManager](https://github.com/XZY-01/DSUManager)** | 在 Android 上管理 DSU 多槽的 Material 3 工具；支持 Root 与 Shizuku 免 Root 原生安装 | MIT | [GitHub 源码](https://github.com/XZY-01/DSUManager) |
 | **[dual-audio](https://github.com/xTudoS/dual-audio)** | 同时在 USB 和蓝牙耳机上播放 Android 音频。没有root，使用Shizuku。 | GPL-3.0 | [GitHub 源码](https://github.com/xTudoS/dual-audio) |
@@ -661,6 +679,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[essentialsx](https://github.com/zax4r0/essentialsx)** | 使用Jetpack Compose和Material 3构建的Android必备高级用户工具包（Caffeine、Per-SIM网络切换、自定义动画器） | MIT | [GitHub 源码](https://github.com/zax4r0/essentialsx) |
 | **[ethertether](https://github.com/oytuncagil/ethertether)** | 通过 Shizuku，Android 的以太网网络共享具有固定 IPv4 地址或正常 DHCP，适用于任何 USB-C 以太网适配器。 | See project | [GitHub 源码](https://github.com/oytuncagil/ethertether) |
 | **[ETS-TOOLS-BACKUP](https://github.com/KLP-KULIPA-BACKUP/ETS-TOOLS-BACKUP)** | 备份仓库 | MIT | [GitHub 源码](https://github.com/KLP-KULIPA-BACKUP/ETS-TOOLS-BACKUP) |
+| **[exteragram-plugin-scanner](https://github.com/BadPrivacyclub/exteragram-plugin-scanner)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/BadPrivacyclub/exteragram-plugin-scanner) • [下载发布](https://github.com/BadPrivacyclub/exteragram-plugin-scanner/releases) |
 | **[EXTHyperDebloat](https://github.com/maivu4949-prog/EXTHyperDebloat)** | AppMaster / EXTHyperDebloat — 使用Kotlin、Jetpack Compose和Shizuku构建的Android应用管理器和精简工具。 | See project | [GitHub 源码](https://github.com/maivu4949-prog/EXTHyperDebloat) |
 | **[ExtractKit](https://github.com/qq2770355800/ExtractKit)** | 荣耀内核标定 + CVE-2026-98260 提权链（Shizuku + KernelSU 延迟加载），内置 74 条内核 profile | MIT | [GitHub 源码](https://github.com/qq2770355800/ExtractKit) |
 | **[EyeProjector](https://github.com/code2hack/EyeProjector)** | 手机托管的 Android 应用程序投影，具有视频、音频和眼镜原生交互功能。 | See project | [GitHub 源码](https://github.com/code2hack/EyeProjector) |
@@ -674,7 +693,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[Fern](https://github.com/wized2/Fern)** | 离线材料 您可以通过 Shizuku/root 监控 Android 系统 — CPU、RAM、电池、热量、每个应用程序的统计信息。没有广告，没有跟踪。 | See project | [GitHub 源码](https://github.com/wized2/Fern) |
 | **[fflag-studio](https://github.com/nani201992/fflag-studio)** | 适用于 Roblox 的无 Root Android FastFlag 编辑器：Rust 引擎、Java UI、Shizuku shell、AI 提示助手 | See project | [GitHub 源码](https://github.com/nani201992/fflag-studio) |
 | **[File-Manager](https://github.com/Victorious93/File-Manager)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/Victorious93/File-Manager) |
-| **[findany](https://github.com/Kirep-06/findany)** | 与 Shizuku 兼容的 Android 工具。 | GPL-3.0 | [GitHub 源码](https://github.com/Kirep-06/findany) • [下载发布](https://github.com/Kirep-06/findany/releases) |
+| **[findany](https://github.com/Kirep-06/findany)** | 与 Shizuku 兼容的 Android 工具。 | GPL-3.0 | [GitHub 源码](https://github.com/Kirep-06/findany) |
 | **[FindScanner](https://github.com/Yxz12-ye/FindScanner)** | 是对find3的安卓采集端完全重制版, 由AI生成 | See project | [GitHub 源码](https://github.com/Yxz12-ye/FindScanner) |
 | **[fiveg-toggle](https://github.com/talhacaglar/fiveg-toggle)** | 通过 Shizuku 适用于 Android 的无根 1-tap 5G+4.5G / 5G SA / 自动 (2G-5G) 网络切换器（57 KB APK、快速设置磁贴和小部件）。 | MIT | [GitHub 源码](https://github.com/talhacaglar/fiveg-toggle) |
 | **[fk-box](https://github.com/koko123as/fk-box)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/koko123as/fk-box) |
@@ -735,12 +754,12 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[GestureEVO](https://github.com/LumiaGG/GestureEVO)** | 与 Shizuku 兼容的 Android 工具。 | GPL-3.0 | [GitHub 源码](https://github.com/LumiaGG/GestureEVO) |
 | **[GestureMeow](https://github.com/lengqiu08/GestureMeow)** | 基于 Shizuku 的轻量级 Android 手势自动化工具 (Apache-2.0) | See project | [GitHub 源码](https://github.com/lengqiu08/GestureMeow) |
 | **[getsms-android](https://github.com/smartass08/getsms-android)** | 零信任Android短信转发器，在设备上对原始短信进行加密，用于getsms-server | MIT | [GitHub 源码](https://github.com/smartass08/getsms-android) |
-| **[gfx-framemax-pro](https://github.com/GfxGamerLab/gfx-framemax-pro)** | 🎮 无需 Root 的安卓游戏加速器：实时 FPS 叠加显示、温度诊断、一键游戏模式、内存加速以及触摸/陀螺仪调谐器。由 Shizuku 提供技术支持。 | MIT | [GitHub 源码](https://github.com/GfxGamerLab/gfx-framemax-pro) • [下载发布](https://github.com/GfxGamerLab/gfx-framemax-pro/releases) |
+| **[gfx-framemax-pro](https://github.com/GfxGamerLab/gfx-framemax-pro)** | 🎮 无需 Root 的安卓游戏加速器：实时 FPS 叠加显示、温度诊断、一键游戏模式、内存加速以及触摸/陀螺仪调谐器。由 Shizuku 提供技术支持。 | MIT | [GitHub 源码](https://github.com/GfxGamerLab/gfx-framemax-pro) |
 | **[GFX-TOOL](https://github.com/farhxd/GFX-TOOL)** | GFX Tool: AI Lag Fix 120FPS 是一款使用 Java、Android SDK、Java NIO、DocumentFile、DocumentsContract 和 Shizuku API 构建的 Android 游戏优化器。它使用 AI 辅助设置选择、特定于设备的优化和 OpenGL/Vulkan 扩展来自定义图形、启用支持的 120 FPS，并提高 Android 6-16 上的游戏流畅度。 | See project | [GitHub 源码](https://github.com/farhxd/GFX-TOOL) |
 | **[GhostFrag](https://github.com/xiaoyi12345493/GhostFrag)** | 将ghostlock和DirtyFrag缝合在一起，首次下载需要下载项目中的附属包 | Apache-2.0 | [GitHub 源码](https://github.com/xiaoyi12345493/GhostFrag) |
 | **[ghostlock-honor](https://github.com/MnemosyneLab/ghostlock-honor)** | HONOR 400 (DNY-NX9) 的临时根恢复，具有独立和 Shizuku 辅助恢复路径。 Ghostlock-app 的设备特定分支。 | See project | [GitHub 源码](https://github.com/MnemosyneLab/ghostlock-honor) |
 | **[ghostlock-x6840](https://github.com/b0r1s-69/ghostlock-x6840)** | Infinix Smart 20 (X6840) 的 GhostLock 端口：内核配置文件、W3 seccomp 分析和 Shizuku + BakaSU 根音。 | Apache-2.0 | [GitHub 源码](https://github.com/b0r1s-69/ghostlock-x6840) |
-| **[GhostPad](https://github.com/Foxnet-Lab/GhostPad)** | 与 Shizuku 兼容的 Android 工具。 | MIT | [GitHub 源码](https://github.com/Foxnet-Lab/GhostPad) • [下载发布](https://github.com/Foxnet-Lab/GhostPad/releases) |
+| **[GhostPad](https://github.com/Foxnet-Lab/GhostPad)** | 与 Shizuku 兼容的 Android 工具。 | MIT | [GitHub 源码](https://github.com/Foxnet-Lab/GhostPad) |
 | **[GhostTap-releases](https://github.com/SuspectZikata/GhostTap-releases)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/SuspectZikata/GhostTap-releases) |
 | **[Gimi](https://github.com/pony-huang/Gimi)** | Android AI助手，支持多模型对话、工具调用和个性化扩展。适用于Android的AI助手，具有多模型聊天、工具调用和可定制扩展功能。 | See project | [GitHub 源码](https://github.com/pony-huang/Gimi) |
 | **[GKD-XAP](https://github.com/10268697/GKD-XAP)** | GKD-XAP 融合版：来自上游 GKD-XA，界面全面适配 MIUIX 的 GKD-X 与 GKD-Plus 的 AI 规则生成 App 开屏与弹窗广告，修复应用列表闪退 BUG（Android / Kotlin Compose） | GPL-3.0 | [GitHub 源码](https://github.com/10268697/GKD-XAP) |
@@ -872,6 +891,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[kiln](https://github.com/involvex/kiln)** | 一体化 Android 包、APK 和存储管理器 (Apache-2.0) | Apache-2.0 | [GitHub 源码](https://github.com/involvex/kiln) |
 | **[kingmakers-rp](https://github.com/thuwanishark2001-art/kingmakers-rp)** | Kingmakers RP - 完整的移动多人角色扮演堆栈（open.mp、Android 客户端启动器、Node.js 后端） | See project | [GitHub 源码](https://github.com/thuwanishark2001-art/kingmakers-rp) |
 | **[kiraai-phone-assistant](https://github.com/fcll32/kiraai-phone-assistant)** | KiraAI 手机助手：Android 无法控制、实时语音和截图，手机主动通过 WSS 连接 KiraAI 插件。 | See project | [GitHub 源码](https://github.com/fcll32/kiraai-phone-assistant) |
+| **[kivi-call_ai](https://github.com/Trafalgar-2006/kivi-call_ai)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/Trafalgar-2006/kivi-call_ai) • [下载发布](https://github.com/Trafalgar-2006/kivi-call_ai/releases) |
 | **[Kiyori](https://github.com/Kiyori-CN/Kiyori)** | 人与AI消耗的工作环境：浏览器、终端、文件、文档与媒体；当前Android，主要通过Flutter/Dart/Rust迈向全平台，持续开发中。 | GPL-3.0 | [GitHub 源码](https://github.com/Kiyori-CN/Kiyori) |
 | **[Kizuku](https://github.com/stupidgiraffe/Kizuku)** | 与 Shizuku 兼容的 Android 工具。 | Apache-2.0 | [GitHub 源码](https://github.com/stupidgiraffe/Kizuku) |
 | **[KokonaHarness-Android](https://github.com/AkizukiKokona/KokonaHarness-Android)** | 原生仿生运行的安卓支持DSH- GRUN运行 GLIBC软件 | See project | [GitHub 源码](https://github.com/AkizukiKokona/KokonaHarness-Android) |
@@ -900,7 +920,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[Lin-Shizuku](https://github.com/Linwan-yn/Lin-Shizuku)** | 基于 Shizuku 13.5.4 + Sui 深度定制的 Android 授权管理工具（无线调试自启/TCP 保活/刷新率锁定/进程守护） | MIT | [GitHub 源码](https://github.com/Linwan-yn/Lin-Shizuku) |
 | **[lingshou](https://github.com/chanzp666-boop/lingshou)** | 灵手·DiLink 4.0全屏触觉+仪表调节+双指空调。1.5.0-beta3 APK与快照。 | See project | [GitHub 源码](https://github.com/chanzp666-boop/lingshou) |
 | **[Link-Fixer-for-ReVanced-YT](https://github.com/Vojtem5/Link-Fixer-for-ReVanced-YT)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/Vojtem5/Link-Fixer-for-ReVanced-YT) |
-| **[Liubai](https://github.com/nlhaiuy/Liubai)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/nlhaiuy/Liubai) • [下载发布](https://github.com/nlhaiuy/Liubai/releases) |
+| **[Liubai](https://github.com/nlhaiuy/Liubai)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/nlhaiuy/Liubai) |
 | **[live-subtitle](https://github.com/steve19860004/live-subtitle)** | 与 Shizuku 兼容的 Android 工具。 | GPL-3.0 | [GitHub 源码](https://github.com/steve19860004/live-subtitle) |
 | **[LLDroid](https://github.com/YaKtoTo/LLDroid)** | Android版AI代理：无障碍API、Kotlin/Compose和PC版Python内核 | See project | [GitHub 源码](https://github.com/YaKtoTo/LLDroid) |
 | **[LMT-Launcher-Revived](https://github.com/Psycoguana/LMT-Launcher-Revived)** | LMT Launcher焕然一新：经典的Android饼状菜单和边缘手势启动器，使用Material 3为Android 15–16重新打造，大部分功能无需Root权限 | See project | [GitHub 源码](https://github.com/Psycoguana/LMT-Launcher-Revived) |
@@ -921,20 +941,12 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[M-box](https://github.com/parhelia512/M-box)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/parhelia512/M-box) |
 | **[MaaEnd-Android](https://github.com/jh-akt/MaaEnd-Android)** | 与 Shizuku 兼容的 Android 工具。 | AGPL-3.0 | [GitHub 源码](https://github.com/jh-akt/MaaEnd-Android) |
 | **[macand](https://github.com/sseoky33/macand)** | 自动连接 Android 手机的 macOS 菜单栏应用：无线或 USB、屏幕镜像 (scrcpy) 以及 Finder 中的手机存储 | See project | [GitHub 源码](https://github.com/sseoky33/macand) |
-| **[NukeColoros](https://github.com/Aashu731/NukeColoros)** | 通过内置的 ADB 解锁 ColorOS、OxygenOS 和 Realme UI 中的隐藏动态模糊和玻璃效果——无需 Root，无需 Shizuku | MIT | [GitHub 源码](https://github.com/Aashu731/NukeColoros) • [下载发布](https://github.com/Aashu731/NukeColoros/releases) |
-| **[RearCharge](https://github.com/NiToot/RearCharge)** | 小米 17 Pro 背屏充电仪表盘：Shizuku 免 Root、实时功率、RGB 配色与温度提醒。 | GPL-3.0 | [GitHub 源码](https://github.com/NiToot/RearCharge) • [下载发布](https://github.com/NiToot/RearCharge/releases) |
-| **[RocoEQ](https://github.com/RocoPlayer/RocoEQ)** | RocoEQ — 适用于Android的系统级均衡器。图形均衡器、参量均衡器和 5 段均衡器，均配备独立开关，另有 低音增强、虚拟化、响度和限幅器。无需Root权限，无需Shizuku，无需屏幕截图权限。基于Android的全局输出音频效果构建。 | Apache-2.0 | [GitHub 源码](https://github.com/RocoPlayer/RocoEQ) • [下载发布](https://github.com/RocoPlayer/RocoEQ/releases) |
-| **[ShizuTalk](https://github.com/yogevx/ShizuTalk)** | Pixel通话录音，在手机上转录并生成摘要。在 Shizuku 上运行，无需 Root。 | See project | [GitHub 源码](https://github.com/yogevx/ShizuTalk) • [下载发布](https://github.com/yogevx/ShizuTalk/releases) |
-| **[SIP2IM](https://github.com/copypasteltd/SIP2IM)** | SIP转即时消息，随时随地畅聊 | MIT | [GitHub 源码](https://github.com/copypasteltd/SIP2IM) • [下载发布](https://github.com/copypasteltd/SIP2IM/releases) |
-| **[SysReadout-Monitor](https://github.com/AndSni/SysReadout-Monitor)** | 您的安卓手机报告的所有有关自身的信息，均以 KDE Konsole 终端的形式呈现。实时主屏幕小部件、状态栏数值和读数通知。无广告，无跟踪。 | GPL-3.0 | [GitHub 源码](https://github.com/AndSni/SysReadout-Monitor) • [下载发布](https://github.com/AndSni/SysReadout-Monitor/releases) |
-| **[ThermoScope](https://github.com/rzkyydev/ThermoScope)** | 通过 ADB 进行 Android 温度和功耗诊断。查找导致过热和电池电量消耗的应用程序，无需 Root 权限。 | Apache-2.0 | [GitHub 源码](https://github.com/rzkyydev/ThermoScope) • [下载发布](https://github.com/rzkyydev/ThermoScope/releases) |
-| **[TuxunAssist](https://github.com/liyuzhou79-star/TuxunAssist)** | 同屏协助工具：同一局域网内，经双方明确同意后共享屏幕并远程协助操作。免费开源。 | GPL-3.0 | [GitHub 源码](https://github.com/liyuzhou79-star/TuxunAssist) • [下载发布](https://github.com/liyuzhou79-star/TuxunAssist/releases) |
-| **[Macroid](https://github.com/young4983/Macroid)** | Macroid 是一款原生 macOS 工具，通过 USB 或无线 ADB 将 Android 手机应用带入独立、可自由调整大小的 Mac 窗口，支持多窗口操作、手机投屏、键鼠控制、中文输入和文件传输，无需 Root。\| Macroid brings Android apps to independent, resizable windows on macOS via USB or wireless ADB. Supports multiple app windows, screen mirroring, keyboard and mouse control, Unicode text input, and file transfer. No root required. | See project | [GitHub](https://github.com/young4983/Macroid) |
 | **[Magic_V2Ray](https://github.com/vincentng295/Magic_V2Ray)** | 使用Xray-core的系统级透明代理路由引擎 | GPL-3.0 | [GitHub 源码](https://github.com/vincentng295/Magic_V2Ray) |
 | **[MaiWoL](https://github.com/Q9550xRX570/MaiWoL)** | 非常先进，基于材料3 ，重量轻， % 100本地和FOSS局域网唤醒应用 | GPL-3.0 | [GitHub 源码](https://github.com/Q9550xRX570/MaiWoL) |
 | **[majician](https://github.com/udmodz0/majician)** | Majician（UDMODZ 版）是一款新一代的 Android 系统调优、设备身份定制和欺骗工具，采用 Jetpack Compose 打造，由 Shizuku API 提供支持。Majician 为高级用户、测试人员和爱好者提供直接在设备上执行高级 ADB shell 命令（settings put、wm、dumpsys 和 cmd）的功能。 | MIT | [GitHub 源码](https://github.com/udmodz0/majician) |
 | **[manager](https://github.com/Tintloom/manager)** | 使用Shizuku或root静默安装和更新Tintloom应用程序 | GPL-3.0 | [GitHub 源码](https://github.com/Tintloom/manager) |
 | **[March7thAssistant](https://github.com/moesnow/March7thAssistant)** | 日常交给三月七，开拓留给你。《崩坏：星穹铁道》开源自动化助手。 | GPL-3.0 | [GitHub 源码](https://github.com/moesnow/March7thAssistant) |
+| **[March7thAssistant-Android](https://github.com/whr0115/March7thAssistant-Android)** | 3月7日助手安卓二改：云·星穹铁道代肝 + 全屏预览（非官方） | GPL-3.0 | [GitHub 源码](https://github.com/whr0115/March7thAssistant-Android) • [下载发布](https://github.com/whr0115/March7thAssistant-Android/releases) |
 | **[matte](https://github.com/nathanrodrigues2111/matte)** | 使 ColorOS 17 通知清晰易读。一键点击，无需root，完全可逆。适用于 OnePlus、OPPO 和 realme。 | MIT | [GitHub 源码](https://github.com/nathanrodrigues2111/matte) |
 | **[Max-Ai](https://github.com/shahin0964/Max-Ai)** | 与 Shizuku 兼容的 Android 工具。 | MIT | [GitHub 源码](https://github.com/shahin0964/Max-Ai) |
 | **[MaxManager](https://github.com/nader295/MaxManager)** | MaxManager — 适用于已 Root 的 Android 的系统控制平面：一条经过审核的写入路径、回读验证、每个应用和游戏的配置文件、温度和电池控制，以及 status_unknown（而非看似合理的零）。Magisk/KernelSU 模块加应用程序。 | See project | [GitHub 源码](https://github.com/nader295/MaxManager) |
@@ -1031,10 +1043,12 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[nova-dock](https://github.com/bseleng/nova-dock)** | 适用于 Android 13 上 Retroid Pocket Nova 的自动对接和手持模式配置文件。 | MIT | [GitHub 源码](https://github.com/bseleng/nova-dock) |
 | **[Nova-UI-Launcher](https://github.com/YTAgenteAndroidOFC/Nova-UI-Launcher)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/YTAgenteAndroidOFC/Nova-UI-Launcher) |
 | **[NovaFiles](https://github.com/xan45/NovaFiles)** | NovaFiles 是一款使用 Google AI Studio 和 Material Design 3 构建的现代 Android 文件管理器，具有双窗格浏览、存档支持、媒体预览和智能存储分析功能。 | See project | [GitHub 源码](https://github.com/xan45/NovaFiles) |
+| **[ns125la-carwith](https://github.com/zs1211/ns125la-carwith)** | 本田小拉投屏 ns125la | See project | [GitHub 源码](https://github.com/zs1211/ns125la-carwith) • [下载发布](https://github.com/zs1211/ns125la-carwith/releases) |
 | **[ntop](https://github.com/harimanish/ntop)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/harimanish/ntop) |
 | **[Nudge](https://github.com/DarkAspect1/Nudge)** | 当您按下音量或电源按钮时显示边缘弹出/动画的应用程序，以及受概念设计启发的自定义音量滑块现已成为现实 | MIT | [GitHub 源码](https://github.com/DarkAspect1/Nudge) |
 | **[nudge](https://github.com/Estopia/nudge)** | 材料3 Expressive Android应用程序（ Shizuku ）和Rust Linux守护进程，用于零耗尽蓝牙热点故障转移 | See project | [GitHub 源码](https://github.com/Estopia/nudge) |
 | **[Nudge-Edge](https://github.com/DarkAspect1/Nudge-Edge)** | 一款显示侧面按钮的边缘弹出/动画、重新设计的音量滑块、操作和模式面板以及受概念设计启发的边缘手柄的应用程序现已成为现实 | GPL-3.0 | [GitHub 源码](https://github.com/DarkAspect1/Nudge-Edge) |
+| **[NukeColoros](https://github.com/Aashu731/NukeColoros)** | 通过内置的 ADB 解锁 ColorOS、OxygenOS 和 Realme UI 中的隐藏动态模糊和玻璃效果——无需 Root，无需 Shizuku | MIT | [GitHub 源码](https://github.com/Aashu731/NukeColoros) |
 | **[Nx2android-Native-Port](https://github.com/A2redweb/Nx2android-Native-Port)** | nx2android 的原生端口，而不是像我之前的项目那样的图形用户界面 | GPL-3.0 | [GitHub 源码](https://github.com/A2redweb/Nx2android-Native-Port) |
 | **[o3root](https://github.com/zsw125/o3root)** | Shizuku驱动的CVE-2026-98260 root + KernelSU运行时LKM加载器，适用于小米英天/拉萨（内核6.18.21 ） | See project | [GitHub 源码](https://github.com/zsw125/o3root) |
 | **[OAssist](https://github.com/outsidepro-arts/OAssist)** | 开源Android LLM代理助手：系统辅助手势、聊天和共享模式、55个设备上工具、无障碍优先（ TalkBack ）、Shizuku/Root、MCP。Kotlin + Compose, MIT. | See project | [GitHub 源码](https://github.com/outsidepro-arts/OAssist) |
@@ -1177,6 +1191,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[Prunoid](https://github.com/deserthouse/Prunoid)** | 了解里面的内容，删除你不喜欢的内容 - 适用于 Android 的每个应用 SDK 审核员 | Apache-2.0 | [GitHub 源码](https://github.com/deserthouse/Prunoid) |
 | **[PtFastRimeManager](https://github.com/PAuPt6490/PtFastRimeManager)** | 安卓 ？？？雾凇?????????：??????新加坡武装部队，？根/雫??????(fcitx5-android + Rime ???)???(Trime)???? | MIT | [GitHub 源码](https://github.com/PAuPt6490/PtFastRimeManager) |
 | **[pudding-root](https://github.com/cramqin/pudding-root)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/cramqin/pudding-root) |
+| **[pulse-agent](https://github.com/uiwcvb/pulse-agent)** | Pulse Agent v4.0.22 — 多设备主动式 AI 伴侣，搭载 Android 隔离式 VirtualDisplay、Node DSH Sidecar 和 Cloud OS。 | MIT | [GitHub 源码](https://github.com/uiwcvb/pulse-agent) • [下载发布](https://github.com/uiwcvb/pulse-agent/releases) |
 | **[pulse-battery](https://github.com/privshell/pulse-battery)** | 电池和唤醒锁医生，带有集成的备份库 | MIT | [GitHub 源码](https://github.com/privshell/pulse-battery) |
 | **[PyEditor](https://github.com/CYX-PyEditor/PyEditor)** | 一个极简体积（<12MB）的Android原生Python IDE。底层C++自绘渲染，内置完整的CPython 3.12环境和C扩展编译能力。支持智能代码折叠、正则替换、代码平面图（CodeLens）等现代编辑器功能。 | GPL-3.0 | [GitHub 源码](https://github.com/CYX-PyEditor/PyEditor) |
 | **[QAlbum](https://github.com/xiaojiuwo233/QAlbum)** | 像系统日志一样查看、管理和清理QQ的服务器图片 | AGPL-3.0 | [GitHub 源码](https://github.com/xiaojiuwo233/QAlbum) |
@@ -1191,6 +1206,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[quicknap](https://github.com/likeUd0n/quicknap)** | 使用Shizuku将不常使用的Android应用置于休眠状态（测试版/开发中） | MIT | [GitHub 源码](https://github.com/likeUd0n/quicknap) |
 | **[QuickSetTiles](https://github.com/wizzwuz/QuickSetTiles)** | Android 快速设置磁贴创建器 | GPL-3.0 | [GitHub 源码](https://github.com/wizzwuz/QuickSetTiles) |
 | **[QuickSettings](https://github.com/fauyds/QuickSettings)** | 具有 Material 3 Expressive 功能的 Android 11 QS 面板 | MIT | [GitHub 源码](https://github.com/fauyds/QuickSettings) |
+| **[QuickTools](https://github.com/Herbertbuilds/QuickTools)** | 适用于 Android 的五个快速设置磁贴：咖啡因、屏幕超时、网络模式、可用内存、清除缓存。纯 Kotlin + Shizuku，无需 Root。 | See project | [GitHub 源码](https://github.com/Herbertbuilds/QuickTools) |
 | **[QuietBridge](https://github.com/anxkhn/QuietBridge)** | Shizuku-Next 分支具有工作配置文件保护、可逆应用程序预设和更安全的调试状态恢复。 | Apache-2.0 | [GitHub 源码](https://github.com/anxkhn/QuietBridge) |
 | **[QuietPilot](https://github.com/Cyclopsxu/QuietPilot)** | 与 Shizuku 兼容的 Android 工具。 | Apache-2.0 | [GitHub 源码](https://github.com/Cyclopsxu/QuietPilot) |
 | **[Quve](https://github.com/nanbeimerco/Quve)** | 与 Shizuku 兼容的 Android 工具。 | GPL-3.0 | [GitHub 源码](https://github.com/nanbeimerco/Quve) |
@@ -1206,6 +1222,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[RbxFPS](https://github.com/HomuHomu833/RbxFPS)** | 适用于 Android 的基本 Roblox FPS 解锁器 | MIT | [GitHub 源码](https://github.com/HomuHomu833/RbxFPS) |
 | **[rear-card-bridge](https://github.com/finall1008/rear-card-bridge)** | 用于实时更新小米后屏Canvas卡的Android桥。 | See project | [GitHub 源码](https://github.com/finall1008/rear-card-bridge) |
 | **[rear-screen-status](https://github.com/fengyinxqy/rear-screen-status)** | 把AI Agent的实时状态显示到小米手机背屏·小米后屏状态面板 | MIT | [GitHub 源码](https://github.com/fengyinxqy/rear-screen-status) |
+| **[RearCharge](https://github.com/NiToot/RearCharge)** | 小米 17 Pro 背屏充电仪表盘：Shizuku 免 Root、实时功率、RGB 配色与温度提醒。 | GPL-3.0 | [GitHub 源码](https://github.com/NiToot/RearCharge) |
 | **[RecentsHider](https://github.com/czeyu31/RecentsHider)** | 使用 Shizuku 将应用从最近任务中隐藏 - Android | See project | [GitHub 源码](https://github.com/czeyu31/RecentsHider) |
 | **[Redensity](https://github.com/swmckailani/Redensity)** | 一款无需Root的Android应用程序，通过Shizuku更改手机屏幕分辨率和像素密度——15秒试用，自动还原 | MIT | [GitHub 源码](https://github.com/swmckailani/Redensity) |
 | **[RedirectGuard](https://github.com/rdevz-ph/RedirectGuard)** | 重定向防护充当应用程序之间的安全屏障。当广告、网页或链接尝试强制打开外部应用程序或深层链接时，Redirect Guard 会捕获重定向，并让您选择留在当前位置或打开应用程序。 | Apache-2.0 | [GitHub 源码](https://github.com/rdevz-ph/RedirectGuard) |
@@ -1230,10 +1247,12 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[Roans-HyperOS-CN-Fixer](https://github.com/roanh47/Roans-HyperOS-CN-Fixer)** | 与 Shizuku 兼容的 Android 工具。 | GPL-3.0 | [GitHub 源码](https://github.com/roanh47/Roans-HyperOS-CN-Fixer) |
 | **[robloxandroidmidiplayer](https://github.com/gaong5247-cmd/robloxandroidmidiplayer)** | 与 Shizuku 兼容的 Android 工具。 | MIT | [GitHub 源码](https://github.com/gaong5247-cmd/robloxandroidmidiplayer) |
 | **[robust-ghostlock-app](https://github.com/HDILP/robust-ghostlock-app)** | GhostLock 分叉：OPlus 5.10.226 KernelSU LKM 切换适配 | Apache-2.0 | [GitHub 源码](https://github.com/HDILP/robust-ghostlock-app) |
+| **[RocoEQ](https://github.com/RocoPlayer/RocoEQ)** | RocoEQ — 适用于Android的系统级均衡器。图形均衡器、参量均衡器和 5 段均衡器，均配备独立开关，另有 低音增强、虚拟化、响度和限幅器。无需Root权限，无需Shizuku，无需屏幕截图权限。基于Android的全局输出音频效果构建。 | Apache-2.0 | [GitHub 源码](https://github.com/RocoPlayer/RocoEQ) |
 | **[rokid-glasses-dev](https://github.com/KangChansoo/rokid-glasses-dev)** | 适用于Rokid Glasses的独立Android应用和无线ADB开发工具。C/NDK学习路径。 | See project | [GitHub 源码](https://github.com/KangChansoo/rokid-glasses-dev) |
 | **[RolithaxLauncher](https://github.com/WLudy1012/RolithaxLauncher)** | 安卓我的世界JAVA版服务器启动器 | AGPL-3.0 | [GitHub 源码](https://github.com/WLudy1012/RolithaxLauncher) |
 | **[root-my-puxel](https://github.com/realheckerrr-bit/root-my-puxel)** | 独立专用Root My Pixel版本，支持Pixel 7 Pro CP3A.260905.009 | See project | [GitHub 源码](https://github.com/realheckerrr-bit/root-my-puxel) |
 | **[root-s24-e1s](https://github.com/everyoneexe/root-s24-e1s)** | Galaxy S24 SM-S921B S921BXXSDCZB2 纯 RAM 内核 SU Next + Root S24 应用 | Apache-2.0 | [GitHub 源码](https://github.com/everyoneexe/root-s24-e1s) |
+| **[RootFiles](https://github.com/revdfdev/RootFiles)** | 带选项卡的 Android 文件管理器，具备 Root 和 Shizuku 访问权限、归档、SMB 共享和自定义主题功能 | GPL-3.0 | [GitHub 源码](https://github.com/revdfdev/RootFiles) • [下载发布](https://github.com/revdfdev/RootFiles/releases) |
 | **[RootlessJamesDSP-SKDSP](https://github.com/bunbun-midi/RootlessJamesDSP-SKDSP)** | RootlessJamesDSP 前叉具有新功能：现场变速、音调变换器、浮动录音按钮、两个录音机、效果重新排序、bpm 显示和压缩器。 | GPL-3.0 | [GitHub 源码](https://github.com/bunbun-midi/RootlessJamesDSP-SKDSP) |
 | **[RootlessStore](https://github.com/Resilien-Mobile/RootlessStore)** | 适用于Android生态系统的开源、无根插件管理和运行时平台 | AGPL-3.0 | [GitHub 源码](https://github.com/Resilien-Mobile/RootlessStore) |
 | **[rootnote](https://github.com/ksysh3-dot/rootnote)** | 与 Shizuku 兼容的 Android 工具。 | GPL-3.0 | [GitHub 源码](https://github.com/ksysh3-dot/rootnote) |
@@ -1307,6 +1326,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[ShizukuTerminal](https://github.com/yangyixuan790/ShizukuTerminal)** | 由 Shizuku API 提供支持的 Android 终端工具 - 使用 Shizuku（ADB/root UID）和后备普通 shell 的双重执行模式。 | See project | [GitHub 源码](https://github.com/yangyixuan790/ShizukuTerminal) |
 | **[ShizukuTrackpad](https://github.com/HPotty36/ShizukuTrackpad)** | 适用于外接显示器的非 Root Android Shizuku 触控板和电脑快捷键面板 | See project | [GitHub 源码](https://github.com/HPotty36/ShizukuTrackpad) |
 | **[shizupulse](https://github.com/aianime0012-coder/shizupulse)** | Android Shizuku 电源、刷新率和性能配置文件管理器 | GPL-3.0 | [GitHub 源码](https://github.com/aianime0012-coder/shizupulse) |
+| **[ShizuTalk](https://github.com/yogevx/ShizuTalk)** | Pixel通话录音，在手机上转录并生成摘要。在 Shizuku 上运行，无需 Root。 | See project | [GitHub 源码](https://github.com/yogevx/ShizuTalk) |
 | **[Shizutify](https://github.com/theycallmerubik/Shizutify)** | 一款无需 Root 的 Android 工具，可自动检测媒体应用程序（如 Spotify）中的广告，并通过 Shizuku 立即跳过。 | MIT | [GitHub 源码](https://github.com/theycallmerubik/Shizutify) |
 | **[shizzyluna](https://github.com/geraldotech/shizzyluna)** | 使用 Shizuku 为 Android 提供无根 wifi 共享旁路。 | See project | [GitHub 源码](https://github.com/geraldotech/shizzyluna) |
 | **[shoal](https://github.com/ShoalApps/shoal)** | 使用Shizuku或root静默安装和更新Tintloom应用程序 | GPL-3.0 | [GitHub 源码](https://github.com/ShoalApps/shoal) |
@@ -1322,11 +1342,14 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[silly-macro](https://github.com/mfligt12/silly-macro)** | Roblox Bee Swarm Simulator 的 Android 宏：屏幕阅读 + 虚拟键盘/鼠标、Natro 风格的路线和模式。完整源代码，GPL-3.0。 | GPL-3.0 | [GitHub 源码](https://github.com/mfligt12/silly-macro) |
 | **[SIM-AI-Assistant](https://github.com/popowk/SIM-AI-Assistant)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/popowk/SIM-AI-Assistant) |
 | **[simbridge](https://github.com/ttabouch12/simbridge)** | 与 Shizuku 兼容的 Android 工具。 | GPL-2.0 | [GitHub 源码](https://github.com/ttabouch12/simbridge) |
+| **[SIP2IM](https://github.com/copypasteltd/SIP2IM)** | SIP转即时消息，随时随地畅聊 | MIT | [GitHub 源码](https://github.com/copypasteltd/SIP2IM) |
 | **[skyadb](https://github.com/sky22333/skyadb)** | Android上的adb助手，可以很方便的管理Android手机、平板、电视和盒子。 | GPL-3.0 | [GitHub 源码](https://github.com/sky22333/skyadb) |
 | **[Slate](https://github.com/Mikalia0/Slate)** | 与 Shizuku 兼容的 Android 工具。 | GPL-3.0 | [GitHub 源码](https://github.com/Mikalia0/Slate) |
 | **[slate](https://github.com/ivankwanpn/slate)** | Android 预装运营商 DM 研究，使用 Windows 审计工具和基于 Shizuku 的管理应用 | See project | [GitHub 源码](https://github.com/ivankwanpn/slate) |
+| **[slipstream](https://github.com/cfraz89/slipstream)** | 适用于安卓和Linux的无线Carplay | Apache-2.0 | [GitHub 源码](https://github.com/cfraz89/slipstream) • [下载发布](https://github.com/cfraz89/slipstream/releases) |
 | **[slow-1e8](https://github.com/sqyCoder/slow-1e8)** | 把自己画的路线变成一段真的跑过的GPS记录，喂给手机上任意跑步软件。纯Android Java，无Gradle。 | MIT | [GitHub 源码](https://github.com/sqyCoder/slow-1e8) |
 | **[Sluer](https://github.com/jesongonzales3131-sys/Sluer)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/jesongonzales3131-sys/Sluer) |
+| **[smart-unlock-ynhy](https://github.com/cynhy/smart-unlock-ynhy)** | 一个相比原本安卓设备更加丰富的智能设备解锁方案（可依赖蓝牙和 WIFI）。 | BSD-3-Clause | [GitHub 源码](https://github.com/cynhy/smart-unlock-ynhy) |
 | **[SMSGuard](https://github.com/jacobsmolik1/SMSGuard)** | Android 应用程序使用关键字过滤和 Shizuku 静默删除未知号码中的政治短信 | See project | [GitHub 源码](https://github.com/jacobsmolik1/SMSGuard) |
 | **[SnapKeyMap](https://github.com/heykay-47/SnapKeyMap)** | 将 Oppo Snap Key 映射到任何应用程序或操作 | See project | [GitHub 源码](https://github.com/heykay-47/SnapKeyMap) |
 | **[so7o-ztrackpad-lite](https://github.com/jan5o7o/so7o-ztrackpad-lite)** | So7o Z Trackpad Lite：适用于 Android 的浮动触控板和指针 — 无需 root，无需配套应用程序，安装后无需 ADB。 So7o Z 触控板的无 Shizuku 版本。 | See project | [GitHub 源码](https://github.com/jan5o7o/so7o-ztrackpad-lite) |
@@ -1355,6 +1378,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[Stateside](https://github.com/Chiiz0/Stateside)** | 美境 (Stateside) — Android 14~17 免 Root 一体化美区电话卡环境与海外/AI 应用原生英语工作台 (Zero-Shizuku Local Wireless ADB + CVE-2025-48617 Instrumentation Broker) | Apache-2.0 | [GitHub 源码](https://github.com/Chiiz0/Stateside) |
 | **[staticlog](https://github.com/zyyihao5-lang/staticlog)** | 全自动提权（中文开机无人值守）基于 ： 内核 CVE-2026-64560 rb-tree UAF 的 Android 设备工具，应用内 ADB 客户端 + 自动连接 + 内核门禁 | See project | [GitHub 源码](https://github.com/zyyihao5-lang/staticlog) |
 | **[StayHiFi](https://github.com/chengzi2333/StayHiFi)** | 免 root 蓝牙音质拉满：耳机一连，自动把编码器、采样率、位深写回设备协商上限（LHDC/LDAC/aptX），断连重连不回滚。 | GPL-3.0 | [GitHub 源码](https://github.com/chengzi2333/StayHiFi) |
+| **[STICKER-ANDROID-APK](https://github.com/Dujani/STICKER-ANDROID-APK)** | Sticker Whatsapp Android - 用于创建图片和视频/动态贴纸包、将其添加到WhatsApp并分享的Android应用程序（Termux） | See project | [GitHub 源码](https://github.com/Dujani/STICKER-ANDROID-APK) |
 | **[STmall](https://github.com/Yunanriv-hub/STmall)** | 非官方 STmall Android 客户端，适用于校园宿舍、水、二维码扫描仪和本地 BLE 门控。 | Apache-2.0 | [GitHub 源码](https://github.com/Yunanriv-hub/STmall) |
 | **[stop](https://github.com/burakgon/stop)** | 适用于 Android 的后台应用程序拦截器。您选择的应用程序仅在您使用时运行：离开一个应用程序，它会被强制停止，没有后台同步、警报或推送唤醒。无需 root，通过 Shizuku 即可工作。询问每个新安装的情况，并且 Play 商店更新继续有效。 | See project | [GitHub 源码](https://github.com/burakgon/stop) |
 | **[storeapp](https://github.com/GothwadTech/storeapp)** | Kiwi商店-印度最大的应用程序商店-印度制造-开源应用程序中心- Gothwad生态系统由Gothwad帐户登录-由Gothwad Tech和Dark Root管理。 | See project | [GitHub 源码](https://github.com/GothwadTech/storeapp) |
@@ -1379,6 +1403,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[switchboard](https://github.com/XNet-NGO/switchboard)** | 适用于 Android 的用户空间 TCP/UDP 端口转发器 — 无 VpnService，无 root。基于 portmux 引擎的 Kotlin/Compose UI。 | MIT | [GitHub 源码](https://github.com/XNet-NGO/switchboard) |
 | **[SwOp](https://github.com/MCRDavid/SwOp)** | 与 Shizuku 兼容的 Android 工具。 | GPL-3.0 | [GitHub 源码](https://github.com/MCRDavid/SwOp) |
 | **[syncboard](https://github.com/copylee711/syncboard)** | 与 Shizuku 兼容的 Android 工具。 | MIT | [GitHub 源码](https://github.com/copylee711/syncboard) |
+| **[SysReadout-Monitor](https://github.com/AndSni/SysReadout-Monitor)** | 您的安卓手机报告的所有有关自身的信息，均以 KDE Konsole 终端的形式呈现。实时主屏幕小部件、状态栏数值和读数通知。无广告，无跟踪。 | GPL-3.0 | [GitHub 源码](https://github.com/AndSni/SysReadout-Monitor) |
 | **[system-app-remover-sui](https://github.com/hiradomidvar-beep/system-app-remover-sui)** | 由 Shizuku 和 Root 提供支持的通用 Android 系统应用程序禁用程序 — 在禁用关键系统应用程序之前，通过风险级别警告安全地消除任何设备的膨胀。 | See project | [GitHub 源码](https://github.com/hiradomidvar-beep/system-app-remover-sui) |
 | **[systemhelperprobe](https://github.com/Mrkalilunx/systemhelperprobe)** | SystemHelper (com.mobiletools.systemhelper) RegisterHelperService导出服务绑定无权限保护的器覆写PoC | MIT | [GitHub 源码](https://github.com/Mrkalilunx/systemhelperprobe) |
 | **[systemmonitor-app](https://github.com/overnightcoder219/systemmonitor-app)** | SystemMonitor - 位置和 rilis APK | See project | [GitHub 源码](https://github.com/overnightcoder219/systemmonitor-app) |
@@ -1406,6 +1431,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[tesla-droid-app](https://github.com/tesladroid11/tesla-droid-app)** | 适用于 Tesla 信息娱乐屏幕的高级 Android 显示镜像和车辆集成 | Apache-2.0 | [GitHub 源码](https://github.com/tesladroid11/tesla-droid-app) |
 | **[ThermalCompanion](https://github.com/nhan2k91221/ThermalCompanion)** | Android热能、电源和FPS监视器，带有设备上会话录制和本地LAN Web控制面板（ Kotlin、Jetpack Compose、Shizuku ） | AGPL-3.0 | [GitHub 源码](https://github.com/nhan2k91221/ThermalCompanion) |
 | **[ThermalHunter](https://github.com/zss66/ThermalHunter)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/zss66/ThermalHunter) |
+| **[ThermoScope](https://github.com/rzkyydev/ThermoScope)** | 通过 ADB 进行 Android 温度和功耗诊断。查找导致过热和电池电量消耗的应用程序，无需 Root 权限。 | Apache-2.0 | [GitHub 源码](https://github.com/rzkyydev/ThermoScope) |
 | **[This-is-Recorder](https://github.com/soctrungkien/This-is-Recorder)** | 这是一款基于 Kotlin 的 Android 录音机，支持 Miuix。 Hỗ trợ 2 chế độ Chuẩn (MediaProjection) và Screenrecord (ADB/Shizuku/Root) không cần hộp thoại cấp quyền, tùy chỉnh âmthanh linh hoạt, hiệu ứng kính mờ và mã nguồn mở MIT。 | MIT | [GitHub 源码](https://github.com/soctrungkien/This-is-Recorder) |
 | **[thor-clips](https://github.com/abdulazizaaalkadi-cmyk/thor-clips)** | 专门针对艾因托尔的剪辑功能类似于奖牌剪辑。 | See project | [GitHub 源码](https://github.com/abdulazizaaalkadi-cmyk/thor-clips) |
 | **[thorutil](https://github.com/popcat19/thorutil)** | AYN Thor IME pin persist + 适用于 Android 双屏游戏手柄的本机鼠标 emu | Apache-2.0 | [GitHub 源码](https://github.com/popcat19/thorutil) |
@@ -1435,6 +1461,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[turbo-optimizer](https://github.com/barrydash21-beep/turbo-optimizer)** | 使用 Kotlin 和 Jetpack Compose 构建的开源 Android 系统性能优化实用程序。演示设备资源管理、通过 Shizuku API 进行的系统状态恢复以及本地环回网络流量过滤。严格用于设备级优化和教育研究。 | MIT | [GitHub 源码](https://github.com/barrydash21-beep/turbo-optimizer) |
 | **[TurboKn](https://github.com/Souzzaaxzy/TurboKn)** | Android 应用程序（Kotlin + Compose）可以通过 Shizuku、sem root 进行游戏。视觉武士从来没有。 | See project | [GitHub 源码](https://github.com/Souzzaaxzy/TurboKn) |
 | **[TurboOverlay](https://github.com/Priyanshu75799/TurboOverlay)** | 一款由 Shizuku 提供支持的轻量级实时 Android 性能和系统监控悬浮窗口。 | Apache-2.0 | [GitHub 源码](https://github.com/Priyanshu75799/TurboOverlay) |
+| **[TuxunAssist](https://github.com/liyuzhou79-star/TuxunAssist)** | 同屏协助工具：同一局域网内，经双方明确同意后共享屏幕并远程协助操作。免费开源。 | GPL-3.0 | [GitHub 源码](https://github.com/liyuzhou79-star/TuxunAssist) |
 | **[tv](https://github.com/drauch69-cmd/tv)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/drauch69-cmd/tv) |
 | **[tv-debloat](https://github.com/JoaoAntunesss/tv-debloat)** | 桌面应用程序（Python + Tkinter）通过无线 ADB 可逆地清理 Android TV。第一个版本；参见 TV-Debloat-designUNIQUE。 | See project | [GitHub 源码](https://github.com/JoaoAntunesss/tv-debloat) |
 | **[tv-home-universal](https://github.com/destradess/tv-home-universal)** | 一个最小的 Android TV 和 Google TV 启动器，带有液体玻璃 UI、可定制的小部件、动画屏幕保护程序和远程友好的控件。 | See project | [GitHub 源码](https://github.com/destradess/tv-home-universal) |
@@ -1472,6 +1499,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[Verdroid](https://github.com/chr243/Verdroid)** | 适用于 Android 的设备上 AI 代理，针对免费 OpenRouter/Kilo 模型进行了调整，具有自动模型/密钥回退和速率限制恢复功能。工具：通过 HTTP 进行网络搜索/获取、Termux 中的 bash/Python（可选无头 Chromium + Selenium）、Shizuku/rish shell、辅助功能、电子书翻译、Documents/Verdroid、Git、加密市场数据。没有后端。 | See project | [GitHub 源码](https://github.com/chr243/Verdroid) |
 | **[Verdroid](https://github.com/Chirochiro66/Verdroid)** | 适用于 Android 的设备上 AI 代理，针对免费 OpenRouter/Kilo 模型进行了调整，具有自动模型/密钥回退和速率限制恢复功能。工具：通过 HTTP 进行网络搜索/获取、Termux 中的 bash/Python（可选无头 Chromium + Selenium）、Shizuku/rish shell、辅助功能、电子书翻译、Documents/Verdroid、Git、加密市场数据。没有后端。 | See project | [GitHub 源码](https://github.com/Chirochiro66/Verdroid) |
 | **[verified-android-apps](https://github.com/2113apps/verified-android-apps)** | 开源 Android 应用程序，其 APK 经过签名检查并扫描跟踪器。从 2113 应用程序自动更新。 | See project | [GitHub 源码](https://github.com/2113apps/verified-android-apps) |
+| **[Vertex-android-ai-agent](https://github.com/ethan71950701/Vertex-android-ai-agent)** | 与 Shizuku 兼容的 Android 工具。 | Apache-2.0 | [GitHub 源码](https://github.com/ethan71950701/Vertex-android-ai-agent) • [下载发布](https://github.com/ethan71950701/Vertex-android-ai-agent/releases) |
 | **[veyro-debloat-engine](https://github.com/skvsmdarman/veyro-debloat-engine)** | 与 Shizuku 兼容的 Android 工具。 | MIT | [GitHub 源码](https://github.com/skvsmdarman/veyro-debloat-engine) |
 | **[VFont](https://github.com/SubmitCodes/VFont)** | 支持的 Vivo/iQOO 手机的原生字体、图标和本地主题。雫，无根。通用安卓 APK。 | See project | [GitHub 源码](https://github.com/SubmitCodes/VFont) |
 | **[vibe-debug](https://github.com/xom11/vibe-debug)** | 适用于 Android 的零互联网 1-tap USB 和无线调试开关（快速设置图块、1x1 小部件、干净启动和自动关闭计时器） | GPL-3.0 | [GitHub 源码](https://github.com/xom11/vibe-debug) |
@@ -1485,6 +1513,7 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 | **[Virtual-Xbox-Controller-Android](https://github.com/misakidebugged/Virtual-Xbox-Controller-Android)** | 该应用程序可让您使用 Shizuku 将 HID/Xinput 通用控制器以及 Steam 控制器转变为系统范围的 Xbox 360 控制器 | See project | [GitHub 源码](https://github.com/misakidebugged/Virtual-Xbox-Controller-Android) |
 | **[VirtuMic](https://github.com/IndiTheo/VirtuMic)** | 适用于Android™的虚拟麦克风（镜像自：www.gitlab.com/IndiDevs/VirtuMic） | MIT | [GitHub 源码](https://github.com/IndiTheo/VirtuMic) |
 | **[vivo-HighRefresh-NoRoot](https://github.com/AndroPlus-org/vivo-HighRefresh-NoRoot)** | 适用于adb上的vivo/iQOO手机的无根144Hz +刷新率 | MIT | [GitHub 源码](https://github.com/AndroPlus-org/vivo-HighRefresh-NoRoot) |
+| **[vivo-netmode](https://github.com/Gamchikot/vivo-netmode)** | 通过Shizuku为Android/vivo提供的网络模式切换器：LTE、3G、2G、5G（按SIM卡），无需Root权限 | MIT | [GitHub 源码](https://github.com/Gamchikot/vivo-netmode) • [下载发布](https://github.com/Gamchikot/vivo-netmode/releases) |
 | **[vivo-nfc-switch](https://github.com/hiiamtrong/vivo-nfc-switch)** | 通过应用程序、快速设置磁贴或智能按钮，一键切换 vivo 手机（OriginOS）上的默认 NFC 支付钱包：vivo 钱包、Google Pay 等。 | MIT | [GitHub 源码](https://github.com/hiiamtrong/vivo-nfc-switch) |
 | **[vivo144](https://github.com/alexssandro56/vivo144)** | 与 Shizuku 兼容的 Android 工具。 | See project | [GitHub 源码](https://github.com/alexssandro56/vivo144) |
 | **[voice-sip-agent-selfhost](https://github.com/Hinduc0der/voice-sip-agent-selfhost)** | “设备本身”电话网关（分叉）：来自家庭 SIM 卡的来电和短信通过互联网到达您。无需root（Android 13+，Shizuku），内置SIP注册器，密码保护。 | GPL-2.0 | [GitHub 源码](https://github.com/Hinduc0der/voice-sip-agent-selfhost) |
@@ -1577,16 +1606,16 @@ Shizuku allows normal Android apps to access powerful system APIs through **ADB 
 
 | App | Developer | Version | Released | APK | Upstream |
 |:---|:---|:---|:---|:---|:---|
-| ⚡ **mywork** | z2846852 | `v0.2.419` | 2026-12-01 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/mywork-v0.2.419) | [Upstream](https://github.com/z2846852/mywork/releases) |
-| ⚡ **Quve** | 南北商行 | `v1.10.1` | 2026-12-01 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/quve-v1.10.1) | [Upstream](https://github.com/nanbeimerco/Quve/releases) |
-| ⚡ **Bloo** | 服务器重置 | `build-4518` | 2026-12-01 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/bloo-build-4518) | [Upstream](https://github.com/ServerReset/Bloo/releases) |
-| ⚡ **WG Tunnel** | wgtunnel | `5.10.0` | 2026-12-01 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/wg-tunnel-5.10.0) | [Upstream](https://github.com/wgtunnel/wgtunnel/releases) |
-| ⚡ **android** | wgtunnel | `5.10.0` | 2026-12-01 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/android-5.10.0) | [Upstream](https://github.com/wgtunnel/android/releases) |
-| ⚡ **Aharou** | 520胡湘丽 | `v2.81.0` | 2026-12-01 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/aharou-v2.81.0) | [Upstream](https://github.com/520huxiangli/Aharou/releases) |
-| ⚡ **VantaCode-Desktop** | 惠蒸 | `v5.9.15` | 2026-12-01 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/vantacode-desktop-v5.9.15) | [Upstream](https://github.com/Hye-steam/VantaCode-Desktop/releases) |
-| ⚡ **live-subtitle** | 史蒂夫19860004 | `build-26` | 2026-12-01 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/live-subtitle-build-26) | [Upstream](https://github.com/steve19860004/live-subtitle/releases) |
-| ⚡ **shiroikuma-jiyusagyoban** | 白熊0 | `1.0.0+2026-11-26.20-07.g734d4dbe+031` | 2026-12-01 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/shiroikuma-jiyusagyoban-1.0.0-2026-11-26.20-07.g734d4dbe-031) | [Upstream](https://github.com/ShiroiKuma0/shiroikuma-jiyusagyoban/releases) |
-| ⚡ **Shuttle** | jawsh207 | `v0.2.7` | 2026-12-01 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/shuttle-v0.2.7) | [Upstream](https://github.com/jawsh207/Shuttle/releases) |
+| ⚡ **SIP2IM** | copypasteltd | `v0.1.0` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/sip2im-v0.1.0) | [Upstream](https://github.com/copypasteltd/SIP2IM/releases) |
+| ⚡ **AnyShot** | matheeshaera-beep | `v3.7.2` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/anyshot-v3.7.2) | [Upstream](https://github.com/matheeshaera-beep/AnyShot/releases) |
+| ⚡ **RocoEQ** | RocoPlayer | `v0.1.0` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/rocoeq-v0.1.0) | [Upstream](https://github.com/RocoPlayer/RocoEQ/releases) |
+| ⚡ **Liubai** | nlhaiuy | `v1.0.109` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/liubai-v1.0.109) | [Upstream](https://github.com/nlhaiuy/Liubai/releases) |
+| ⚡ **Android-Virtual-Gamepad** | 武马荃 | `v2.7.0` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/android-virtual-gamepad-v2.7.0) | [Upstream](https://github.com/vumaquan/Android-Virtual-Gamepad/releases) |
+| ⚡ **GhostPad** | Foxnet-Lab | `v3.1` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/ghostpad-v3.1) | [Upstream](https://github.com/Foxnet-Lab/GhostPad/releases) |
+| ⚡ **SysReadout-Monitor** | 安德斯尼 | `v0.2.0` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/sysreadout-monitor-v0.2.0) | [Upstream](https://github.com/AndSni/SysReadout-Monitor/releases) |
+| ⚡ **NukeColoros** | Aashu731 | `1.2` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/nukecoloros-1.2) | [Upstream](https://github.com/Aashu731/NukeColoros/releases) |
+| ⚡ **Bug-Passport** | Mohit007Jahan | `v1.0.0` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/bug-passport-v1.0.0) | [Upstream](https://github.com/Mohit007Jahan/Bug-Passport/releases) |
+| ⚡ **ShizuTalk** | yogevx | `v0.3.0` | 2026-12-02 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/shizutalk-v0.3.0) | [Upstream](https://github.com/yogevx/ShizuTalk/releases) |
 
 </details>
 <!-- RECENT-UPDATES-END -->
