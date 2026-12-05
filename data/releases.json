@@ -3210,22 +3210,22 @@
   },
   "shizako": {
     "source_repository": "xm1437/Shizako",
-    "source_release_id": 469827987,
-    "source_tag": "zako4.01",
-    "source_published_at": "2026-12-04T23:20:05Z",
-    "synced_at": "2026-12-05T05:18:44.017134+00:00",
+    "source_release_id": 470442043,
+    "source_tag": "zako4.02",
+    "source_published_at": "2026-12-05T15:44:10Z",
+    "synced_at": "2026-12-05T19:47:46.350457+00:00",
     "assets": [
       {
-        "source_asset_id": 834396767,
-        "filename": "shizako-zako4.01-release.apk",
-        "original_filename": "shizako-zako4.01-release.apk",
-        "sha256": "822edbcbd6c614b0f517c296a8bff68bcf800524b742b040962055b39ca88126",
-        "file_size": 7650984,
+        "source_asset_id": 837231493,
+        "filename": "shizako-zako4.02-release.apk",
+        "original_filename": "shizako-zako4.02-release.apk",
+        "sha256": "a3a38873b9e9c7d3bc35553e4eef1612b5290f183550a9cfd02490d42f198de9",
+        "file_size": 7637480,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "shizako-zako4.01",
-    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/shizako-zako4.01"
+    "mirror_release_tag": "shizako-zako4.02",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/shizako-zako4.02"
   },
   "aether": {
     "source_repository": "Zhou-Shilin/Aether",
@@ -33386,5 +33386,276 @@
     ],
     "mirror_release_tag": "offsave-v0.3.10",
     "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/offsave-v0.3.10"
+  },
+  "pluck": {
+    "source_repository": "TheBuildShelf/pluck",
+    "source_release_id": 470542134,
+    "source_tag": "v1.2",
+    "source_published_at": "2026-12-05T17:59:01Z",
+    "synced_at": "2026-12-05T19:46:41.448271+00:00",
+    "assets": [
+      {
+        "source_asset_id": 837663251,
+        "filename": "Pluck.apk",
+        "original_filename": "Pluck.apk",
+        "sha256": "ff9145116d81c88107a79bd020729f867f1dd7ded83237fb6b84461b5b3bdb26",
+        "file_size": 33256,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "pluck-v1.2",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/pluck-v1.2"
+  },
+  "nearside": {
+    "source_repository": "ramiejleh/Nearside",
+    "source_release_id": 470540346,
+    "source_tag": "v0.9.0",
+    "source_published_at": "2026-12-05T17:56:01Z",
+    "synced_at": "2026-12-05T19:46:45.114928+00:00",
+    "assets": [
+      {
+        "source_asset_id": 837654754,
+        "filename": "Nearside-phone.apk",
+        "original_filename": "Nearside-phone.apk",
+        "sha256": "4310a0f5b5c3071967ea062d831061004317f924631b19f9f9c7edbabec6fd34",
+        "file_size": 2651222,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "nearside-v0.9.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/nearside-v0.9.0"
+  },
+  "gendev-button-rescue": {
+    "source_repository": "isengisengdevcok/GENDEV-BUTTON-RESCUE",
+    "source_release_id": 470585209,
+    "source_tag": "v1.0.0",
+    "source_published_at": "2026-12-05T19:06:48Z",
+    "synced_at": "2026-12-05T19:46:50.502246+00:00",
+    "assets": [
+      {
+        "source_asset_id": 837879184,
+        "filename": "Gendev-Button-Rescue-v1.0.0.apk",
+        "original_filename": "Gendev-Button-Rescue-v1.0.0.apk",
+        "sha256": "2ea7f6fe5016f48d9042e543c9887c34a63c82a5717784d2904246f0fa825f51",
+        "file_size": 42021043,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "gendev-button-rescue-v1.0.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/gendev-button-rescue-v1.0.0"
+  },
+  "fq": {
+    "source_repository": "noway1467/fq",
+    "source_release_id": 468106151,
+    "source_tag": "0.9.8-fix",
+    "source_published_at": "2026-12-03T17:32:41Z",
+    "synced_at": "2026-12-05T19:46:53.998561+00:00",
+    "assets": [
+      {
+        "source_asset_id": 828268538,
+        "filename": "FeiQ-android-0.9.8.apk",
+        "original_filename": "FeiQ-android-0.9.8.apk",
+        "sha256": "be4952174f0042faaa0efb20a79f5b9b01cb720a2158d34ae52bea2687a84e85",
+        "file_size": 515850,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "fq-0.9.8-fix",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/fq-0.9.8-fix"
+  },
+  "s23-ultimate": {
+    "source_repository": "FoxxoOwO/s23-ultimate",
+    "source_release_id": 470567640,
+    "source_tag": "v4.0",
+    "source_published_at": "2026-12-05T18:38:23Z",
+    "synced_at": "2026-12-05T19:46:59.582291+00:00",
+    "assets": [
+      {
+        "source_asset_id": 837790692,
+        "filename": "S23_LSPosed_Enhancer_v4.0.apk",
+        "original_filename": "S23_LSPosed_Enhancer_v4.0.apk",
+        "sha256": "3d8e6722e2cdb4abdd620dfc8e25b04b4cfd402f814252413b37a351c5be3e2a",
+        "file_size": 36749462,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "s23-ultimate-v4.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/s23-ultimate-v4.0"
+  },
+  "a2z-droidhub": {
+    "source_repository": "princemdaakif/A2Z-DroidHub",
+    "source_release_id": 470553115,
+    "source_tag": "v2.0.0-build.4",
+    "source_published_at": "2026-12-05T18:15:51Z",
+    "synced_at": "2026-12-05T19:47:29.357192+00:00",
+    "assets": [
+      {
+        "source_asset_id": 837720336,
+        "filename": "A2Z-DroidHub-full.apk",
+        "original_filename": "A2Z-DroidHub-full.apk",
+        "sha256": "254cf014194cf8da4a324f1d4eca4ee8adb92f1314c9f85f6d3944b32051ce7d",
+        "file_size": 165282324,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 837720337,
+        "filename": "A2Z-DroidHub-lite.apk",
+        "original_filename": "A2Z-DroidHub-lite.apk",
+        "sha256": "76db2db3983c9fc42bd6e2a4f8536e975714c6144260b31412289b7f652f0981",
+        "file_size": 165242802,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 837720333,
+        "filename": "app-release.apk",
+        "original_filename": "app-release.apk",
+        "sha256": "254cf014194cf8da4a324f1d4eca4ee8adb92f1314c9f85f6d3944b32051ce7d",
+        "file_size": 165282324,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "a2z-droidhub-v2.0.0-build.4",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/a2z-droidhub-v2.0.0-build.4"
+  },
+  "recomp-save-sync": {
+    "source_repository": "harleybong/recomp-save-sync",
+    "source_release_id": 470580789,
+    "source_tag": "recomp-save-sync",
+    "source_published_at": "2026-12-05T19:02:09Z",
+    "synced_at": "2026-12-05T19:47:34.873224+00:00",
+    "assets": [
+      {
+        "source_asset_id": 837858965,
+        "filename": "recomp-save-sync.v1.0.0.apk",
+        "original_filename": "recomp-save-sync.v1.0.0.apk",
+        "sha256": "601755aa3a817f4764c4243e1190d872151bfd31ea2c520cd7a72641d5dcebf1",
+        "file_size": 4103017,
+        "architecture": "unknown"
+      },
+      {
+        "source_asset_id": 837864140,
+        "filename": "recomp-save-sync.v1.0.1.apk",
+        "original_filename": "recomp-save-sync.v1.0.1.apk",
+        "sha256": "601755aa3a817f4764c4243e1190d872151bfd31ea2c520cd7a72641d5dcebf1",
+        "file_size": 4103017,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "recomp-save-sync-recomp-save-sync",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/recomp-save-sync-recomp-save-sync"
+  },
+  "exynos-usb-video": {
+    "source_repository": "nayrDEV/Exynos-USB-Video",
+    "source_release_id": 470596539,
+    "source_tag": "v0.3.0",
+    "source_published_at": "2026-12-05T19:25:24Z",
+    "synced_at": "2026-12-05T19:47:38.550745+00:00",
+    "assets": [
+      {
+        "source_asset_id": 837935187,
+        "filename": "ExynosXclipseDisplay-Android.apk",
+        "original_filename": "ExynosXclipseDisplay-Android.apk",
+        "sha256": "ceb17b7fc8efdf5150053d82aeab764bb4ac798bd426540cdeb62b7c76779f45",
+        "file_size": 5376635,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "exynos-usb-video-v0.3.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/exynos-usb-video-v0.3.0"
+  },
+  "yousj-market": {
+    "source_repository": "yousj666/yousj-market",
+    "source_release_id": 470609289,
+    "source_tag": "v2.5.3",
+    "source_published_at": "2026-12-05T19:46:30Z",
+    "synced_at": "2026-12-05T19:47:42.051060+00:00",
+    "assets": [
+      {
+        "source_asset_id": 838002705,
+        "filename": "YousjMarket-v2.5.3.293.apk",
+        "original_filename": "YousjMarket-v2.5.3.293.apk",
+        "sha256": "6b0cb42f2d3e2c32581ed484a4099b64c4cf1150b6e11c11ab321efb31b61088",
+        "file_size": 3895365,
+        "architecture": "arm64-v8a, armeabi-v7a"
+      }
+    ],
+    "mirror_release_tag": "yousj-market-v2.5.3",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/yousj-market-v2.5.3"
+  },
+  "freeform-window": {
+    "source_repository": "YuNaiAFK/Freeform-window",
+    "source_release_id": 470589491,
+    "source_tag": "v0.7.11",
+    "source_published_at": "2026-12-05T19:13:43Z",
+    "synced_at": "2026-12-05T19:47:49.560122+00:00",
+    "assets": [
+      {
+        "source_asset_id": 837898859,
+        "filename": "Freeform-window-v0.7.11-Sidebar.apk",
+        "original_filename": "Freeform-window-v0.7.11-Sidebar.apk",
+        "sha256": "5090bc6fa35b0f525381f23c43338c7ed79eeb4abd33facb4c8bfc7110116cad",
+        "file_size": 111638,
+        "architecture": "arm64-v8a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "freeform-window-v0.7.11",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/freeform-window-v0.7.11"
+  },
+  "e7m": {
+    "source_repository": "Kirep-06/E7M",
+    "source_release_id": 470440684,
+    "source_tag": "v1.0.1",
+    "source_published_at": "2026-12-05T15:42:15Z",
+    "synced_at": "2026-12-05T19:47:58.525931+00:00",
+    "assets": [
+      {
+        "source_asset_id": 837222994,
+        "filename": "E7M-android-v1.0.1.apk",
+        "original_filename": "E7M-android-v1.0.1.apk",
+        "sha256": "e0ba5e3b39332f5235d938f2285dba8ca31eb922ddb9ed8c2fefab4b32d9be32",
+        "file_size": 107572154,
+        "architecture": "arm64-v8a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "e7m-v1.0.1",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/e7m-v1.0.1"
+  },
+  "batteryscope": {
+    "source_repository": "H-9W/batteryscope",
+    "source_release_id": 470443002,
+    "source_tag": "v1.0.0",
+    "source_published_at": "2026-12-05T15:45:32Z",
+    "synced_at": "2026-12-05T19:48:01.874004+00:00",
+    "assets": [
+      {
+        "source_asset_id": 837235843,
+        "filename": "BatteryScope-1.0.0.apk",
+        "original_filename": "BatteryScope-1.0.0.apk",
+        "sha256": "eb6b92f4f8f20f0dc658616d5d47c5b0295a6f08ecfd9b884e9c7d480974827f",
+        "file_size": 382838,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "batteryscope-v1.0.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/batteryscope-v1.0.0"
+  },
+  "owner-toolbox": {
+    "source_repository": "taoxio/owner-toolbox",
+    "source_release_id": 470587847,
+    "source_tag": "v2.2.13",
+    "source_published_at": "2026-12-05T19:10:53Z",
+    "synced_at": "2026-12-05T19:48:05.191973+00:00",
+    "assets": [
+      {
+        "source_asset_id": 837891265,
+        "filename": "OwnerToolbox-2.2.13.apk",
+        "original_filename": "OwnerToolbox-2.2.13.apk",
+        "sha256": "34b880634d3d0cf5e1920677c7bad92415de58aa662a65d4ad299ea011cec68e",
+        "file_size": 189379,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "owner-toolbox-v2.2.13",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/owner-toolbox-v2.2.13"
   }
 }
