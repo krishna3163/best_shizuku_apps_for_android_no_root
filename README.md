@@ -1802,6 +1802,9 @@ A dedicated zero-dependency terminal companion to search 500+ apps, inspect meta
 
 | App | Developer | Version | Released | APK | Upstream |
 |:---|:---|:---|:---|:---|:---|
+| ⚡ **PermGuard** | tsme128d-dev | `v1.0.0` | 2026-12-10 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/permguard-v1.0.0) | [Upstream](https://github.com/tsme128d-dev/PermGuard/releases) |
+| ⚡ **aurora-float** | michinini | `v2.3.0` | 2026-12-10 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/aurora-float-v2.3.0) | [Upstream](https://github.com/michinini/aurora-float/releases) |
+| ⚡ **aura-island** | pixelpulsegb | `v1.0.0` | 2026-12-09 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/aura-island-v1.0.0) | [Upstream](https://github.com/pixelpulsegb/aura-island/releases) |
 | ⚡ **Abyss-Tools** | abyss-tool | `v0.11.86` | 2026-12-09 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/abyss-tools-v0.11.86) | [Upstream](https://github.com/abyss-tool/Abyss-Tools/releases) |
 | ⚡ **Trrn** | UserJoo9 | `v1.0.2` | 2026-12-09 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/trrn-v1.0.2) | [Upstream](https://github.com/UserJoo9/Trrn/releases) |
 | ⚡ **AppOpsShizuku** | pikatchu2k3 | `v1.24.3` | 2026-12-09 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/appopsshizuku-v1.24.3) | [Upstream](https://github.com/pikatchu2k3/AppOpsShizuku/releases) |
@@ -1809,9 +1812,6 @@ A dedicated zero-dependency terminal companion to search 500+ apps, inspect meta
 | ⚡ **Phantom** | zChronoX | `v1.7.0` | 2026-12-09 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/phantom-v1.7.0) | [Upstream](https://github.com/zChronoX/Phantom/releases) |
 | ⚡ **pocket-xr** | pocket-xr | `v1.6.79` | 2026-12-09 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/pocket-xr-v1.6.79) | [Upstream](https://github.com/pocket-xr/pocket-xr/releases) |
 | ⚡ **oneCR** | L-Malakar | `0.3.22` | 2026-12-09 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/onecr-0.3.22) | [Upstream](https://github.com/L-Malakar/oneCR/releases) |
-| ⚡ **edgeswitch** | tbzmike | `v0.1.72` | 2026-12-09 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/edgeswitch-v0.1.72) | [Upstream](https://github.com/tbzmike/edgeswitch/releases) |
-| ⚡ **sunshine** | nanaoniiiii | `v2026.12.10.2` | 2026-12-09 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/sunshine-v2026.12.10.2) | [Upstream](https://github.com/nanaoniiiii/sunshine/releases) |
-| ⚡ **s23-ultimate** | FoxxoOwO | `v4.4` | 2026-12-09 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/s23-ultimate-v4.4) | [Upstream](https://github.com/FoxxoOwO/s23-ultimate/releases) |
 
 </details>
 <!-- RECENT-UPDATES-END -->
