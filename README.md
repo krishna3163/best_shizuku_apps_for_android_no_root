@@ -1858,16 +1858,16 @@ A dedicated zero-dependency terminal companion to search 500+ apps, inspect meta
 
 | App | Developer | Version | Released | APK | Upstream |
 |:---|:---|:---|:---|:---|:---|
-| ⚡ **kirizuku** | kasimeka | `v1.10.2` | 2026-12-11 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/kirizuku-v1.10.2) | [Upstream](https://github.com/kasimeka/kirizuku/releases) |
-| ⚡ **antigravity-go** | dwicao | `v1.0.98` | 2026-12-11 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/antigravity-go-v1.0.98) | [Upstream](https://github.com/dwicao/antigravity-go/releases) |
-| ⚡ **Abyss-Tools** | abyss-tool | `v0.12.18` | 2026-12-11 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/abyss-tools-v0.12.18) | [Upstream](https://github.com/abyss-tool/Abyss-Tools/releases) |
-| ⚡ **phone-server** | mecheri-abdellatif-dz | `v1.0.22` | 2026-12-11 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/phone-server-v1.0.22) | [Upstream](https://github.com/mecheri-abdellatif-dz/phone-server/releases) |
-| ⚡ **hok-ace-patch** | halixm-dev | `android-v2.1.3.2` | 2026-12-11 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/hok-ace-patch-android-v2.1.3.2) | [Upstream](https://github.com/halixm-dev/hok-ace-patch/releases) |
-| ⚡ **Bloo** | ServerReset | `build-5144` | 2026-12-11 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/bloo-build-5144) | [Upstream](https://github.com/ServerReset/Bloo/releases) |
-| ⚡ **ShellMind** | WeiQiLuo-DS | `v3.2.0` | 2026-12-11 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/shellmind-v3.2.0) | [Upstream](https://github.com/WeiQiLuo-DS/ShellMind/releases) |
-| ⚡ **cloud-u-android** | diegonmarcos | `cloud-comms-mail-20261211.074118` | 2026-12-11 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/cloud-u-android-cloud-comms-mail-20261211.074118) | [Upstream](https://github.com/diegonmarcos/cloud-u-android/releases) |
-| ⚡ **cloudy-u-android** | diegonmarcos | `cloud-comms-mail-20261211.074118` | 2026-12-11 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/cloudy-u-android-cloud-comms-mail-20261211.074118) | [Upstream](https://github.com/diegonmarcos/cloudy-u-android/releases) |
-| ⚡ **NFCToolbox** | yz8023 | `v1.4.6` | 2026-12-11 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/nfctoolbox-v1.4.6) | [Upstream](https://github.com/yz8023/NFCToolbox/releases) |
+| ⚡ **dsh-go-1.7.0-reconnect-patch** | biuini | `v1.8.2-r5` | 2026-12-12 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/dsh-go-1-7-0-reconnect-patch-v1.8.2-r5) | [Upstream](https://github.com/biuini/dsh-go-1.7.0-reconnect-patch/releases) |
+| ⚡ **Morphe** | SYLONG7708 | `blue-m-2026100937` | 2026-12-12 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/morphe-blue-m-2026100937) | [Upstream](https://github.com/SYLONG7708/Morphe/releases) |
+| ⚡ **END2120-PadViewer** | END2120 | `latest` | 2026-12-12 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/end2120-padviewer-latest) | [Upstream](https://github.com/END2120/END2120-PadViewer/releases) |
+| ⚡ **GalaxyUpdateControl** | smartbenemanager | `v1.8` | 2026-12-12 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/galaxyupdatecontrol-v1.8) | [Upstream](https://github.com/smartbenemanager/GalaxyUpdateControl/releases) |
+| ⚡ **adhunt** | kikuchann2002 | `v0.1.0` | 2026-12-12 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/adhunt-v0.1.0) | [Upstream](https://github.com/kikuchann2002/adhunt/releases) |
+| ⚡ **LangSwitchWidget** | eucaGit | `v1.0.0` | 2026-12-12 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/langswitchwidget-v1.0.0) | [Upstream](https://github.com/eucaGit/LangSwitchWidget/releases) |
+| ⚡ **toolbox-mobile** | haaharden | `v2.7.0` | 2026-12-12 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/toolbox-mobile-v2.7.0) | [Upstream](https://github.com/haaharden/toolbox-mobile/releases) |
+| ⚡ **kinetix-android** | rottencheeseyummy | `v1.0.0` | 2026-12-12 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/kinetix-android-v1.0.0) | [Upstream](https://github.com/rottencheeseyummy/kinetix-android/releases) |
+| ⚡ **tv-launcher** | chi20253032 | `v2.0.0` | 2026-12-12 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/tv-launcher-v2.0.0) | [Upstream](https://github.com/chi20253032/tv-launcher/releases) |
+| ⚡ **BiliForge** | Gameflant | `v1.0.4` | 2026-12-12 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/biliforge-v1.0.4) | [Upstream](https://github.com/Gameflant/BiliForge/releases) |
 
 </details>
 <!-- RECENT-UPDATES-END -->
