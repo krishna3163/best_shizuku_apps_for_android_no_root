@@ -1889,16 +1889,16 @@ A dedicated zero-dependency terminal companion to search 500+ apps, inspect meta
 
 | App | Developer | Version | Released | APK | Upstream |
 |:---|:---|:---|:---|:---|:---|
-| ⚡ **smart-explorer** | b1ue-man | `v0.5.222` | 2026-12-12 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/smart-explorer-v0.5.222) | [Upstream](https://github.com/b1ue-man/smart-explorer/releases) |
-| ⚡ **cloud-u-android** | diegonmarcos | `cloud-comms-matrix-20261212.195931` | 2026-12-12 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/cloud-u-android-cloud-comms-matrix-20261212.195931) | [Upstream](https://github.com/diegonmarcos/cloud-u-android/releases) |
-| ⚡ **cloudy-u-android** | diegonmarcos | `cloud-comms-matrix-20261212.195931` | 2026-12-12 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/cloudy-u-android-cloud-comms-matrix-20261212.195931) | [Upstream](https://github.com/diegonmarcos/cloudy-u-android/releases) |
-| ⚡ **Bloo** | ServerReset | `build-5175` | 2026-12-12 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/bloo-build-5175) | [Upstream](https://github.com/ServerReset/Bloo/releases) |
-| ⚡ **adb-phon** | drugoj00 | `v38.0` | 2026-12-12 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/adb-phon-v38.0) | [Upstream](https://github.com/drugoj00/adb-phon/releases) |
-| ⚡ **Good-Utilities** | Alpish08 | `v6.0` | 2026-12-12 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/good-utilities-v6.0) | [Upstream](https://github.com/Alpish08/Good-Utilities/releases) |
-| ⚡ **phone-server** | mecheri-abdellatif-dz | `v1.0.38` | 2026-12-12 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/phone-server-v1.0.38) | [Upstream](https://github.com/mecheri-abdellatif-dz/phone-server/releases) |
-| ⚡ **bigbrother** | lihenggui | `v0.6.3` | 2026-12-12 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/bigbrother-v0.6.3) | [Upstream](https://github.com/lihenggui/bigbrother/releases) |
-| ⚡ **scrollit** | Majkey25 | `v1.0.1` | 2026-12-12 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/scrollit-v1.0.1) | [Upstream](https://github.com/Majkey25/scrollit/releases) |
-| ⚡ **ivo-live** | evilgreenIvo | `v0.79.0` | 2026-12-12 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/ivo-live-v0.79.0) | [Upstream](https://github.com/evilgreenIvo/ivo-live/releases) |
+| ⚡ **launcher-pb** | YuryAle | `v4` | 2026-12-13 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/launcher-pb-v4) | [Upstream](https://github.com/YuryAle/launcher-pb/releases) |
+| ⚡ **muding** | Namialways | `v1.4.1` | 2026-12-13 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/muding-v1.4.1) | [Upstream](https://github.com/Namialways/muding/releases) |
+| ⚡ **a11ymcp** | djjproject | `v2026.12.13-01` | 2026-12-13 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/a11ymcp-v2026.12.13-01) | [Upstream](https://github.com/djjproject/a11ymcp/releases) |
+| ⚡ **apk-editor-pro** | innonex-us | `v1.0.4` | 2026-12-13 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/apk-editor-pro-v1.0.4) | [Upstream](https://github.com/innonex-us/apk-editor-pro/releases) |
+| ⚡ **PhantomVoice** | dafeiyu-ya | `v2.2.9` | 2026-12-13 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/phantomvoice-v2.2.9) | [Upstream](https://github.com/dafeiyu-ya/PhantomVoice/releases) |
+| ⚡ **Aperio** | lxm5440-ai | `v2.3.47+134` | 2026-12-13 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/aperio-v2.3.47-134) | [Upstream](https://github.com/lxm5440-ai/Aperio/releases) |
+| ⚡ **WAWIctrl** | soka575-wawa | `v1.0.1` | 2026-12-13 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/wawictrl-v1.0.1) | [Upstream](https://github.com/soka575-wawa/WAWIctrl/releases) |
+| ⚡ **plus-key** | Aztec2251 | `v2.97` | 2026-12-13 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/plus-key-v2.97) | [Upstream](https://github.com/Aztec2251/plus-key/releases) |
+| ⚡ **VoAny** | pccr10001 | `v0.3.0` | 2026-12-13 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/voany-v0.3.0) | [Upstream](https://github.com/pccr10001/VoAny/releases) |
+| ⚡ **Pulse** | xUmutKx | `v2.5.6` | 2026-12-13 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/pulse-v2.5.6) | [Upstream](https://github.com/xUmutKx/Pulse/releases) |
 
 </details>
 <!-- RECENT-UPDATES-END -->
