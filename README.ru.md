@@ -6,12 +6,11 @@
 
 ### Откройте для себя лучшие приложения Shizuku, альтернативы Root, утилиты беспроводного ADB и инструменты для продвинутых пользователей
 
-[![GitHub stars](https://img.shields.io/github/stars/krishna3163/shizuku-apps-root-alternative?style=for-the-badge&logo=github)](https://github.com/krishna3163/shizuku-apps-root-alternative/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/krishna3163/shizuku-apps-root-alternative?style=for-the-badge&logo=github)](https://github.com/krishna3163/shizuku-apps-root-alternative/network)
-[![GitHub license](https://img.shields.io/github/license/krishna3163/shizuku-apps-root-alternative?style=for-the-badge)](https://github.com/krishna3163/shizuku-apps-root-alternative/blob/main/LICENSE)
-[![GitHub last commit](https://img.shields.io/github/last-commit/krishna3163/shizuku-apps-root-alternative?style=for-the-badge&logo=github)](https://github.com/krishna3163/shizuku-apps-root-alternative/commits)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge)](https://github.com/krishna3163/shizuku-apps-root-alternative/pulls)
-[![Community](https://img.shields.io/badge/Community-Contributions-blue?style=for-the-badge)](https://github.com/krishna3163/shizuku-apps-root-alternative/issues)
+[![GitHub stars](https://img.shields.io/github/stars/krishna3163/best_shizuku_apps_for_android_no_root?style=for-the-badge&logo=github)](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/krishna3163/best_shizuku_apps_for_android_no_root?style=for-the-badge&logo=github)](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/network)
+[![GitHub last commit](https://img.shields.io/github/last-commit/krishna3163/best_shizuku_apps_for_android_no_root?style=for-the-badge&logo=github)](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/commits)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge)](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/pulls)
+[![Community](https://img.shields.io/badge/Community-Contributions-blue?style=for-the-badge)](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/issues)
 <br>
 [![Telegram](https://img.shields.io/badge/Telegram-@kk3163019-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/kk3163019)
 [![Instagram](https://img.shields.io/badge/Instagram-@krishna.0858-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/krishna.0858/?hl=en)
