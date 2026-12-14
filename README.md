@@ -1918,16 +1918,16 @@ A dedicated zero-dependency terminal companion to search 500+ apps, inspect meta
 
 | App | Developer | Version | Released | APK | Upstream |
 |:---|:---|:---|:---|:---|:---|
-| ⚡ **AudioPlayer** | FDzaki-dev | `v1.12.25-run738` | 2026-12-13 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/audioplayer-v1.12.25-run738) | [Upstream](https://github.com/FDzaki-dev/AudioPlayer/releases) |
-| ⚡ **phone-server** | mecheri-abdellatif-dz | `v1.0.42` | 2026-12-13 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/phone-server-v1.0.42) | [Upstream](https://github.com/mecheri-abdellatif-dz/phone-server/releases) |
-| ⚡ **ShizukuAutoStart** | Shroud15 | `v1.6.4` | 2026-12-13 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/shizukuautostart-v1.6.4) | [Upstream](https://github.com/Shroud15/ShizukuAutoStart/releases) |
-| ⚡ **suixing** | zeng6125-rgb | `v0.9.17` | 2026-12-13 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/suixing-v0.9.17) | [Upstream](https://github.com/zeng6125-rgb/suixing/releases) |
-| ⚡ **termux-ai-harness** | Huangqia123 | `v1.8.0` | 2026-12-13 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/termux-ai-harness-v1.8.0) | [Upstream](https://github.com/Huangqia123/termux-ai-harness/releases) |
-| ⚡ **edgeswitch** | tbzmike | `v0.1.100` | 2026-12-13 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/edgeswitch-v0.1.100) | [Upstream](https://github.com/tbzmike/edgeswitch/releases) |
-| ⚡ **AstralParty.Toys.Android** | higashitaniyume | `v2.1.0` | 2026-12-13 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/astralparty-toys-android-v2.1.0) | [Upstream](https://github.com/higashitaniyume/AstralParty.Toys.Android/releases) |
-| ⚡ **AnyShot** | matheeshaera-beep | `v3.9.1` | 2026-12-13 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/anyshot-v3.9.1) | [Upstream](https://github.com/matheeshaera-beep/AnyShot/releases) |
-| ⚡ **TerraXaleid** | Dragrowl | `v0.1.1-patch.1` | 2026-12-13 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/terraxaleid-v0.1.1-patch.1) | [Upstream](https://github.com/Dragrowl/TerraXaleid/releases) |
-| ⚡ **tap-to-pay** | marwanehab98 | `v2.2.0` | 2026-12-13 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/tap-to-pay-v2.2.0) | [Upstream](https://github.com/marwanehab98/tap-to-pay/releases) |
+| ⚡ **zs-profil** | szsolt76 | `v2.0.0-alpha2` | 2026-12-14 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/zs-profil-v2.0.0-alpha2) | [Upstream](https://github.com/szsolt76/zs-profil/releases) |
+| ⚡ **access-tech-hub** | prasanththonikkuzhiyil-png | `v1.15` | 2026-12-14 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/access-tech-hub-v1.15) | [Upstream](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases) |
+| ⚡ **app-frezzer** | antonidev0 | `ultima` | 2026-12-14 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/app-frezzer-ultima) | [Upstream](https://github.com/antonidev0/app-frezzer/releases) |
+| ⚡ **AutoApp** | KONAPKU0 | `v1.4.0` | 2026-12-14 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/autoapp-v1.4.0) | [Upstream](https://github.com/KONAPKU0/AutoApp/releases) |
+| ⚡ **fish-anchor** | aozhenyu666-cmyk | `v26.9.8` | 2026-12-14 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/fish-anchor-v26.9.8) | [Upstream](https://github.com/aozhenyu666-cmyk/fish-anchor/releases) |
+| ⚡ **InputSwitch** | Timqt | `v1.4.0` | 2026-12-14 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/inputswitch-v1.4.0) | [Upstream](https://github.com/Timqt/InputSwitch/releases) |
+| ⚡ **hachineo** | chenshi723 | `v0.3.3` | 2026-12-14 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/hachineo-v0.3.3) | [Upstream](https://github.com/chenshi723/hachineo/releases) |
+| ⚡ **CredSwitcher** | LittleMiaoo | `v1.0.0` | 2026-12-14 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/credswitcher-v1.0.0) | [Upstream](https://github.com/LittleMiaoo/CredSwitcher/releases) |
+| ⚡ **Floating-window** | Scripting-404 | `latest` | 2026-12-14 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/floating-window-latest) | [Upstream](https://github.com/Scripting-404/Floating-window/releases) |
+| ⚡ **PrivateDNSGuard** | lslyfrndzsg-crypto | `v1.1.11` | 2026-12-14 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/privatednsguard-v1.1.11) | [Upstream](https://github.com/lslyfrndzsg-crypto/PrivateDNSGuard/releases) |
 
 </details>
 <!-- RECENT-UPDATES-END -->
