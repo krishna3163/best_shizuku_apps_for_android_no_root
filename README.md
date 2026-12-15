@@ -1947,16 +1947,16 @@ A dedicated zero-dependency terminal companion to search 500+ apps, inspect meta
 
 | App | Developer | Version | Released | APK | Upstream |
 |:---|:---|:---|:---|:---|:---|
-| ⚡ **helper-for-morphe** | rushiranpise | `v7.3.1` | 2026-12-15 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/helper-for-morphe-v7.3.1) | [Upstream](https://github.com/rushiranpise/helper-for-morphe/releases) |
-| ⚡ **BatteryWatch** | FoxSoftware-code | `v1.4.1` | 2026-12-15 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/batterywatch-v1.4.1) | [Upstream](https://github.com/FoxSoftware-code/BatteryWatch/releases) |
-| ⚡ **OpalDesk** | lengsukq | `v1.0.41` | 2026-12-14 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/opaldesk-v1.0.41) | [Upstream](https://github.com/lengsukq/OpalDesk/releases) |
-| ⚡ **Morphe** | SYLONG7708 | `symorphe-v1.1.366` | 2026-12-14 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/morphe-symorphe-v1.1.366) | [Upstream](https://github.com/SYLONG7708/Morphe/releases) |
-| ⚡ **Hermes Agent** | adybag14-cyber | `v0.13.163` | 2026-12-14 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/hermes-agent-v0.13.163) | [Upstream](https://github.com/adybag14-cyber/hermes-agent/releases) |
-| ⚡ **ShellMind** | WeiQiLuo-DS | `v3.4.0` | 2026-12-14 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/shellmind-v3.4.0) | [Upstream](https://github.com/WeiQiLuo-DS/ShellMind/releases) |
-| ⚡ **droidboost-web** | robyy2k | `v1.4.1` | 2026-12-14 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/droidboost-web-v1.4.1) | [Upstream](https://github.com/robyy2k/droidboost-web/releases) |
-| ⚡ **Pulse** | xUmutKx | `v2.6.5` | 2026-12-14 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/pulse-v2.6.5) | [Upstream](https://github.com/xUmutKx/Pulse/releases) |
-| ⚡ **jpedrostoolkit** | jpedrothejo | `v2.2` | 2026-12-14 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/jpedrostoolkit-v2.2) | [Upstream](https://github.com/jpedrothejo/jpedrostoolkit/releases) |
-| ⚡ **aurorastoolkit** | jpedrothejo | `v2.2` | 2026-12-14 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/aurorastoolkit-v2.2) | [Upstream](https://github.com/jpedrothejo/aurorastoolkit/releases) |
+| ⚡ **LIGHT-VANGUARD** | LIGHTKRUSHER | `v1.0.1` | 2026-12-15 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/light-vanguard-v1.0.1) | [Upstream](https://github.com/LIGHTKRUSHER/LIGHT-VANGUARD/releases) |
+| ⚡ **home-assistant-tv** | cpsaul-dev | `hogar-v0.3.54` | 2026-12-15 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/home-assistant-tv-hogar-v0.3.54) | [Upstream](https://github.com/cpsaul-dev/home-assistant-tv/releases) |
+| ⚡ **YingBing** | Fantasticfun | `v1.0.3` | 2026-12-15 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/yingbing-v1.0.3) | [Upstream](https://github.com/Fantasticfun/YingBing/releases) |
+| ⚡ **AudioDrop** | sheenling | `v0.1.1` | 2026-12-15 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/audiodrop-v0.1.1) | [Upstream](https://github.com/sheenling/AudioDrop/releases) |
+| ⚡ **kikite** | Pulsar-DT | `v0.0.51` | 2026-12-15 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/kikite-v0.0.51) | [Upstream](https://github.com/Pulsar-DT/kikite/releases) |
+| ⚡ **bandnav** | minhngoc2512 | `v0.7.1` | 2026-12-15 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/bandnav-v0.7.1) | [Upstream](https://github.com/minhngoc2512/bandnav/releases) |
+| ⚡ **ultragit-uploader** | write2mustaf-cpu | `v2.0.2` | 2026-12-15 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/ultragit-uploader-v2.0.2) | [Upstream](https://github.com/write2mustaf-cpu/ultragit-uploader/releases) |
+| ⚡ **convbased-app** | Convbased | `v0.2.0` | 2026-12-15 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/convbased-app-v0.2.0) | [Upstream](https://github.com/Convbased/convbased-app/releases) |
+| ⚡ **omadesk** | towgenik | `v0.1.0` | 2026-12-15 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/omadesk-v0.1.0) | [Upstream](https://github.com/towgenik/omadesk/releases) |
+| ⚡ **LocalWarmEdge** | host4ideas | `v3.6.3` | 2026-12-15 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/localwarmedge-v3.6.3) | [Upstream](https://github.com/host4ideas/LocalWarmEdge/releases) |
 
 </details>
 <!-- RECENT-UPDATES-END -->
