@@ -73,7 +73,7 @@ jobs:
         options: --shm-size=1gb
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 1
 
