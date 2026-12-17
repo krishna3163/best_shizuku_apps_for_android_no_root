@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Explore the Android app collections</title>
+  <desc id="desc">Five illustrated cards for streaming, social, tools, music and gaming app collections.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef2f7"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="#f6f8fa"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle">
+    <g transform="translate(18 18)">
+      <rect width="220" height="264" rx="20" fill="url(#panel)" stroke="#d8dee8"/>
+      <circle cx="110" cy="94" r="53" fill="#fee2e2"/>
+      <rect x="80" y="69" width="60" height="50" rx="13" fill="#ef4444"/>
+      <path d="M104 82 L104 106 L124 94 Z" fill="#fff"/>
+      <text x="110" y="184" font-size="19" font-weight="700" fill="#182230">Streaming</text>
+      <text x="110" y="211" font-size="13" fill="#596579">Video &amp; OTT apps</text>
+      <text x="110" y="239" font-size="12" fill="#64748b">Explore collection →</text>
+    </g>
+    <g transform="translate(258 18)">
+      <rect width="220" height="264" rx="20" fill="url(#panel)" stroke="#d8dee8"/>
+      <circle cx="110" cy="94" r="53" fill="#dbeafe"/>
+      <rect x="72" y="65" width="76" height="54" rx="17" fill="#2563eb"/>
+      <path d="M92 119 L86 135 L108 120" fill="#2563eb"/>
+      <circle cx="94" cy="92" r="4" fill="#fff"/><circle cx="110" cy="92" r="4" fill="#fff"/><circle cx="126" cy="92" r="4" fill="#fff"/>
+      <text x="110" y="184" font-size="19" font-weight="700" fill="#182230">Social</text>
+      <text x="110" y="211" font-size="13" fill="#596579">Chat &amp; communities</text>
+      <text x="110" y="239" font-size="12" fill="#64748b">Explore collection →</text>
+    </g>
+    <g transform="translate(498 18)">
+      <rect width="220" height="264" rx="20" fill="url(#panel)" stroke="#d8dee8"/>
+      <circle cx="110" cy="94" r="53" fill="#dcfce7"/>
+      <path d="M91 66 L104 66 L112 83 L103 92 L128 117 L137 108 L154 116 L154 129 L141 139 L124 135 L87 98 L82 81 Z" fill="#16a34a"/>
+      <text x="110" y="184" font-size="19" font-weight="700" fill="#182230">Tools</text>
+      <text x="110" y="211" font-size="13" fill="#596579">Utilities &amp; device tools</text>
+      <text x="110" y="239" font-size="12" fill="#64748b">Explore collection →</text>
+    </g>
+    <g transform="translate(738 18)">
+      <rect width="220" height="264" rx="20" fill="url(#panel)" stroke="#d8dee8"/>
+      <circle cx="110" cy="94" r="53" fill="#fef3c7"/>
+      <path d="M80 86 Q80 65 101 65 H119 Q140 65 140 86 V124 Q140 137 128 137 H92 Q80 137 80 124 Z" fill="#d97706"/>
+      <path d="M92 90 H128 M92 101 H128 M92 112 H118" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+      <text x="110" y="184" font-size="19" font-weight="700" fill="#182230">Music</text>
+      <text x="110" y="211" font-size="13" fill="#596579">Players &amp; audio</text>
+      <text x="110" y="239" font-size="12" fill="#64748b">Explore collection →</text>
+    </g>
+    <g transform="translate(978 18)">
+      <rect width="204" height="264" rx="20" fill="url(#panel)" stroke="#d8dee8"/>
+      <circle cx="102" cy="94" r="53" fill="#ede9fe"/>
+      <path d="M68 93 Q70 72 91 72 H113 Q134 72 136 93 L144 119 Q146 135 132 135 Q124 135 116 120 H88 Q80 135 72 135 Q58 135 60 119 Z" fill="#7c3aed"/>
+      <path d="M83 91 V111 M73 101 H93 M116 94 H117 M128 107 H129" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+      <text x="102" y="184" font-size="19" font-weight="700" fill="#182230">Gaming</text>
+      <text x="102" y="211" font-size="13" fill="#596579">Games &amp; VR</text>
+      <text x="102" y="239" font-size="12" fill="#64748b">Explore collection →</text>
+    </g>
+  </g>
+</svg>
