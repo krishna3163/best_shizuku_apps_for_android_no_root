@@ -46,13 +46,13 @@
   </defs>
   <rect width="820" height="180" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#cbd5e1" stroke-width="1"/>
   <text x="24" y="38" class="title">👥 Project Contributors &amp; Community Heroes</text>
-  <text x="24" y="58" class="subtitle">Thank you to everyone helping curate, build, and support the Android Shizuku ecosystem! (2 contributors)</text>
+  <text x="24" y="58" class="subtitle">Thank you to everyone helping curate, build, and support the Android Shizuku ecosystem! (3 contributors)</text>
   <a href="https://github.com/github-actions[bot]" target="_blank">
     <rect x="24" y="80" width="180" height="64" class="chip-bg" />
     <circle cx="50" cy="112" r="18" fill="url(#grad-0)"/>
     <text x="50" y="112" class="avatar-text">GA</text>
     <text x="76" y="106" class="chip-name">github-actions</text>
-    <text x="76" y="124" class="chip-role">743 contributions</text>
+    <text x="76" y="124" class="chip-role">747 contributions</text>
   </a>
   <a href="https://github.com/krishna3163" target="_blank">
     <rect x="220" y="80" width="180" height="64" class="chip-bg" />
@@ -60,5 +60,12 @@
     <text x="246" y="112" class="avatar-text">KR</text>
     <text x="272" y="106" class="chip-name">krishna3163</text>
     <text x="272" y="124" class="chip-role">Maintainer</text>
+  </a>
+  <a href="https://github.com/renovate[bot]" target="_blank">
+    <rect x="416" y="80" width="180" height="64" class="chip-bg" />
+    <circle cx="442" cy="112" r="18" fill="url(#grad-2)"/>
+    <text x="442" y="112" class="avatar-text">RE</text>
+    <text x="468" y="106" class="chip-name">renovate[bot]</text>
+    <text x="468" y="124" class="chip-role">3 contributions</text>
   </a>
 </svg>
