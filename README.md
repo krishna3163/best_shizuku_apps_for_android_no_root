@@ -67,6 +67,34 @@ A community-curated directory of **Shizuku-compatible Android apps, no-root tool
 
 Choose a section to find what you need. The detailed lists are maintained separately so you can browse without scrolling through one enormous README.
 
+
+<p align="center">
+  <img src="assets/app-discovery.svg" alt="Illustrated app collection categories: streaming, social, tools, music and gaming" width="100%" />
+</p>
+
+### Find apps by category
+
+| Collection | Start exploring |
+| --- | --- |
+| 🎬 **Streaming & video** | [YouTube, Twitch, Netflix and more](README_STREAMING.md) |
+| 💬 **Social & communication** | [Telegram, Reddit, Discord and more](README_SOCIAL.md) |
+| 🧰 **Tools & utilities** | [ADB, file managers and everyday tools](README_TOOLS.md) |
+| 🎧 **Music & audio** | [Music players and audio apps](README_MUSIC.md) |
+| 🎮 **Gaming & VR** | [Games and VR-related builds](README_GAMING.md) |
+
+### App discovery shortcuts
+
+<p align="center">
+  <a href="README_STREAMING.md"><img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube" width="42" height="42" /></a>&nbsp;&nbsp;
+  <a href="README_SOCIAL.md"><img src="https://cdn.simpleicons.org/telegram/26A5E4" alt="Telegram" width="42" height="42" /></a>&nbsp;&nbsp;
+  <a href="README_MUSIC.md"><img src="https://cdn.simpleicons.org/spotify/1DB954" alt="Spotify" width="42" height="42" /></a>&nbsp;&nbsp;
+  <a href="README_SOCIAL.md"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="42" height="42" /></a>&nbsp;&nbsp;
+  <a href="README_SOCIAL.md"><img src="https://cdn.simpleicons.org/reddit/FF4500" alt="Reddit" width="42" height="42" /></a>&nbsp;&nbsp;
+  <a href="README_GAMING.md"><img src="https://cdn.simpleicons.org/steam/171A21" alt="Steam" width="42" height="42" /></a>
+</p>
+
+<sub align="center">Brand marks are navigation shortcuts to the related community collections; availability and Shizuku support vary by app and build.</sub>
+
 ### Shizuku app directory
 
 The complete app directory, including descriptions, source links, licenses, and categories, is available in the **[full app catalog](CATALOG_FULL.md)**.
