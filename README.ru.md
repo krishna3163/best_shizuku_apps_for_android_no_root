@@ -70,6 +70,34 @@
 
 Выберите раздел, чтобы найти то, что вам нужно. Подробные списки хранятся отдельно, поэтому вы можете просматривать их, не прокручивая один огромный файл README.
 
+
+<p align="center">
+  <img src="assets/app-discovery.svg" alt="Illustrated app collection categories: streaming, social, tools, music and gaming" width="100%" />
+</p>
+
+### Искать по рубрикам
+
+| Collection | Start exploring |
+| --- | --- |
+| 🎬 **Streaming & video** | [YouTube, Twitch, Netflix and more](README_STREAMING.md) |
+| 💬 **Social & communication** | [Telegram, Reddit, Discord and more](README_SOCIAL.md) |
+| 🧰 **Tools & utilities** | [ADB, file managers and everyday tools](README_TOOLS.md) |
+| 🎧 **Music & audio** | [Music players and audio apps](README_MUSIC.md) |
+| 🎮 **Gaming & VR** | [Games and VR-related builds](README_GAMING.md) |
+
+### Ярлыки для поиска приложений
+
+<p align="center">
+  <a href="README_STREAMING.md"><img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube" width="42" height="42" /></a>&nbsp;&nbsp;
+  <a href="README_SOCIAL.md"><img src="https://cdn.simpleicons.org/telegram/26A5E4" alt="Telegram" width="42" height="42" /></a>&nbsp;&nbsp;
+  <a href="README_MUSIC.md"><img src="https://cdn.simpleicons.org/spotify/1DB954" alt="Spotify" width="42" height="42" /></a>&nbsp;&nbsp;
+  <a href="README_SOCIAL.md"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="42" height="42" /></a>&nbsp;&nbsp;
+  <a href="README_SOCIAL.md"><img src="https://cdn.simpleicons.org/reddit/FF4500" alt="Reddit" width="42" height="42" /></a>&nbsp;&nbsp;
+  <a href="README_GAMING.md"><img src="https://cdn.simpleicons.org/steam/171A21" alt="Steam" width="42" height="42" /></a>
+</p>
+
+<sub align="center">Brand marks are navigation shortcuts to the related community collections; availability and Shizuku support vary by app and build.</sub>
+
 ### Каталог приложений Сидзуку
 
 Полный каталог приложений, включая описания, ссылки на источники, лицензии и категории, доступен в **[полный каталог приложений](CATALOG_FULL.md)**.
