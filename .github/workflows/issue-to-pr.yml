@@ -31,7 +31,7 @@ jobs:
           python3 scripts/issue_to_pr.py
 
       - name: Create Pull Request
-        uses: peter-evans/create-pull-request@v6
+        uses: peter-evans/create-pull-request@v8
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           commit-message: "feat: add app suggested in #${{ github.event.issue.number }}"
