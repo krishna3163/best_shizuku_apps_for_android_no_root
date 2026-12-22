@@ -1036,22 +1036,22 @@
   },
   "enforcedoze": {
     "source_repository": "farfromrefug/EnforceDoze",
-    "source_release_id": 487017874,
-    "source_tag": "v1.10.5/89",
-    "source_published_at": "2026-12-17T20:57:40Z",
-    "synced_at": "2026-12-17T21:38:23.321121+00:00",
+    "source_release_id": 493217247,
+    "source_tag": "v1.10.6/90",
+    "source_published_at": "2026-12-22T17:04:41Z",
+    "synced_at": "2026-12-22T18:40:23.672901+00:00",
     "assets": [
       {
-        "source_asset_id": 897802057,
+        "source_asset_id": 922833627,
         "filename": "app-release.apk",
         "original_filename": "app-release.apk",
-        "sha256": "d65fc9d247c71e4c5443042245564f771174b3f8c65620cecf85357a06595c75",
-        "file_size": 2901831,
+        "sha256": "b4e0102045f12b1d6b9ce80207d9189b44e562e223e6a047899f39e99e039b43",
+        "file_size": 2910932,
         "architecture": "unknown"
       }
     ],
-    "mirror_release_tag": "enforcedoze-v1.10.5-89",
-    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/enforcedoze-v1.10.5-89"
+    "mirror_release_tag": "enforcedoze-v1.10.6-90",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/enforcedoze-v1.10.6-90"
   },
   "de1984": {
     "source_repository": "dorumrr/de1984",
@@ -47420,5 +47420,447 @@
     ],
     "mirror_release_tag": "c11cartool-car-adb-assistant-v4.7",
     "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/c11cartool-car-adb-assistant-v4.7"
+  },
+  "terraflora": {
+    "source_repository": "akihofuyuka/TerraFlora",
+    "source_release_id": 492757174,
+    "source_tag": "v1.3.1",
+    "source_published_at": "2026-12-22T11:56:39Z",
+    "synced_at": "2026-12-22T18:39:44.053015+00:00",
+    "assets": [
+      {
+        "source_asset_id": 921360617,
+        "filename": "TerraFlora-android-release.apk",
+        "original_filename": "TerraFlora-android-release.apk",
+        "sha256": "59245c9db4af7d1142ff0a25b364557bf66e99092d945fd648e25783529e453c",
+        "file_size": 9982988,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "terraflora-v1.3.1",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/terraflora-v1.3.1"
+  },
+  "ledgerboost": {
+    "source_repository": "mohanli1/LedgerBoost",
+    "source_release_id": 493276360,
+    "source_tag": "v1.2.0",
+    "source_published_at": "2026-12-22T17:47:40Z",
+    "synced_at": "2026-12-22T18:39:56.430297+00:00",
+    "assets": [
+      {
+        "source_asset_id": 923048810,
+        "filename": "LedgerBoost-v1.2.0-release.apk",
+        "original_filename": "LedgerBoost-v1.2.0-release.apk",
+        "sha256": "b212ab260a3aa7dc1532cbd740633a1609cf396cde78457b3284aede5a2f47c8",
+        "file_size": 5598071,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "ledgerboost-v1.2.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/ledgerboost-v1.2.0"
+  },
+  "motiontv": {
+    "source_repository": "oaatiq/MotionTV",
+    "source_release_id": 458484826,
+    "source_tag": "v1.1.81",
+    "source_published_at": "2026-11-25T18:23:45Z",
+    "synced_at": "2026-12-22T18:40:01.772192+00:00",
+    "assets": [
+      {
+        "source_asset_id": 792643720,
+        "filename": "FluxTV-1.1.81.apk",
+        "original_filename": "FluxTV-1.1.81.apk",
+        "sha256": "547c5bc28805394cbf51b171b8d957e789f15d57a762a5c1957d3f9248ed6f11",
+        "file_size": 9913104,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "motiontv-v1.1.81",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/motiontv-v1.1.81"
+  },
+  "openheadunitwithobd2": {
+    "source_repository": "N4231/OpenHeadunitWithOBD2",
+    "source_release_id": 493332081,
+    "source_tag": "v4.2.2-1",
+    "source_published_at": "2026-12-22T18:30:19Z",
+    "synced_at": "2026-12-22T18:40:07.981645+00:00",
+    "assets": [
+      {
+        "source_asset_id": 923242591,
+        "filename": "com.n4231.openheadunitwithobd2_4.2.2-withOBD2.apk",
+        "original_filename": "com.n4231.openheadunitwithobd2_4.2.2-withOBD2.apk",
+        "sha256": "53fe6d011830a65c2ae08ff8b1afc4fbee66532d29a93029367a960df2a76ac8",
+        "file_size": 23220724,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "openheadunitwithobd2-v4.2.2-1",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/openheadunitwithobd2-v4.2.2-1"
+  },
+  "openboxauto": {
+    "source_repository": "jeko1975/OpenBoxAuto",
+    "source_release_id": 492911676,
+    "source_tag": "v0.20.0",
+    "source_published_at": "2026-12-22T13:42:53Z",
+    "synced_at": "2026-12-22T18:40:13.376470+00:00",
+    "assets": [
+      {
+        "source_asset_id": 921851936,
+        "filename": "OpenBoxAuto-0.20.0.apk",
+        "original_filename": "OpenBoxAuto-0.20.0.apk",
+        "sha256": "2a7c0419a70153b8973ed3153de8b67e502d89d0bfd253c9c5b4fbbc37553a02",
+        "file_size": 9261167,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "openboxauto-v0.20.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/openboxauto-v0.20.0"
+  },
+  "dsu-multi-loader": {
+    "source_repository": "digipandai/DSU-Multi-Loader",
+    "source_release_id": 493260000,
+    "source_tag": "v2.1.0",
+    "source_published_at": "2026-12-22T17:35:54Z",
+    "synced_at": "2026-12-22T18:40:18.727429+00:00",
+    "assets": [
+      {
+        "source_asset_id": 922985128,
+        "filename": "DSU_Multi_Loader_v2.1_Release.apk",
+        "original_filename": "DSU_Multi_Loader_v2.1_Release.apk",
+        "sha256": "559696a8a4d314db1f256bb281cc2fd318a553fa43c148072c7fc183dd815064",
+        "file_size": 7614161,
+        "architecture": "arm64-v8a, armeabi-v7a"
+      }
+    ],
+    "mirror_release_tag": "dsu-multi-loader-v2.1.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/dsu-multi-loader-v2.1.0"
+  },
+  "a-music-player": {
+    "source_repository": "ahmedfdfathy0-crypto/a-music-player",
+    "source_release_id": 493272579,
+    "source_tag": "v2.0.7",
+    "source_published_at": "2026-12-22T17:45:04Z",
+    "synced_at": "2026-12-22T18:40:46.344061+00:00",
+    "assets": [
+      {
+        "source_asset_id": 923030268,
+        "filename": "app-arm64-v8a-release.apk",
+        "original_filename": "app-arm64-v8a-release.apk",
+        "sha256": "e5ea2ef5a389c1209687a6744ed28142719a8a241539c6c7e686895ff0dcc11b",
+        "file_size": 23422668,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 923030271,
+        "filename": "app-armeabi-v7a-release.apk",
+        "original_filename": "app-armeabi-v7a-release.apk",
+        "sha256": "490b82757abef3feddb060256223c7a229fadd197927867bf03259a10a3a72e8",
+        "file_size": 21124628,
+        "architecture": "armeabi-v7a"
+      },
+      {
+        "source_asset_id": 923030270,
+        "filename": "app-release.apk",
+        "original_filename": "app-release.apk",
+        "sha256": "abf98de9958d69a01e5de22c9121aad09fdfa4651dbe6dba7a0cdc2058cdf779",
+        "file_size": 57115414,
+        "architecture": "arm64-v8a, armeabi-v7a, x86_64"
+      },
+      {
+        "source_asset_id": 923030267,
+        "filename": "app-x86_64-release.apk",
+        "original_filename": "app-x86_64-release.apk",
+        "sha256": "33f93edc03ac3e8f6f60f3963999446f365f449155a5f5a458fe6af237c4cbe5",
+        "file_size": 24740342,
+        "architecture": "x86_64"
+      }
+    ],
+    "mirror_release_tag": "a-music-player-v2.0.7",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/a-music-player-v2.0.7"
+  },
+  "dualsim-guard": {
+    "source_repository": "shuruizhe123456-web/DualSIM-Guard",
+    "source_release_id": 493207732,
+    "source_tag": "v1.0.0",
+    "source_published_at": "2026-12-22T16:58:19Z",
+    "synced_at": "2026-12-22T18:40:51.548048+00:00",
+    "assets": [
+      {
+        "source_asset_id": 922801370,
+        "filename": "DualSIM-Guard.apk",
+        "original_filename": "DualSIM-Guard.apk",
+        "sha256": "a691a27b881fe3b650db45eecc836afd1945d7de940c166da616276da447d2fa",
+        "file_size": 15561411,
+        "architecture": "arm64-v8a, armeabi-v7a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "dualsim-guard-v1.0.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/dualsim-guard-v1.0.0"
+  },
+  "esphome-android": {
+    "source_repository": "Bluscream/esphome-android",
+    "source_release_id": 493343062,
+    "source_tag": "v0.1.0",
+    "source_published_at": "2026-12-22T18:38:47Z",
+    "synced_at": "2026-12-22T18:40:56.492030+00:00",
+    "assets": [
+      {
+        "source_asset_id": 923282020,
+        "filename": "esphome-android-0.1.0.apk",
+        "original_filename": "esphome-android-0.1.0.apk",
+        "sha256": "02d41abb0f818a2f4dbaae4b48ea087dc29a7b3f7ec26a5a10f270d7b300e0dc",
+        "file_size": 3287388,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "esphome-android-v0.1.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/esphome-android-v0.1.0"
+  },
+  "shizuku-gateway": {
+    "source_repository": "Pankajpavan5/shizuku-gateway",
+    "source_release_id": 451993391,
+    "source_tag": "v0.1.3",
+    "source_published_at": "2026-11-19T22:13:26Z",
+    "synced_at": "2026-12-22T18:41:01.912467+00:00",
+    "assets": [
+      {
+        "source_asset_id": 769466191,
+        "filename": "app-release.apk",
+        "original_filename": "app-release.apk",
+        "sha256": "049186148ff5bae633de58091a5ca14c5f7ed837d9a92b823c27bf5cdbe2fec9",
+        "file_size": 2010735,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "shizuku-gateway-v0.1.3",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/shizuku-gateway-v0.1.3"
+  },
+  "floatingwindowapp": {
+    "source_repository": "HaruZaki-Natari/FloatingWindowApp",
+    "source_release_id": 493277845,
+    "source_tag": "v0.3",
+    "source_published_at": "2026-12-22T17:48:48Z",
+    "synced_at": "2026-12-22T18:41:07.710086+00:00",
+    "assets": [
+      {
+        "source_asset_id": 923046777,
+        "filename": "FloatDeck-0.3.apk",
+        "original_filename": "FloatDeck-0.3.apk",
+        "sha256": "35c9cf67fa4374aff1a7c5188585db74779c640c8dc3fad4b6a8e5b4749fd463",
+        "file_size": 2631245,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "floatingwindowapp-v0.3",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/floatingwindowapp-v0.3"
+  },
+  "one-dialer": {
+    "source_repository": "syedarhamraza/one-dialer",
+    "source_release_id": 488833655,
+    "source_tag": "recorder-v1.4.2",
+    "source_published_at": "2026-12-19T06:16:01Z",
+    "synced_at": "2026-12-22T18:41:15.549204+00:00",
+    "assets": [
+      {
+        "source_asset_id": 904697061,
+        "filename": "one-dialer-recorder.apk",
+        "original_filename": "one-dialer-recorder.apk",
+        "sha256": "ee7d6081681df13f42873d3d9797b373404e7d52399245e5fa1a6d4c2401fef4",
+        "file_size": 15588454,
+        "architecture": "arm64-v8a, armeabi-v7a"
+      }
+    ],
+    "mirror_release_tag": "one-dialer-recorder-v1.4.2",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/one-dialer-recorder-v1.4.2"
+  },
+  "klipino": {
+    "source_repository": "saroo98/klipino",
+    "source_release_id": 491949031,
+    "source_tag": "v2.0.0",
+    "source_published_at": "2026-12-21T22:54:38Z",
+    "synced_at": "2026-12-22T18:41:21.423005+00:00",
+    "assets": [
+      {
+        "source_asset_id": 918207625,
+        "filename": "Klipino.apk",
+        "original_filename": "Klipino.apk",
+        "sha256": "29e304996cef9c7d6c4b1cf569fb09e8b13b61e9cc845d8f50c7452de4a54666",
+        "file_size": 3715133,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "klipino-v2.0.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/klipino-v2.0.0"
+  },
+  "booka": {
+    "source_repository": "mikabuka114514/Booka",
+    "source_release_id": 493335350,
+    "source_tag": "4.3.1",
+    "source_published_at": "2026-12-22T18:32:46Z",
+    "synced_at": "2026-12-22T18:41:29.374652+00:00",
+    "assets": [
+      {
+        "source_asset_id": 923254916,
+        "filename": "app-release.apk",
+        "original_filename": "app-release.apk",
+        "sha256": "17f260cad45b36b3ed75acdc8489756a81da9ff5a664849079e470510e58f7d5",
+        "file_size": 17723640,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "booka-4.3.1",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/booka-4.3.1"
+  },
+  "ultimatefreeze": {
+    "source_repository": "GhazalyAbiodun/UltimateFreeze",
+    "source_release_id": 493245920,
+    "source_tag": "v1.1.0",
+    "source_published_at": "2026-12-22T17:25:36Z",
+    "synced_at": "2026-12-22T18:41:35.475064+00:00",
+    "assets": [
+      {
+        "source_asset_id": 923181451,
+        "filename": "UltimateFreeze-v1.1.0-universal.apk",
+        "original_filename": "UltimateFreeze-v1.1.0-universal.apk",
+        "sha256": "e1458f3ba22dba2074346bb0adedcd916871a8e6a5a1d4887dc547d657420e24",
+        "file_size": 26348875,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "ultimatefreeze-v1.1.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/ultimatefreeze-v1.1.0"
+  },
+  "5g-sa-check": {
+    "source_repository": "hostkimjang/5g-sa-check",
+    "source_release_id": 492593371,
+    "source_tag": "v1.1.1",
+    "source_published_at": "2026-12-22T10:01:56Z",
+    "synced_at": "2026-12-22T18:41:40.287483+00:00",
+    "assets": [
+      {
+        "source_asset_id": 920857661,
+        "filename": "5G-SA-Check-1.1.1.apk",
+        "original_filename": "5G-SA-Check-1.1.1.apk",
+        "sha256": "26f823d6be3b3d4c8750214242ef0fda3305faa18af51534dca690bc0aac9cda",
+        "file_size": 2394008,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "5g-sa-check-v1.1.1",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/5g-sa-check-v1.1.1"
+  },
+  "rayneo-dex-3dof": {
+    "source_repository": "rikyroky91-commits/rayneo-dex-3dof",
+    "source_release_id": 491488798,
+    "source_tag": "v0.1.65",
+    "source_published_at": "2026-12-21T16:15:23Z",
+    "synced_at": "2026-12-22T18:41:45.219401+00:00",
+    "assets": [
+      {
+        "source_asset_id": 916719213,
+        "filename": "RayNeoDesk.apk",
+        "original_filename": "RayNeoDesk.apk",
+        "sha256": "4ed42123c23a356d39263b9a853dd59881c109e6c5214c676654ac4eb99d6473",
+        "file_size": 2513237,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "rayneo-dex-3dof-v0.1.65",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/rayneo-dex-3dof-v0.1.65"
+  },
+  "bloatguard": {
+    "source_repository": "revdfdev/bloatguard",
+    "source_release_id": 492844504,
+    "source_tag": "v1.1.0",
+    "source_published_at": "2026-12-22T12:56:45Z",
+    "synced_at": "2026-12-22T18:42:08.384933+00:00",
+    "assets": [
+      {
+        "source_asset_id": 921633720,
+        "filename": "bloatguard-1.1.0-release.apk",
+        "original_filename": "bloatguard-1.1.0-release.apk",
+        "sha256": "f20be665ee552f057b6a15cc91db7b8c17e95697a0e3dc085573bdc38f990caf",
+        "file_size": 52763119,
+        "architecture": "arm64-v8a, armeabi-v7a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "bloatguard-v1.1.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/bloatguard-v1.1.0"
+  },
+  "segap": {
+    "source_repository": "oshri-almog/SegAP",
+    "source_release_id": 475714787,
+    "source_tag": "v1.4",
+    "source_published_at": "2026-12-09T19:32:43Z",
+    "synced_at": "2026-12-22T18:42:12.705532+00:00",
+    "assets": [
+      {
+        "source_asset_id": 856916024,
+        "filename": "SegAP-1.4.apk",
+        "original_filename": "SegAP-1.4.apk",
+        "sha256": "02e7a6b2d65536ae76953d3623b11b0fc750bc6efc2368b8221dc92e6a33d10e",
+        "file_size": 3095403,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "segap-v1.4",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/segap-v1.4"
+  },
+  "cleanvm": {
+    "source_repository": "ddamasceno785-cloud/CleanVM",
+    "source_release_id": 493336913,
+    "source_tag": "v0.3.0",
+    "source_published_at": "2026-12-22T18:34:02Z",
+    "synced_at": "2026-12-22T18:42:17.765486+00:00",
+    "assets": [
+      {
+        "source_asset_id": 923260253,
+        "filename": "cleanvm-host.apk",
+        "original_filename": "cleanvm-host.apk",
+        "sha256": "4c59250814a876cd0b58a87ab926961c1b506e9caf06acdd77d31af254e4be21",
+        "file_size": 4086298,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "cleanvm-v0.3.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/cleanvm-v0.3.0"
+  },
+  "android-fps-overlay": {
+    "source_repository": "libai4hao/android-fps-overlay",
+    "source_release_id": 491324379,
+    "source_tag": "v1.8.8",
+    "source_published_at": "2026-12-21T14:17:13Z",
+    "synced_at": "2026-12-22T18:42:22.715215+00:00",
+    "assets": [
+      {
+        "source_asset_id": 916200766,
+        "filename": "app.apk",
+        "original_filename": "app.apk",
+        "sha256": "37fca51f6963dba93f1b97b2145af811c66cbef1310316231585bfd8a799ad47",
+        "file_size": 386607,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "android-fps-overlay-v1.8.8",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/android-fps-overlay-v1.8.8"
+  },
+  "dsplayer-plugin": {
+    "source_repository": "hjdhnx/dsplayer-plugin",
+    "source_release_id": 487188670,
+    "source_tag": "dsh-go-2.1.0",
+    "source_published_at": "2026-12-17T23:50:56Z",
+    "synced_at": "2026-12-22T18:42:44.057481+00:00",
+    "assets": [
+      {
+        "source_asset_id": 898438180,
+        "filename": "dsh-go-2.1.0-arm64.apk",
+        "original_filename": "dsh-go-2.1.0-arm64.apk",
+        "sha256": "a816d46644b0e74d277bdbce231cefa1689823457e235e1db50b34e2c54bb188",
+        "file_size": 288475392,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "dsplayer-plugin-dsh-go-2.1.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/dsplayer-plugin-dsh-go-2.1.0"
   }
 }
