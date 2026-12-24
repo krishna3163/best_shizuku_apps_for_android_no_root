@@ -1036,22 +1036,22 @@
   },
   "enforcedoze": {
     "source_repository": "farfromrefug/EnforceDoze",
-    "source_release_id": 494250850,
-    "source_tag": "v1.10.7/91",
-    "source_published_at": "2026-12-23T08:31:47Z",
-    "synced_at": "2026-12-23T12:54:07.533102+00:00",
+    "source_release_id": 496287856,
+    "source_tag": "v1.10.8/92",
+    "source_published_at": "2026-12-24T15:28:01Z",
+    "synced_at": "2026-12-24T18:15:12.251458+00:00",
     "assets": [
       {
-        "source_asset_id": 926781744,
+        "source_asset_id": 935257081,
         "filename": "app-release.apk",
         "original_filename": "app-release.apk",
-        "sha256": "1351cd8aef1c03d4039e468401c150e93b92ea4e78c872a9ae90181a88379b29",
-        "file_size": 2911134,
+        "sha256": "553e137f80eb4367762ec5b140dc12eb21fcd4aa8b1bcf363be1972b7ddfb109",
+        "file_size": 2911290,
         "architecture": "unknown"
       }
     ],
-    "mirror_release_tag": "enforcedoze-v1.10.7-91",
-    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/enforcedoze-v1.10.7-91"
+    "mirror_release_tag": "enforcedoze-v1.10.8-92",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/enforcedoze-v1.10.8-92"
   },
   "de1984": {
     "source_repository": "dorumrr/de1984",
@@ -48081,5 +48081,322 @@
     ],
     "mirror_release_tag": "mordecai-ai-android-Mordecai_Engineering-latest",
     "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/mordecai-ai-android-Mordecai_Engineering-latest"
+  },
+  "droidlivre": {
+    "source_repository": "ddamasceno785-cloud/DroidLivre",
+    "source_release_id": 496399756,
+    "source_tag": "v0.6.0",
+    "source_published_at": "2026-12-24T17:13:16Z",
+    "synced_at": "2026-12-24T18:12:51.935988+00:00",
+    "assets": [
+      {
+        "source_asset_id": 935753554,
+        "filename": "DroidLivre-0.6.0.apk",
+        "original_filename": "DroidLivre-0.6.0.apk",
+        "sha256": "475832abfa8de3a51764ea582cdfab04e933d029eb0da58ea6526f36ad95e94b",
+        "file_size": 263641,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "droidlivre-v0.6.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/droidlivre-v0.6.0"
+  },
+  "dsh-phone": {
+    "source_repository": "railgun0325/dsh-phone",
+    "source_release_id": 496298080,
+    "source_tag": "v0.4.0",
+    "source_published_at": "2026-12-24T15:52:00Z",
+    "synced_at": "2026-12-24T18:13:24.254989+00:00",
+    "assets": [
+      {
+        "source_asset_id": 935299714,
+        "filename": "dsh-phone-root-v0.4.0.apk",
+        "original_filename": "dsh-phone-root-v0.4.0.apk",
+        "sha256": "4f11f62eb99b091f2d7f97b98b1373e5f5e69bce575ab67d9c3e5e0f29d5219f",
+        "file_size": 42810130,
+        "architecture": "unknown"
+      },
+      {
+        "source_asset_id": 935299692,
+        "filename": "dsh-phone-shizuku-preview-v0.4.0.apk",
+        "original_filename": "dsh-phone-shizuku-preview-v0.4.0.apk",
+        "sha256": "59b95179e1155e6ba31d6ffa3fb3e1cabe7767c1c9550b6d9d8872b165918fde",
+        "file_size": 44596050,
+        "architecture": "unknown"
+      },
+      {
+        "source_asset_id": 935299717,
+        "filename": "dsh-phone-shizuku-v0.4.0.apk",
+        "original_filename": "dsh-phone-shizuku-v0.4.0.apk",
+        "sha256": "a1fd2ab38f5a18826cae262bba184769658b23a6a5e463511f55f70024e6ab9c",
+        "file_size": 44596050,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "dsh-phone-v0.4.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/dsh-phone-v0.4.0"
+  },
+  "callrecorder": {
+    "source_repository": "zylisor/CallRecorder",
+    "source_release_id": 496384108,
+    "source_tag": "v1.5.10",
+    "source_published_at": "2026-12-24T16:57:46Z",
+    "synced_at": "2026-12-24T18:13:46.194533+00:00",
+    "assets": [
+      {
+        "source_asset_id": 935683144,
+        "filename": "CallRecorder-1.5.10.apk",
+        "original_filename": "CallRecorder-1.5.10.apk",
+        "sha256": "a93f58b2e6cc383b24d0b8c4e3e959cd7390ab34d49d4382baf1e97b81b84bdf",
+        "file_size": 26093447,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "callrecorder-v1.5.10",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/callrecorder-v1.5.10"
+  },
+  "defaultbrowserswitcher": {
+    "source_repository": "masamasa1029/DefaultBrowserSwitcher",
+    "source_release_id": 496457121,
+    "source_tag": "v1.3.0",
+    "source_published_at": "2026-12-24T18:10:04Z",
+    "synced_at": "2026-12-24T18:13:49.917516+00:00",
+    "assets": [
+      {
+        "source_asset_id": 936019654,
+        "filename": "DefaultBrowserSwitcher_v1.3.0.apk",
+        "original_filename": "DefaultBrowserSwitcher_v1.3.0.apk",
+        "sha256": "f8aa79c846ccdda61725b8823491860972c5de8fadbd8106c225a2474f84d070",
+        "file_size": 58315,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "defaultbrowserswitcher-v1.3.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/defaultbrowserswitcher-v1.3.0"
+  },
+  "overframe": {
+    "source_repository": "VIshwas8977/overframe",
+    "source_release_id": 496430567,
+    "source_tag": "v1.0.0",
+    "source_published_at": "2026-12-24T17:43:27Z",
+    "synced_at": "2026-12-24T18:13:54.580005+00:00",
+    "assets": [
+      {
+        "source_asset_id": 935896611,
+        "filename": "app-release-signed.apk",
+        "original_filename": "app-release-signed.apk",
+        "sha256": "78d714ba8f57354fb863dfc719254f643de81e7e27a140e51fa7917f169397de",
+        "file_size": 13662635,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "overframe-v1.0.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/overframe-v1.0.0"
+  },
+  "androidharness2": {
+    "source_repository": "abdelnasser-tech/AndroidHarness2",
+    "source_release_id": 496456681,
+    "source_tag": "v4.1-90",
+    "source_published_at": "2026-12-24T18:09:45Z",
+    "synced_at": "2026-12-24T18:14:04.884595+00:00",
+    "assets": [
+      {
+        "source_asset_id": 936017861,
+        "filename": "AndroidHarness2-4.1-90-arm64-v8a.apk",
+        "original_filename": "AndroidHarness2-4.1-90-arm64-v8a.apk",
+        "sha256": "b9de381cd92d6026ca824ad42c055f550af54e4c9b086db4f80b269964ec5dfe",
+        "file_size": 69872343,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "androidharness2-v4.1-90",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/androidharness2-v4.1-90"
+  },
+  "zenfile": {
+    "source_repository": "l930203811/ZenFile",
+    "source_release_id": 495112190,
+    "source_tag": "v3.9.9",
+    "source_published_at": "2026-12-23T19:23:17Z",
+    "synced_at": "2026-12-24T18:14:09.512678+00:00",
+    "assets": [
+      {
+        "source_asset_id": 930041751,
+        "filename": "ZenFile-v3.9.9-arm64-v8a.apk",
+        "original_filename": "ZenFile-v3.9.9-arm64-v8a.apk",
+        "sha256": "0be9ab202e77150347ef293eea217b7310339305a1e648f787d667fca65e39fc",
+        "file_size": 42581426,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 930042189,
+        "filename": "ZenFile-v3.9.9-armeabi-v7a.apk",
+        "original_filename": "ZenFile-v3.9.9-armeabi-v7a.apk",
+        "sha256": "cff2e83bd2e0d7dda66b0b2b5caec2960c9c3a866bdc52edc52d68cb6f1dd658",
+        "file_size": 42988030,
+        "architecture": "armeabi-v7a"
+      },
+      {
+        "source_asset_id": 930042672,
+        "filename": "ZenFile-v3.9.9-x86_64.apk",
+        "original_filename": "ZenFile-v3.9.9-x86_64.apk",
+        "sha256": "61f6bb02bcce5091eed61423a386597862ebd780fb8cd549d4ef2e42f8a823f7",
+        "file_size": 44364536,
+        "architecture": "x86_64"
+      }
+    ],
+    "mirror_release_tag": "zenfile-v3.9.9",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/zenfile-v3.9.9"
+  },
+  "updatekeeper": {
+    "source_repository": "ttanga/UpdateKeeper",
+    "source_release_id": 496444735,
+    "source_tag": "v0.1.0",
+    "source_published_at": "2026-12-24T17:57:40Z",
+    "synced_at": "2026-12-24T18:14:15.002493+00:00",
+    "assets": [
+      {
+        "source_asset_id": 935961811,
+        "filename": "UpdateKeeper-0.1.0.apk",
+        "original_filename": "UpdateKeeper-0.1.0.apk",
+        "sha256": "9f3068db333154e054cfe2e4acd44dc62db5b87f31931c6add6171b0ce3b8a03",
+        "file_size": 24417650,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "updatekeeper-v0.1.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/updatekeeper-v0.1.0"
+  },
+  "logscoped": {
+    "source_repository": "andromedvn/LogScoped",
+    "source_release_id": 496367158,
+    "source_tag": "v0.1.0",
+    "source_published_at": "2026-12-24T16:41:23Z",
+    "synced_at": "2026-12-24T18:14:22.206178+00:00",
+    "assets": [
+      {
+        "source_asset_id": 935604703,
+        "filename": "LogScoped-0.1.0.apk",
+        "original_filename": "LogScoped-0.1.0.apk",
+        "sha256": "52b9561edfdedf14de7bcc44b7eb00bac5cd5941c1f7696043e379290cd0c53e",
+        "file_size": 1596084,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "logscoped-v0.1.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/logscoped-v0.1.0"
+  },
+  "android-dex": {
+    "source_repository": "Shrey113/Android-Dex",
+    "source_release_id": 437366004,
+    "source_tag": "Android-Dex-v.1.6",
+    "source_published_at": "2026-11-13T12:02:41Z",
+    "synced_at": "2026-12-24T18:14:41.656240+00:00",
+    "assets": [
+      {
+        "source_asset_id": 743398235,
+        "filename": "AndroidDex_installer.apk",
+        "original_filename": "AndroidDex_installer.apk",
+        "sha256": "52aad95d5f6e81dc290e6e1a2990f5d08c16fda41fc7238a78bb7e8d8bc1ac1e",
+        "file_size": 48157167,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "android-dex-Android-Dex-v.1.6",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/android-dex-Android-Dex-v.1.6"
+  },
+  "switchclone": {
+    "source_repository": "princemdaakif/SwitchClone",
+    "source_release_id": 496452587,
+    "source_tag": "v1.0",
+    "source_published_at": "2026-12-24T18:05:33Z",
+    "synced_at": "2026-12-24T18:14:59.753173+00:00",
+    "assets": [
+      {
+        "source_asset_id": 936020502,
+        "filename": "TeleVault-v1.0.apk",
+        "original_filename": "TeleVault-v1.0.apk",
+        "sha256": "0772cb785afe4963f098e3af801fe8524cc9bb1de6d4b637bd668c03a49c0b2f",
+        "file_size": 17471397,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "switchclone-v1.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/switchclone-v1.0"
+  },
+  "refreshratetuner": {
+    "source_repository": "masamasa1029/RefreshRateTuner",
+    "source_release_id": 496408001,
+    "source_tag": "v1.1.0",
+    "source_published_at": "2026-12-24T17:20:36Z",
+    "synced_at": "2026-12-24T18:15:03.521991+00:00",
+    "assets": [
+      {
+        "source_asset_id": 935788323,
+        "filename": "RefreshRateTuner_v1.1.0.apk",
+        "original_filename": "RefreshRateTuner_v1.1.0.apk",
+        "sha256": "657e3abff38ff0d4d18b0c7fb3f5322f00bf8b222f587ceeab52b93871ab43ab",
+        "file_size": 41555,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "refreshratetuner-v1.1.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/refreshratetuner-v1.1.0"
+  },
+  "downbooster": {
+    "source_repository": "OxenKiller/DownBooster",
+    "source_release_id": 496442565,
+    "source_tag": "v4.4.3",
+    "source_published_at": "2026-12-24T17:55:34Z",
+    "synced_at": "2026-12-24T18:15:07.719718+00:00",
+    "assets": [
+      {
+        "source_asset_id": 935952584,
+        "filename": "DownBooster-4.4.3.apk",
+        "original_filename": "DownBooster-4.4.3.apk",
+        "sha256": "0e2a39ed4f77851cce0d5db165a35903fda356e1aa5012f6b41767cdd3418b16",
+        "file_size": 1584961,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "downbooster-v4.4.3",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/downbooster-v4.4.3"
+  },
+  "android-update-control": {
+    "source_repository": "ttanga/android-update-control",
+    "source_release_id": 496413720,
+    "source_tag": "v0.1.0",
+    "source_published_at": "2026-12-24T17:26:19Z",
+    "synced_at": "2026-12-24T18:15:15.654226+00:00",
+    "assets": [
+      {
+        "source_asset_id": 935817208,
+        "filename": "update-control-v0.1.0.apk",
+        "original_filename": "update-control-v0.1.0.apk",
+        "sha256": "8d4b8ec767a1647b86c2332c7581220a2f095b89108715776dabf396ff533250",
+        "file_size": 19148,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "android-update-control-v0.1.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/android-update-control-v0.1.0"
+  },
+  "launcher": {
+    "source_repository": "gazzycodes/launcher",
+    "source_release_id": 496356837,
+    "source_tag": "build-9",
+    "source_published_at": "2026-12-24T16:31:29Z",
+    "synced_at": "2026-12-24T18:15:21.191932+00:00",
+    "assets": [
+      {
+        "source_asset_id": 935556198,
+        "filename": "Unplain-9.apk",
+        "original_filename": "Unplain-9.apk",
+        "sha256": "65afd6dd52fc1013b889055c73d1ee7584d137e0d8f8a6473fa80759aa31ca05",
+        "file_size": 3514173,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "launcher-build-9",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/launcher-build-9"
   }
 }
