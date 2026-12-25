@@ -15355,22 +15355,30 @@
   },
   "manager": {
     "source_repository": "Tintloom/manager",
-    "source_release_id": 496485855,
-    "source_tag": "build-45",
-    "source_published_at": "2026-12-24T18:40:13Z",
-    "synced_at": "2026-12-24T22:29:45.539556+00:00",
+    "source_release_id": 496866112,
+    "source_tag": "build-49",
+    "source_published_at": "2026-12-25T02:58:57Z",
+    "synced_at": "2026-12-25T04:17:21.216659+00:00",
     "assets": [
       {
-        "source_asset_id": 936156449,
+        "source_asset_id": 938163046,
+        "filename": "CuttleApps.apk",
+        "original_filename": "CuttleApps.apk",
+        "sha256": "556436585aecb45a5431c8f3cc89b71fc3ff3244b1ad5a2d4c76ae433a73f55d",
+        "file_size": 6831410,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      },
+      {
+        "source_asset_id": 938163041,
         "filename": "Shoal.apk",
         "original_filename": "Shoal.apk",
-        "sha256": "c4d612cd1ce5b8392b56078a3d74043d54f542a423af9c96a06a52783e3d71d0",
-        "file_size": 20693725,
+        "sha256": "556436585aecb45a5431c8f3cc89b71fc3ff3244b1ad5a2d4c76ae433a73f55d",
+        "file_size": 6831410,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "manager-build-45",
-    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/manager-build-45"
+    "mirror_release_tag": "manager-build-49",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/manager-build-49"
   },
   "terminalf": {
     "source_repository": "TwilightStarr/TerminalF",
@@ -48452,5 +48460,330 @@
     ],
     "mirror_release_tag": "morphe-extended-duo-duo-v2.1.0",
     "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/morphe-extended-duo-duo-v2.1.0"
+  },
+  "knightcorpos": {
+    "source_repository": "pinger00/KnightCorpOS",
+    "source_release_id": 496853106,
+    "source_tag": "v1.0",
+    "source_published_at": "2026-12-25T02:45:57Z",
+    "synced_at": "2026-12-25T04:15:27.596896+00:00",
+    "assets": [
+      {
+        "source_asset_id": 938340235,
+        "filename": "KnightCorp-OS.apk",
+        "original_filename": "KnightCorp-OS.apk",
+        "sha256": "c0af699d9b8b4be0065bd6bc7bf1bbdec6c361a15ed268da5fbf83d2f03250a1",
+        "file_size": 74435674,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 938085749,
+        "filename": "PrexPilot.apk",
+        "original_filename": "PrexPilot.apk",
+        "sha256": "fe97582a29e11a64f924a2c3b8bdcf61fa88fb9a159f419d4cfd3a034a8d22a3",
+        "file_size": 129866542,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "knightcorpos-v1.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/knightcorpos-v1.0"
+  },
+  "monkey-boxing-a16fix": {
+    "source_repository": "tmrisdaone/monkey-boxing-a16fix",
+    "source_release_id": 496874089,
+    "source_tag": "v1.05-a16fix2",
+    "source_published_at": "2026-12-25T03:08:44Z",
+    "synced_at": "2026-12-25T04:15:46.954836+00:00",
+    "assets": [
+      {
+        "source_asset_id": 938202009,
+        "filename": "MonkeyBoxing-v1.05-mod-a16fix2.apk",
+        "original_filename": "MonkeyBoxing-v1.05-mod-a16fix2.apk",
+        "sha256": "34d53ef22952a348b5feee7e8f39eb8c374db7132a8c4d1858c6b7e32fd5ffcf",
+        "file_size": 17476665,
+        "architecture": "armeabi"
+      }
+    ],
+    "mirror_release_tag": "monkey-boxing-a16fix-v1.05-a16fix2",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/monkey-boxing-a16fix-v1.05-a16fix2"
+  },
+  "sim-pilot": {
+    "source_repository": "OneUI-Mods/sim-pilot",
+    "source_release_id": 496902757,
+    "source_tag": "v1.11.6",
+    "source_published_at": "2026-12-25T03:49:57Z",
+    "synced_at": "2026-12-25T04:15:53.663337+00:00",
+    "assets": [
+      {
+        "source_asset_id": 938365416,
+        "filename": "SIM-Pilot-1.11.6-release.apk",
+        "original_filename": "SIM-Pilot-1.11.6-release.apk",
+        "sha256": "6307e57734716ddb140c59e5d63f3ae3abd2118908b9baef899b9a37d83b5c2b",
+        "file_size": 2599675,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "sim-pilot-v1.11.6",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/sim-pilot-v1.11.6"
+  },
+  "echo-ledger": {
+    "source_repository": "skillLeo/echo-ledger",
+    "source_release_id": 489011066,
+    "source_tag": "v2.2.0",
+    "source_published_at": "2026-12-19T11:03:00Z",
+    "synced_at": "2026-12-25T04:16:00.856230+00:00",
+    "assets": [
+      {
+        "source_asset_id": 905861393,
+        "filename": "EchoLedger-Android.apk",
+        "original_filename": "EchoLedger-Android.apk",
+        "sha256": "221b52b67e8e9c7d3a4b58f3957ecf3df55496f0bf8c3c3a9cdf05b2db972dfc",
+        "file_size": 113773386,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "echo-ledger-v2.2.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/echo-ledger-v2.2.0"
+  },
+  "lc-store": {
+    "source_repository": "yunyu614/lc-store",
+    "source_release_id": 494218695,
+    "source_tag": "v2.1.1",
+    "source_published_at": "2026-12-23T08:03:41Z",
+    "synced_at": "2026-12-25T04:16:13.393301+00:00",
+    "assets": [
+      {
+        "source_asset_id": 926654196,
+        "filename": "LCStore-v2.1.1-release.apk",
+        "original_filename": "LCStore-v2.1.1-release.apk",
+        "sha256": "c1fefcbcd652385f23c8821b926877008afc61609418ea6bb75816e7b90625a5",
+        "file_size": 21356415,
+        "architecture": "arm64-v8a, armeabi-v7a"
+      }
+    ],
+    "mirror_release_tag": "lc-store-v2.1.1",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/lc-store-v2.1.1"
+  },
+  "lapboard": {
+    "source_repository": "0xnullsect0r/lapboard",
+    "source_release_id": 496886184,
+    "source_tag": "v0.19.4",
+    "source_published_at": "2026-12-25T03:26:44Z",
+    "synced_at": "2026-12-25T04:16:43.279776+00:00",
+    "assets": [
+      {
+        "source_asset_id": 938274024,
+        "filename": "Lapboard-0.19.4-arm64-v8a.apk",
+        "original_filename": "Lapboard-0.19.4-arm64-v8a.apk",
+        "sha256": "5627e2dc4388e24ab5dd7fb2d00a4e3124dd1c027b41e453daebacdf73f0f7e8",
+        "file_size": 35800049,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 938274023,
+        "filename": "Lapboard-0.19.4-armeabi-v7a.apk",
+        "original_filename": "Lapboard-0.19.4-armeabi-v7a.apk",
+        "sha256": "b3dff39946dbce602908417b0246b2a19ae2b465a5f4d6e4edf3e3fb89898b93",
+        "file_size": 29816901,
+        "architecture": "armeabi-v7a"
+      },
+      {
+        "source_asset_id": 938274020,
+        "filename": "Lapboard-0.19.4-x86_64.apk",
+        "original_filename": "Lapboard-0.19.4-x86_64.apk",
+        "sha256": "3a7525c005bdee6a2eb62df0daff8e48d9848f3ee31838667b0fa98a645b52c5",
+        "file_size": 36935079,
+        "architecture": "x86_64"
+      },
+      {
+        "source_asset_id": 938274016,
+        "filename": "Lapboard-0.19.4.apk",
+        "original_filename": "Lapboard-0.19.4.apk",
+        "sha256": "af2c1fb019f2ed7e33144115bb88aa05b6d5cab898a16a16d0ab7f13fc4f79a2",
+        "file_size": 76667275,
+        "architecture": "arm64-v8a, armeabi-v7a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "lapboard-v0.19.4",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/lapboard-v0.19.4"
+  },
+  "linux-tools": {
+    "source_repository": "flashhez777/linux-tools",
+    "source_release_id": 496787302,
+    "source_tag": "win10-android-launcher-v1",
+    "source_published_at": "2026-12-25T01:07:22Z",
+    "synced_at": "2026-12-25T04:16:47.798071+00:00",
+    "assets": [
+      {
+        "source_asset_id": 937710384,
+        "filename": "FLASH-Windows10-AndroidLauncher.apk",
+        "original_filename": "FLASH-Windows10-AndroidLauncher.apk",
+        "sha256": "bbf1a405d08907e41e788bb7527a93ff816839fc6e1077ae6cb33af22b306811",
+        "file_size": 18303,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "linux-tools-win10-android-launcher-v1",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/linux-tools-win10-android-launcher-v1"
+  },
+  "mackdex": {
+    "source_repository": "mayank-sarathe/MackDex",
+    "source_release_id": 492210538,
+    "source_tag": "v0.3.9",
+    "source_published_at": "2026-12-22T03:35:13Z",
+    "synced_at": "2026-12-25T04:16:53.133655+00:00",
+    "assets": [
+      {
+        "source_asset_id": 919339264,
+        "filename": "MackDex-0.3.9.apk",
+        "original_filename": "MackDex-0.3.9.apk",
+        "sha256": "6daa208339d71aedef5d2205001f4924d10c3c6b99b51d65b8e9c4fc8536df5c",
+        "file_size": 27882390,
+        "architecture": "arm64-v8a, armeabi-v7a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "mackdex-v0.3.9",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/mackdex-v0.3.9"
+  },
+  "atlas-core-android": {
+    "source_repository": "Price627-SAS/atlas-core-android",
+    "source_release_id": 496790577,
+    "source_tag": "v4.2.1",
+    "source_published_at": "2026-12-25T01:12:11Z",
+    "synced_at": "2026-12-25T04:16:57.006907+00:00",
+    "assets": [
+      {
+        "source_asset_id": 937747270,
+        "filename": "atlas-core-v4.2.1.apk",
+        "original_filename": "atlas-core-v4.2.1.apk",
+        "sha256": "cd25da483a58d964ab2f83c74b513f5dee724f6baa780fb60ed5b5a289477911",
+        "file_size": 3952276,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "atlas-core-android-v4.2.1",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/atlas-core-android-v4.2.1"
+  },
+  "nothingkeymapper": {
+    "source_repository": "Connectan/NothingKeyMapper",
+    "source_release_id": 496821760,
+    "source_tag": "v1.4",
+    "source_published_at": "2026-12-25T01:58:24Z",
+    "synced_at": "2026-12-25T04:17:16.046266+00:00",
+    "assets": [
+      {
+        "source_asset_id": 937911605,
+        "filename": "NothingKeyMapper-1.4.apk",
+        "original_filename": "NothingKeyMapper-1.4.apk",
+        "sha256": "7ccd6524f7229037641df8995fe99c9fd8f1589f67fc5360a11d631b25fdf46c",
+        "file_size": 54745270,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "nothingkeymapper-v1.4",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/nothingkeymapper-v1.4"
+  },
+  "padcts": {
+    "source_repository": "WaraGe/PadCTS",
+    "source_release_id": 496914401,
+    "source_tag": "v1.1.8",
+    "source_published_at": "2026-12-25T04:06:18Z",
+    "synced_at": "2026-12-25T04:17:19.542576+00:00",
+    "assets": [
+      {
+        "source_asset_id": 938428343,
+        "filename": "PadCTS-1.1.8.apk",
+        "original_filename": "PadCTS-1.1.8.apk",
+        "sha256": "01942794f849ec3da7cd0f7f1c89d623ce9d364b82527cd63de4f8361431b9e8",
+        "file_size": 1276058,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "padcts-v1.1.8",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/padcts-v1.1.8"
+  },
+  "galaxy-goat": {
+    "source_repository": "lab-ok/galaxy-goat",
+    "source_release_id": 478143872,
+    "source_tag": "1.61.0",
+    "source_published_at": "2026-12-11T12:25:29Z",
+    "synced_at": "2026-12-25T04:17:24.965487+00:00",
+    "assets": [
+      {
+        "source_asset_id": 865296597,
+        "filename": "GOAT-1.61.0.apk",
+        "original_filename": "GOAT-1.61.0.apk",
+        "sha256": "3aaa730b67046cd7c1064404dac1dff00410001ad06a37fbfc8a193f4dc4752d",
+        "file_size": 6782321,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "galaxy-goat-1.61.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/galaxy-goat-1.61.0"
+  },
+  "linkguard": {
+    "source_repository": "zgat/LinkGuard",
+    "source_release_id": 496873937,
+    "source_tag": "v1.0.9",
+    "source_published_at": "2026-12-25T03:08:46Z",
+    "synced_at": "2026-12-25T04:17:28.499147+00:00",
+    "assets": [
+      {
+        "source_asset_id": 938371254,
+        "filename": "LinkGuard-1.0.9.apk",
+        "original_filename": "LinkGuard-1.0.9.apk",
+        "sha256": "0298e9e48297c96575434dd28886ae32b07e5d58a27f92ac224f5537a14ca7d3",
+        "file_size": 312123,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "linkguard-v1.0.9",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/linkguard-v1.0.9"
+  },
+  "hios-helper": {
+    "source_repository": "linkles-agent/hios-helper",
+    "source_release_id": 496830798,
+    "source_tag": "v1.3.0",
+    "source_published_at": "2026-12-25T02:09:30Z",
+    "synced_at": "2026-12-25T04:17:33.428553+00:00",
+    "assets": [
+      {
+        "source_asset_id": 937958286,
+        "filename": "HiOS-Helper-1.3.0.apk",
+        "original_filename": "HiOS-Helper-1.3.0.apk",
+        "sha256": "7fad77966ecfb81b89ac4b18b5d8dd2827899158f1b03357ecb10eb091b35993",
+        "file_size": 7261232,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "hios-helper-v1.3.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/hios-helper-v1.3.0"
+  },
+  "luar-eclipse": {
+    "source_repository": "NA0FUMI-IWATANI/Luar-Eclipse",
+    "source_release_id": 496912478,
+    "source_tag": "v1.0.2",
+    "source_published_at": "2026-12-25T04:03:41Z",
+    "synced_at": "2026-12-25T04:17:41.955041+00:00",
+    "assets": [
+      {
+        "source_asset_id": 938418497,
+        "filename": "Eclipse-host.apk",
+        "original_filename": "Eclipse-host.apk",
+        "sha256": "43c85d7d30c7bea14fa13a789279c1ab9d2abbba858ae9503e134e0ebdb374e5",
+        "file_size": 20444902,
+        "architecture": "arm64-v8a, armeabi-v7a"
+      },
+      {
+        "source_asset_id": 938418927,
+        "filename": "Luar-controle.apk",
+        "original_filename": "Luar-controle.apk",
+        "sha256": "bfe05c99ef22c2b9a7b9d12db19acf4288dc5401a98d30f21977dde9b78f4c25",
+        "file_size": 20448772,
+        "architecture": "arm64-v8a, armeabi-v7a"
+      }
+    ],
+    "mirror_release_tag": "luar-eclipse-v1.0.2",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/luar-eclipse-v1.0.2"
   }
 }
