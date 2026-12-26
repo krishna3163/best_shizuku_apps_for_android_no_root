@@ -15499,30 +15499,30 @@
   },
   "manager": {
     "source_repository": "Tintloom/manager",
-    "source_release_id": 498311079,
-    "source_tag": "build-75",
-    "source_published_at": "2026-12-26T10:53:29Z",
-    "synced_at": "2026-12-26T12:17:18.178332+00:00",
+    "source_release_id": 498481084,
+    "source_tag": "build-77",
+    "source_published_at": "2026-12-26T14:07:55Z",
+    "synced_at": "2026-12-26T17:17:56.556430+00:00",
     "assets": [
       {
-        "source_asset_id": 945928054,
+        "source_asset_id": 946790815,
         "filename": "CuttleApps.apk",
         "original_filename": "CuttleApps.apk",
-        "sha256": "eb323755e13d10e41eee187c3255dfd728f243f778f88f6f4d0570b92829377c",
-        "file_size": 7487292,
+        "sha256": "7507c694c26cc4ea3e287b95b3d3f292db9416c4ac26123750b3a5099dd3a9c4",
+        "file_size": 7489732,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       },
       {
-        "source_asset_id": 945928053,
+        "source_asset_id": 946790816,
         "filename": "Shoal.apk",
         "original_filename": "Shoal.apk",
-        "sha256": "eb323755e13d10e41eee187c3255dfd728f243f778f88f6f4d0570b92829377c",
-        "file_size": 7487292,
+        "sha256": "7507c694c26cc4ea3e287b95b3d3f292db9416c4ac26123750b3a5099dd3a9c4",
+        "file_size": 7489732,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "manager-build-75",
-    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/manager-build-75"
+    "mirror_release_tag": "manager-build-77",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/manager-build-77"
   },
   "terminalf": {
     "source_repository": "TwilightStarr/TerminalF",
@@ -50019,5 +50019,618 @@
     ],
     "mirror_release_tag": "modpack-optimization-assistant-1.4-beta",
     "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/modpack-optimization-assistant-1.4-beta"
+  },
+  "relefy": {
+    "source_repository": "RajibHereTg/Relefy",
+    "source_release_id": 498602053,
+    "source_tag": "v0.10",
+    "source_published_at": "2026-12-26T16:12:34Z",
+    "synced_at": "2026-12-26T17:15:02.257943+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947406153,
+        "filename": "Relefy-v0.10-release.apk",
+        "original_filename": "Relefy-v0.10-release.apk",
+        "sha256": "624b472fb35efdc446fdc829e753650beff8121bbb30d213e9bf3ae0d82d7520",
+        "file_size": 3788563,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "relefy-v0.10",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/relefy-v0.10"
+  },
+  "nekorecord": {
+    "source_repository": "swtneko/NekoRecord",
+    "source_release_id": 498613499,
+    "source_tag": "v1.0.159",
+    "source_published_at": "2026-12-26T16:24:33Z",
+    "synced_at": "2026-12-26T17:15:07.891580+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947410798,
+        "filename": "app-release.apk",
+        "original_filename": "app-release.apk",
+        "sha256": "3599d590ed72d2f946b3cb647c83b391995fd63b038bb025fbf046a8a1b82d22",
+        "file_size": 52655075,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "nekorecord-v1.0.159",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/nekorecord-v1.0.159"
+  },
+  "antigravity-mobile": {
+    "source_repository": "Rabkaps/Antigravity-Mobile",
+    "source_release_id": 497287911,
+    "source_tag": "v2.0.0",
+    "source_published_at": "2026-12-25T12:11:01Z",
+    "synced_at": "2026-12-26T17:15:11.964818+00:00",
+    "assets": [
+      {
+        "source_asset_id": 940437462,
+        "filename": "AgyMobile-v2.0.0.apk",
+        "original_filename": "AgyMobile-v2.0.0.apk",
+        "sha256": "1edafea26fcdc9bc9932324f35a30d0d468ff1ccb169ad02350a63d857753ef8",
+        "file_size": 2233417,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "antigravity-mobile-v2.0.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/antigravity-mobile-v2.0.0"
+  },
+  "renpy-tools": {
+    "source_repository": "shamsosman1/Renpy-Tools",
+    "source_release_id": 498650919,
+    "source_tag": "v0.10",
+    "source_published_at": "2026-12-26T17:04:48Z",
+    "synced_at": "2026-12-26T17:15:16.227372+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947596707,
+        "filename": "renpy-tools-0.10.apk",
+        "original_filename": "renpy-tools-0.10.apk",
+        "sha256": "d6e4841cee6cb2eb747bb6b226d2d06028aa36b6a7bcd316ea28e29e3a6a2f8d",
+        "file_size": 25132104,
+        "architecture": "arm64-v8a, armeabi-v7a"
+      }
+    ],
+    "mirror_release_tag": "renpy-tools-v0.10",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/renpy-tools-v0.10"
+  },
+  "tappay-guard": {
+    "source_repository": "ibrahimnasrmohamed/tappay-guard",
+    "source_release_id": 498621548,
+    "source_tag": "v4.0",
+    "source_published_at": "2026-12-26T16:33:07Z",
+    "synced_at": "2026-12-26T17:15:19.576361+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947451173,
+        "filename": "TapPayGuard-v4.0-rust.apk",
+        "original_filename": "TapPayGuard-v4.0-rust.apk",
+        "sha256": "b5b5d4f8968a8b997cfbfe8d3b77b0b023c94f669760afffde1caa62d86584c0",
+        "file_size": 1927958,
+        "architecture": "arm64-v8a, armeabi-v7a"
+      }
+    ],
+    "mirror_release_tag": "tappay-guard-v4.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/tappay-guard-v4.0"
+  },
+  "astvion-store": {
+    "source_repository": "saha-likhon/Astvion-Store",
+    "source_release_id": 498648683,
+    "source_tag": "v0.1",
+    "source_published_at": "2026-12-26T17:03:03Z",
+    "synced_at": "2026-12-26T17:15:23.913505+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947585315,
+        "filename": "astvionstore.apk",
+        "original_filename": "astvionstore.apk",
+        "sha256": "519174c792bf6c6e5b59c907994b350df1f979c6423aba06a21397b2ed930d68",
+        "file_size": 23236386,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "astvion-store-v0.1",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/astvion-store-v0.1"
+  },
+  "wattline": {
+    "source_repository": "RafRaf11/wattline",
+    "source_release_id": 498621112,
+    "source_tag": "v0.11",
+    "source_published_at": "2026-12-26T16:32:38Z",
+    "synced_at": "2026-12-26T17:15:48.188608+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947449353,
+        "filename": "wattline-0.11.apk",
+        "original_filename": "wattline-0.11.apk",
+        "sha256": "8df80eaabd1002b047e709f20bc1025a892fccf88f9797a908b913177175a1f8",
+        "file_size": 29902673,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "wattline-v0.11",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/wattline-v0.11"
+  },
+  "2-status-bar-by-xehta": {
+    "source_repository": "helsee/2-Status-Bar-By-Xehta",
+    "source_release_id": 498590728,
+    "source_tag": "v27.X",
+    "source_published_at": "2026-12-26T16:02:43Z",
+    "synced_at": "2026-12-26T17:15:54.352943+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947308773,
+        "filename": "android_status_bar.apk",
+        "original_filename": "android_status_bar.apk",
+        "sha256": "8a84c9aa1ddca42d9e146ec759470b7f55b9d990fc91aa3725fc86fbdcf99d5c",
+        "file_size": 2395141,
+        "architecture": "unknown"
+      },
+      {
+        "source_asset_id": 947307629,
+        "filename": "ios_status_bar.apk",
+        "original_filename": "ios_status_bar.apk",
+        "sha256": "44a6caa220e491e3b3daafb79774429f0cae02b73d5c86329a36dee1b3caac63",
+        "file_size": 1012127,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "2-status-bar-by-xehta-v27.X",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/2-status-bar-by-xehta-v27.X"
+  },
+  "virtualstage": {
+    "source_repository": "Linoleic/VirtualStage",
+    "source_release_id": 498620443,
+    "source_tag": "184-0.4.0",
+    "source_published_at": "2026-12-26T16:31:53Z",
+    "synced_at": "2026-12-26T17:15:57.840211+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947445874,
+        "filename": "VirtualStage-184-0.4.0.apk",
+        "original_filename": "VirtualStage-184-0.4.0.apk",
+        "sha256": "6dbb372b2e79f4d38fdf71c2e083f0770e3c6d760722b842d0ab13f479d0453e",
+        "file_size": 3923754,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "virtualstage-184-0.4.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/virtualstage-184-0.4.0"
+  },
+  "sansi": {
+    "source_repository": "qianchifanxing/sansi",
+    "source_release_id": 498510263,
+    "source_tag": "v1.1.0",
+    "source_published_at": "2026-12-26T14:38:53Z",
+    "synced_at": "2026-12-26T17:16:01.949009+00:00",
+    "assets": [
+      {
+        "source_asset_id": 946935033,
+        "filename": "sansi-v1.1.0.apk",
+        "original_filename": "sansi-v1.1.0.apk",
+        "sha256": "a1c5366f0edd00c4f76124b375be6c45c4dab750b950e5ba594121243fcafba1",
+        "file_size": 12285000,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "sansi-v1.1.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/sansi-v1.1.0"
+  },
+  "dsh-go-android-skydive": {
+    "source_repository": "Spacr8507/DSH-go-Android-Skydive",
+    "source_release_id": 498644430,
+    "source_tag": "v0.7.2",
+    "source_published_at": "2026-12-26T16:57:32Z",
+    "synced_at": "2026-12-26T17:16:05.027183+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947562776,
+        "filename": "DSH-Skydive-Mouse-1.5.0.apk",
+        "original_filename": "DSH-Skydive-Mouse-1.5.0.apk",
+        "sha256": "5052501c7b966c8803cb0c5561b8c533e7998bdfa43bdb12bf73a753ac69c358",
+        "file_size": 29037,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "dsh-go-android-skydive-v0.7.2",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/dsh-go-android-skydive-v0.7.2"
+  },
+  "clavent": {
+    "source_repository": "Charled1/Clavent",
+    "source_release_id": 498653165,
+    "source_tag": "v1.13.0",
+    "source_published_at": "2026-12-26T17:07:11Z",
+    "synced_at": "2026-12-26T17:16:13.058082+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947608307,
+        "filename": "Clavent-1.13.0.apk",
+        "original_filename": "Clavent-1.13.0.apk",
+        "sha256": "22df7c750e480c31faaf110f2d3b58a45d3830e3fcb7319621cb4df6dffaa18e",
+        "file_size": 106632070,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "clavent-v1.13.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/clavent-v1.13.0"
+  },
+  "universal-android-ai-agent": {
+    "source_repository": "obsessed-star/universal-android-ai-agent",
+    "source_release_id": 497771337,
+    "source_tag": "v0.3.0",
+    "source_published_at": "2026-12-25T22:09:16Z",
+    "synced_at": "2026-12-26T17:16:32.967140+00:00",
+    "assets": [
+      {
+        "source_asset_id": 943009849,
+        "filename": "zerage-v0.3.0.apk",
+        "original_filename": "zerage-v0.3.0.apk",
+        "sha256": "e1e3df4f73559f54074d8a245a1c1f4af9aa0c349f6ab2a472806910703136c9",
+        "file_size": 82185521,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "universal-android-ai-agent-v0.3.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/universal-android-ai-agent-v0.3.0"
+  },
+  "virtual-location-local": {
+    "source_repository": "Peregrine-bayu/virtual-location-local",
+    "source_release_id": 498660126,
+    "source_tag": "v2.9.20261235",
+    "source_published_at": "2026-12-26T17:14:15Z",
+    "synced_at": "2026-12-26T17:16:36.394723+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947642329,
+        "filename": "VirtualLocationLocal-2.9-refined.apk",
+        "original_filename": "VirtualLocationLocal-2.9-refined.apk",
+        "sha256": "d2be6bf63e7c20992808d29f2d9e5290ec72183170113ba1f308a9722f9a455a",
+        "file_size": 942078,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "virtual-location-local-v2.9.20261235",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/virtual-location-local-v2.9.20261235"
+  },
+  "reroute": {
+    "source_repository": "lkeen553A/reroute",
+    "source_release_id": 498128605,
+    "source_tag": "v1.0.0",
+    "source_published_at": "2026-12-26T06:48:12Z",
+    "synced_at": "2026-12-26T17:16:45.047520+00:00",
+    "assets": [
+      {
+        "source_asset_id": 946962878,
+        "filename": "Reroute_Lite_v1.0.0_release.apk",
+        "original_filename": "Reroute_Lite_v1.0.0_release.apk",
+        "sha256": "2fb20abe88624f9692d366e401e770f8aa2d8443099465574f073ba68c4c9b7f",
+        "file_size": 703110,
+        "architecture": "unknown"
+      },
+      {
+        "source_asset_id": 944954336,
+        "filename": "Reroute_v1.0.0_release.apk",
+        "original_filename": "Reroute_v1.0.0_release.apk",
+        "sha256": "2b6c5869bff5377509b5df8ae2ac4759a6966466ef278b2a3521c1f981958577",
+        "file_size": 14066811,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "reroute-v1.0.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/reroute-v1.0.0"
+  },
+  "netmode": {
+    "source_repository": "Devhoss/netmode",
+    "source_release_id": 498553992,
+    "source_tag": "v0.4.6",
+    "source_published_at": "2026-12-26T15:23:25Z",
+    "synced_at": "2026-12-26T17:16:54.595066+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947132862,
+        "filename": "NetMode-0.4.6.apk",
+        "original_filename": "NetMode-0.4.6.apk",
+        "sha256": "90d5edf7fd6cd2cd623ebfb32147eb2c27004e465ed8463f256b097a618ee7b5",
+        "file_size": 4313746,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "netmode-v0.4.6",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/netmode-v0.4.6"
+  },
+  "shizukaa": {
+    "source_repository": "Hiaashuu/Shizukaa",
+    "source_release_id": 498657730,
+    "source_tag": "1.0.1",
+    "source_published_at": "2026-12-26T17:12:36Z",
+    "synced_at": "2026-12-26T17:16:58.467764+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947630257,
+        "filename": "Shizukaa_1.0.1.apk",
+        "original_filename": "Shizukaa_1.0.1.apk",
+        "sha256": "1a5b9f879eb38f25772ac4f8c43aa54b7f4f5469c1d6fe5fb1facb0b7a8885ec",
+        "file_size": 11876294,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "shizukaa-1.0.1",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/shizukaa-1.0.1"
+  },
+  "ios-launcher": {
+    "source_repository": "FaizAsta/IOS-launcher",
+    "source_release_id": 498650555,
+    "source_tag": "v1.0.194",
+    "source_published_at": "2026-12-26T17:04:20Z",
+    "synced_at": "2026-12-26T17:17:33.622092+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947594760,
+        "filename": "SimpleLauncher-v1.0.194.apk",
+        "original_filename": "SimpleLauncher-v1.0.194.apk",
+        "sha256": "41f3da916368c1d0bf6ff98614843424aa523921cc6537249032754a1b99db40",
+        "file_size": 3282517,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "ios-launcher-v1.0.194",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/ios-launcher-v1.0.194"
+  },
+  "voltly": {
+    "source_repository": "gipasipoca-source/Voltly",
+    "source_release_id": 498150062,
+    "source_tag": "v2.8.9",
+    "source_published_at": "2026-12-26T07:20:14Z",
+    "synced_at": "2026-12-26T17:17:36.753902+00:00",
+    "assets": [
+      {
+        "source_asset_id": 945067865,
+        "filename": "Battery-2.8.9.apk",
+        "original_filename": "Battery-2.8.9.apk",
+        "sha256": "29966d4fdcc6451c4f116c89be6865bf22559bb044121dfb8cf6ff59f7d633aa",
+        "file_size": 260687,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "voltly-v2.8.9",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/voltly-v2.8.9"
+  },
+  "phone-guard": {
+    "source_repository": "zjh1934/phone-guard",
+    "source_release_id": 498658877,
+    "source_tag": "v0.1.2",
+    "source_published_at": "2026-12-26T17:12:50Z",
+    "synced_at": "2026-12-26T17:17:40.133591+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947635490,
+        "filename": "phone-guard-v0.1.2.apk",
+        "original_filename": "phone-guard-v0.1.2.apk",
+        "sha256": "97e263f02299bb9ac5385b5ec23c7040e1b2afbd7397df77147ad67e4b9a3d0c",
+        "file_size": 2626438,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "phone-guard-v0.1.2",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/phone-guard-v0.1.2"
+  },
+  "wisso-patcher-releases": {
+    "source_repository": "wizdom13/Wisso-Patcher-Releases",
+    "source_release_id": 498657557,
+    "source_tag": "v1.2.1",
+    "source_published_at": "2026-12-26T17:11:35Z",
+    "synced_at": "2026-12-26T17:17:45.163554+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947629339,
+        "filename": "Wisso-Patcher-1.2.1.apk",
+        "original_filename": "Wisso-Patcher-1.2.1.apk",
+        "sha256": "3e67c540ffa0a47cfb1c4118102353f339366342ec0afc17a065245e889be71c",
+        "file_size": 9932239,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "wisso-patcher-releases-v1.2.1",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/wisso-patcher-releases-v1.2.1"
+  },
+  "ringly": {
+    "source_repository": "iolmoapp/ringly",
+    "source_release_id": 498631429,
+    "source_tag": "v1.2.11",
+    "source_published_at": "2026-12-26T16:43:18Z",
+    "synced_at": "2026-12-26T17:17:49.206854+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947497186,
+        "filename": "Ringly-v1.2.11.apk",
+        "original_filename": "Ringly-v1.2.11.apk",
+        "sha256": "41e0f18201c28dfdffb97ea2dda2a00c21be1cf72b48d01083d789cd23d92804",
+        "file_size": 10079180,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "ringly-v1.2.11",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/ringly-v1.2.11"
+  },
+  "whizuku-tcp5555": {
+    "source_repository": "YifouQes/whizuku-tcp5555",
+    "source_release_id": 498547803,
+    "source_tag": "v3.6.0-wear-tcp3",
+    "source_published_at": "2026-12-26T15:16:55Z",
+    "synced_at": "2026-12-26T17:18:01.333957+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947102758,
+        "filename": "shizuku-v13.6.0.r1086.w3003.wear.tcp3-release.apk",
+        "original_filename": "shizuku-v13.6.0.r1086.w3003.wear.tcp3-release.apk",
+        "sha256": "db3d7738380efc9f090684993d8f0a37019ec0a45e4daf4cea7b684892220317",
+        "file_size": 5588497,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "whizuku-tcp5555-v3.6.0-wear-tcp3",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/whizuku-tcp5555-v3.6.0-wear-tcp3"
+  },
+  "custombootapp": {
+    "source_repository": "WhiteRubyRBX/CustomBootAPP",
+    "source_release_id": 498597382,
+    "source_tag": "v1",
+    "source_published_at": "2026-12-26T16:27:30Z",
+    "synced_at": "2026-12-26T17:18:07.546000+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947338584,
+        "filename": "CustomBootXiaomi.apk",
+        "original_filename": "CustomBootXiaomi.apk",
+        "sha256": "0da6693fad994b9721d3b2dc052ab5bda2a6c564157743276b27f0d5e8c22bfa",
+        "file_size": 70912714,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "custombootapp-v1",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/custombootapp-v1"
+  },
+  "pixel-helper": {
+    "source_repository": "linw-dev/pixel-helper",
+    "source_release_id": 498450175,
+    "source_tag": "v4.6.0",
+    "source_published_at": "2026-12-26T13:36:16Z",
+    "synced_at": "2026-12-26T17:18:11.099000+00:00",
+    "assets": [
+      {
+        "source_asset_id": 946637344,
+        "filename": "pixel-helper-recorder-4.6.0.apk",
+        "original_filename": "pixel-helper-recorder-4.6.0.apk",
+        "sha256": "aefdeb201984ddec71b1ada54e53cb2171f239b429ef858f9622ab655812c895",
+        "file_size": 336447,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "pixel-helper-v4.6.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/pixel-helper-v4.6.0"
+  },
+  "shadedeck": {
+    "source_repository": "FENGlingqiyuan/ShadeDeck",
+    "source_release_id": 498533115,
+    "source_tag": "v1.1.0",
+    "source_published_at": "2026-12-26T15:01:42Z",
+    "synced_at": "2026-12-26T17:18:14.064219+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947035292,
+        "filename": "ShadeDeck-v1.1.0.apk",
+        "original_filename": "ShadeDeck-v1.1.0.apk",
+        "sha256": "d352c6e8603c5a2a74a6d1a9fcef6550a221698696b77c91fe48ea6665b5fd06",
+        "file_size": 108359,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "shadedeck-v1.1.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/shadedeck-v1.1.0"
+  },
+  "aceleradorandroid": {
+    "source_repository": "AndreJundiai/AceleradorAndroid",
+    "source_release_id": 465629130,
+    "source_tag": "apk-latest",
+    "source_published_at": "2026-12-02T00:04:56Z",
+    "synced_at": "2026-12-26T17:18:17.133928+00:00",
+    "assets": [
+      {
+        "source_asset_id": 918914389,
+        "filename": "Acelerador.apk",
+        "original_filename": "Acelerador.apk",
+        "sha256": "b4836409086c5254fc891289de878646d0acc8f70ddd7ecb6a004718d7f1c237",
+        "file_size": 74733,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "aceleradorandroid-apk-latest",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/aceleradorandroid-apk-latest"
+  },
+  "relay": {
+    "source_repository": "Mahdi-mortazavi/relay",
+    "source_release_id": 498554784,
+    "source_tag": "v2.13.1",
+    "source_published_at": "2026-12-26T15:24:30Z",
+    "synced_at": "2026-12-26T17:18:48.025145+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947136645,
+        "filename": "Relay-android-arm64-v8a.apk",
+        "original_filename": "Relay-android-arm64-v8a.apk",
+        "sha256": "c48c8075ba862dcc387702b3b89748f24e60acd244992ba585f1a070c83af0e7",
+        "file_size": 11813759,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 947136649,
+        "filename": "Relay-android-universal.apk",
+        "original_filename": "Relay-android-universal.apk",
+        "sha256": "0f8b3381bc8a6af7192eefdec6a91afcc127e9333bdf8e27ad9030525e1e5dd0",
+        "file_size": 41355214,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "relay-v2.13.1",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/relay-v2.13.1"
+  },
+  "light-repo": {
+    "source_repository": "LIGHTKRUSHER/LIGHT-REPO",
+    "source_release_id": 498523131,
+    "source_tag": "v1.0.4",
+    "source_published_at": "2026-12-26T14:52:17Z",
+    "synced_at": "2026-12-26T17:19:02.397551+00:00",
+    "assets": [
+      {
+        "source_asset_id": 946991810,
+        "filename": "LIGHT-Repo-v1.0.4.apk",
+        "original_filename": "LIGHT-Repo-v1.0.4.apk",
+        "sha256": "e04d5dabadd4b22155aea8eee58e78e9cb4ef47f57b6ef0c1d18450541915c1c",
+        "file_size": 8373001,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "light-repo-v1.0.4",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/light-repo-v1.0.4"
+  },
+  "7x-lyrics": {
+    "source_repository": "c9hama/7x-Lyrics",
+    "source_release_id": 498621857,
+    "source_tag": "v0.0.10",
+    "source_published_at": "2026-12-26T16:33:16Z",
+    "synced_at": "2026-12-26T17:19:06.138613+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947452200,
+        "filename": "7x-Lyrics-0.0.10.apk",
+        "original_filename": "7x-Lyrics-0.0.10.apk",
+        "sha256": "16ca355a984d048c127bde38a0eb7d75d87cbb2b3f6749a21bd597f3dd3d308b",
+        "file_size": 3555688,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "7x-lyrics-v0.0.10",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/7x-lyrics-v0.0.10"
+  },
+  "monetsu": {
+    "source_repository": "monetcarlos2026/MonetSU",
+    "source_release_id": 498642776,
+    "source_tag": "v46.26.1227",
+    "source_published_at": "2026-12-26T16:55:51Z",
+    "synced_at": "2026-12-26T17:19:09.984370+00:00",
+    "assets": [
+      {
+        "source_asset_id": 947552501,
+        "filename": "MonetSU-46.26.1227.apk",
+        "original_filename": "MonetSU-46.26.1227.apk",
+        "sha256": "9266baccf40980ea8172ce7f21eee572571a24325939c82ca7f1bd37d208225e",
+        "file_size": 6960741,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "monetsu-v46.26.1227",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/monetsu-v46.26.1227"
   }
 }
