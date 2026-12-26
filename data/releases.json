@@ -3714,46 +3714,46 @@
   },
   "service-keeper": {
     "source_repository": "shaunkleyn/Service-Keeper",
-    "source_release_id": 496571749,
-    "source_tag": "v1.1.5",
-    "source_published_at": "2026-12-24T20:21:21Z",
-    "synced_at": "2026-12-24T22:22:21.149545+00:00",
+    "source_release_id": 497930981,
+    "source_tag": "v2.0.0",
+    "source_published_at": "2026-12-26T01:53:18Z",
+    "synced_at": "2026-12-26T04:15:10.564099+00:00",
     "assets": [
       {
-        "source_asset_id": 936570237,
+        "source_asset_id": 943863981,
         "filename": "app-arm64-v8a-release.apk",
         "original_filename": "app-arm64-v8a-release.apk",
-        "sha256": "e391e92b847c5ca5c7cfadb357569d3036f310ff2a0d1cebb0f5f956640ed770",
-        "file_size": 21689791,
+        "sha256": "6733189755d97d9a812005da9db9466c32c3fc2241a9c6c9c897dd61da8fd1d5",
+        "file_size": 22417022,
         "architecture": "arm64-v8a"
       },
       {
-        "source_asset_id": 936570238,
+        "source_asset_id": 943863970,
         "filename": "app-armeabi-v7a-release.apk",
         "original_filename": "app-armeabi-v7a-release.apk",
-        "sha256": "c4299ab238d14df4a0bc996064b53e364e730306e948538e361ff5beae7403d1",
-        "file_size": 19497453,
+        "sha256": "b94a1ba88ac91e7465f28f63ebf9fd80370d8060f6daf14c05885bc3de540a2c",
+        "file_size": 20479416,
         "architecture": "armeabi-v7a"
       },
       {
-        "source_asset_id": 936570239,
+        "source_asset_id": 943863973,
         "filename": "app-release.apk",
         "original_filename": "app-release.apk",
-        "sha256": "0e592207a15ee44a10664fcc5bb4aed06d60cb7b426597774a35c18611a5c5bd",
-        "file_size": 57251284,
+        "sha256": "7c8244fba451435008c4b401ffb4537266c292abfc86b1e0488f1349edec5b85",
+        "file_size": 61549435,
         "architecture": "arm64-v8a, armeabi-v7a, x86_64"
       },
       {
-        "source_asset_id": 936570240,
+        "source_asset_id": 943863975,
         "filename": "app-x86_64-release.apk",
         "original_filename": "app-x86_64-release.apk",
-        "sha256": "09b0ad2d2bdb824777b7e93e42eabd9c76593418df7eea717e2ce446be890c53",
-        "file_size": 23122942,
+        "sha256": "1315d80c9f26dc873b19b333c962aea5d92e76de419c6f3c4d95dba258842e67",
+        "file_size": 23800229,
         "architecture": "x86_64"
       }
     ],
-    "mirror_release_tag": "service-keeper-v1.1.5",
-    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/service-keeper-v1.1.5"
+    "mirror_release_tag": "service-keeper-v2.0.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/service-keeper-v2.0.0"
   },
   "vflow": {
     "source_repository": "ChaoMixian/vFlow",
@@ -33988,22 +33988,22 @@
   },
   "shellmind": {
     "source_repository": "WeiQiLuo-DS/ShellMind",
-    "source_release_id": 488060685,
-    "source_tag": "v4.2.0",
-    "source_published_at": "2026-12-18T15:03:16Z",
-    "synced_at": "2026-12-18T21:44:55.697468+00:00",
+    "source_release_id": 497989225,
+    "source_tag": "v4.3.8",
+    "source_published_at": "2026-12-26T03:14:43Z",
+    "synced_at": "2026-12-26T04:15:27.868922+00:00",
     "assets": [
       {
-        "source_asset_id": 901619189,
-        "filename": "ShellMind-v4.2.0.apk",
-        "original_filename": "ShellMind-v4.2.0.apk",
-        "sha256": "3b6388a27c93dc610e6457e70dd4e747ff5011107162c4289d41b1c67046fb3a",
-        "file_size": 46898102,
+        "source_asset_id": 944172698,
+        "filename": "ShellMind-v4.3.8.apk",
+        "original_filename": "ShellMind-v4.3.8.apk",
+        "sha256": "6d6b77f78036f4eee093aace2ac4616e5c5ff331786a704d42ab3f9709c337c1",
+        "file_size": 47260326,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "shellmind-v4.2.0",
-    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/shellmind-v4.2.0"
+    "mirror_release_tag": "shellmind-v4.3.8",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/shellmind-v4.3.8"
   },
   "mozuku": {
     "source_repository": "secretoplatatito-wq/Mozuku",
@@ -49394,5 +49394,382 @@
     ],
     "mirror_release_tag": "krillionapps-v0.2.4-MANAGER1",
     "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/krillionapps-v0.2.4-MANAGER1"
+  },
+  "hnmtn-q-jailbreak": {
+    "source_repository": "GetLogBy/HNMTN-Q-Jailbreak",
+    "source_release_id": 497925391,
+    "source_tag": "v1.0.0",
+    "source_published_at": "2026-12-26T01:43:06Z",
+    "synced_at": "2026-12-26T04:13:19.573847+00:00",
+    "assets": [
+      {
+        "source_asset_id": 943834223,
+        "filename": "app-release.apk",
+        "original_filename": "app-release.apk",
+        "sha256": "eda7f062e99e97eb3fb62f80ed1bedbe15b419bfea4066ebf3c0c45ab8e854fd",
+        "file_size": 26160319,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "hnmtn-q-jailbreak-v1.0.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/hnmtn-q-jailbreak-v1.0.0"
+  },
+  "textra-tuch-release": {
+    "source_repository": "MrDhivakar/textra-tuch-release",
+    "source_release_id": 490906072,
+    "source_tag": "v1",
+    "source_published_at": "2026-12-21T08:35:09Z",
+    "synced_at": "2026-12-26T04:13:29.141788+00:00",
+    "assets": [
+      {
+        "source_asset_id": 944380573,
+        "filename": "app-release.apk",
+        "original_filename": "app-release.apk",
+        "sha256": "6901088109dd26b02f733ebdc338a78428d684f9beffadad7feabc187334323c",
+        "file_size": 13710470,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "textra-tuch-release-v1",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/textra-tuch-release-v1"
+  },
+  "morphe-manager-extended": {
+    "source_repository": "AlbatrozX/Morphe-Manager-Extended",
+    "source_release_id": 498017330,
+    "source_tag": "manager-v2.8.5",
+    "source_published_at": "2026-12-26T03:56:00Z",
+    "synced_at": "2026-12-26T04:13:48.472994+00:00",
+    "assets": [
+      {
+        "source_asset_id": 944324623,
+        "filename": "Morphe-Manager-Extended-2.8.5.apk",
+        "original_filename": "Morphe-Manager-Extended-2.8.5.apk",
+        "sha256": "8630a18d40e61c201c7e5bc7b233766a8162e768204a121a6483dd8247f85268",
+        "file_size": 88569576,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "morphe-manager-extended-manager-v2.8.5",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/morphe-manager-extended-manager-v2.8.5"
+  },
+  "glidedesk": {
+    "source_repository": "PabloSoage/glidedesk",
+    "source_release_id": 497963463,
+    "source_tag": "v0.7.0",
+    "source_published_at": "2026-12-26T02:35:46Z",
+    "synced_at": "2026-12-26T04:13:58.314854+00:00",
+    "assets": [
+      {
+        "source_asset_id": 944033989,
+        "filename": "glidedesk-android.apk",
+        "original_filename": "glidedesk-android.apk",
+        "sha256": "ff1d1c7aae9efbb074063d8091041155486ef69689876ff822a46dd04fb8d3e7",
+        "file_size": 72962014,
+        "architecture": "arm64-v8a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "glidedesk-v0.7.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/glidedesk-v0.7.0"
+  },
+  "mxtelemetry": {
+    "source_repository": "curtinengineering/MXTelemetry",
+    "source_release_id": 468101689,
+    "source_tag": "v1.0.0",
+    "source_published_at": "2026-12-03T17:30:43Z",
+    "synced_at": "2026-12-26T04:14:15.566167+00:00",
+    "assets": [
+      {
+        "source_asset_id": 828253401,
+        "filename": "MXTelemetry.v1.0.0.apk",
+        "original_filename": "MXTelemetry.v1.0.0.apk",
+        "sha256": "0e2850d0a5f30a666371240dbc70e6c5877c3ed0f272856ea9b1a1ea92b107f3",
+        "file_size": 16783350,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "mxtelemetry-v1.0.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/mxtelemetry-v1.0.0"
+  },
+  "wsgr-globalr-patch": {
+    "source_repository": "Serinz/wsgr-GlobalR-patch",
+    "source_release_id": 497503470,
+    "source_tag": "app-0.13.24",
+    "source_published_at": "2026-12-25T16:26:17Z",
+    "synced_at": "2026-12-26T04:14:25.753621+00:00",
+    "assets": [
+      {
+        "source_asset_id": 941567681,
+        "filename": "wsgrGlobalR-0.13.24.apk",
+        "original_filename": "wsgrGlobalR-0.13.24.apk",
+        "sha256": "271f872a0703b62b08a2f702dc8458fbcd2dacda6eab350951a0d1665be05933",
+        "file_size": 3976287,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "wsgr-globalr-patch-app-0.13.24",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/wsgr-globalr-patch-app-0.13.24"
+  },
+  "oneui10-spoofer-and-proactive-smart-suggestions": {
+    "source_repository": "FranklyCreative/OneUI10-Spoofer-and-Proactive-Smart-Suggestions",
+    "source_release_id": 497734359,
+    "source_tag": "v4.8.18",
+    "source_published_at": "2026-12-25T21:26:05Z",
+    "synced_at": "2026-12-26T04:14:58.340758+00:00",
+    "assets": [
+      {
+        "source_asset_id": 942817432,
+        "filename": "OneUi-Pro-v4.8.18.apk",
+        "original_filename": "OneUi-Pro-v4.8.18.apk",
+        "sha256": "f12829db9a807b73a393b249de3547ba0a7ddf9c1c755d35b8606d5e1ea98ae0",
+        "file_size": 43856744,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 942817438,
+        "filename": "oneuimodule2-v4.8.18.apk",
+        "original_filename": "oneuimodule2-v4.8.18.apk",
+        "sha256": "f12829db9a807b73a393b249de3547ba0a7ddf9c1c755d35b8606d5e1ea98ae0",
+        "file_size": 43856744,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "oneui10-spoofer-and-proactive-smart-suggestions-v4.8.18",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/oneui10-spoofer-and-proactive-smart-suggestions-v4.8.18"
+  },
+  "skz-connect": {
+    "source_repository": "DevCatSKZ/SKZ-Connect",
+    "source_release_id": 497602303,
+    "source_tag": "v1.0.29",
+    "source_published_at": "2026-12-25T18:25:29Z",
+    "synced_at": "2026-12-26T04:15:05.917457+00:00",
+    "assets": [
+      {
+        "source_asset_id": 942090835,
+        "filename": "SKZ-Connect-Android-0.9.6.apk",
+        "original_filename": "SKZ-Connect-Android-0.9.6.apk",
+        "sha256": "b39f917be064c00d96f65a195f98532e205732f736b6baa5db584f3889758ef4",
+        "file_size": 48409990,
+        "architecture": "arm64-v8a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "skz-connect-v1.0.29",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/skz-connect-v1.0.29"
+  },
+  "app-battery-tools": {
+    "source_repository": "OneUI-Mods/app-battery-tools",
+    "source_release_id": 498025779,
+    "source_tag": "v0.9.22",
+    "source_published_at": "2026-12-26T04:09:01Z",
+    "synced_at": "2026-12-26T04:15:15.016597+00:00",
+    "assets": [
+      {
+        "source_asset_id": 944365719,
+        "filename": "AppBatteryTools-0.9.22-release.apk",
+        "original_filename": "AppBatteryTools-0.9.22-release.apk",
+        "sha256": "e67cc0a6cbce161fde36a9a7bd9c6fb9df348c61882beef6831171d7f0ca5cec",
+        "file_size": 2365385,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "app-battery-tools-v0.9.22",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/app-battery-tools-v0.9.22"
+  },
+  "appsync": {
+    "source_repository": "SEAL300/appsync",
+    "source_release_id": 498020837,
+    "source_tag": "v2",
+    "source_published_at": "2026-12-26T04:03:01Z",
+    "synced_at": "2026-12-26T04:15:20.385563+00:00",
+    "assets": [
+      {
+        "source_asset_id": 944338835,
+        "filename": "com.appsync.app_v2.apk",
+        "original_filename": "com.appsync.app_v2.apk",
+        "sha256": "10e67f7e287756ca01272b0ad0dc005b72ce803f3864b07aa1607a1253445a8c",
+        "file_size": 18904741,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "appsync-v2",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/appsync-v2"
+  },
+  "agy-deskrelay": {
+    "source_repository": "ContextOverflow-io/AGY-DeskRelay",
+    "source_release_id": 497943866,
+    "source_tag": "v2.4.0",
+    "source_published_at": "2026-12-26T02:08:02Z",
+    "synced_at": "2026-12-26T04:15:25.573211+00:00",
+    "assets": [
+      {
+        "source_asset_id": 943933025,
+        "filename": "AGY-DeskRelay-v2.4.0-android-release.apk",
+        "original_filename": "AGY-DeskRelay-v2.4.0-android-release.apk",
+        "sha256": "cce6aed87a88895cdc9200b2a9c3f1130307ea6ad20b17a5276dd94346b07c57",
+        "file_size": 15205131,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "agy-deskrelay-v2.4.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/agy-deskrelay-v2.4.0"
+  },
+  "bravia-key-remap": {
+    "source_repository": "aud-sin/bravia-key-remap",
+    "source_release_id": 494830126,
+    "source_tag": "v1.0.0",
+    "source_published_at": "2026-12-23T15:48:25Z",
+    "synced_at": "2026-12-26T04:15:31.908330+00:00",
+    "assets": [
+      {
+        "source_asset_id": 928907969,
+        "filename": "BRAVIA-Video-Key-v1.0.apk",
+        "original_filename": "BRAVIA-Video-Key-v1.0.apk",
+        "sha256": "1b9acb5696f85b3689a82edf599d1b927e564f585eb2c9f7a53a5d786e13080a",
+        "file_size": 25447,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "bravia-key-remap-v1.0.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/bravia-key-remap-v1.0.0"
+  },
+  "signalguard-s24": {
+    "source_repository": "4NTx/SignalGuard-S24",
+    "source_release_id": 498029411,
+    "source_tag": "v1.3.0",
+    "source_published_at": "2026-12-26T04:14:46Z",
+    "synced_at": "2026-12-26T04:15:37.061173+00:00",
+    "assets": [
+      {
+        "source_asset_id": 944386860,
+        "filename": "SignalGuard-S24-v1.3.0-release.apk",
+        "original_filename": "SignalGuard-S24-v1.3.0-release.apk",
+        "sha256": "ecae4f98fc9bae590c1b02bf1861a8206ec3e89205870ba58680997f3a0da776",
+        "file_size": 3005884,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "signalguard-s24-v1.3.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/signalguard-s24-v1.3.0"
+  },
+  "pixel-ims": {
+    "source_repository": "PandaSL2/Pixel-IMS",
+    "source_release_id": 497992831,
+    "source_tag": "v1.2.0",
+    "source_published_at": "2026-12-26T03:20:00Z",
+    "synced_at": "2026-12-26T04:15:41.041322+00:00",
+    "assets": [
+      {
+        "source_asset_id": 944191075,
+        "filename": "Pixel-IMS-v1.2.0.apk",
+        "original_filename": "Pixel-IMS-v1.2.0.apk",
+        "sha256": "7ec8efa81c24afe4fcc3d89e604b0a3bd31ff06036ba94b2d4b44ee4bf0992c0",
+        "file_size": 1920141,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "pixel-ims-v1.2.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/pixel-ims-v1.2.0"
+  },
+  "vigil": {
+    "source_repository": "qhsailing/vigil",
+    "source_release_id": 498022391,
+    "source_tag": "v1.4.5",
+    "source_published_at": "2026-12-26T04:03:50Z",
+    "synced_at": "2026-12-26T04:15:45.867642+00:00",
+    "assets": [
+      {
+        "source_asset_id": 944346890,
+        "filename": "Vigil.apk",
+        "original_filename": "Vigil.apk",
+        "sha256": "19a338967f67a2813576a8c749eb6d625e0995841594b87736e7fdf28ba1448b",
+        "file_size": 2855842,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "vigil-v1.4.5",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/vigil-v1.4.5"
+  },
+  "tvoverlay": {
+    "source_repository": "ac523279673/TVOverlay",
+    "source_release_id": 498018772,
+    "source_tag": "v2.0.1",
+    "source_published_at": "2026-12-26T03:58:22Z",
+    "synced_at": "2026-12-26T04:15:49.962879+00:00",
+    "assets": [
+      {
+        "source_asset_id": 944327574,
+        "filename": "TVOverlay-2.0.1.apk",
+        "original_filename": "TVOverlay-2.0.1.apk",
+        "sha256": "919d5a8f0c3e2c91f1fa4d4dce2f58cf7aa7c6e9ee7939d6bdfe751b12497d3c",
+        "file_size": 2948687,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "tvoverlay-v2.0.1",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/tvoverlay-v2.0.1"
+  },
+  "mobile": {
+    "source_repository": "amkoval/mobile",
+    "source_release_id": 498029566,
+    "source_tag": "phone-guitar-android-latest",
+    "source_published_at": "2026-12-26T04:15:00Z",
+    "synced_at": "2026-12-26T04:16:23.899180+00:00",
+    "assets": [
+      {
+        "source_asset_id": 944387945,
+        "filename": "phone-guitar-14.apk",
+        "original_filename": "phone-guitar-14.apk",
+        "sha256": "2323c7c9b85edb2c1359a3cb8260590a14634408e25c14dc6e826e810c55a173",
+        "file_size": 19349983,
+        "architecture": "arm64-v8a, x86_64"
+      },
+      {
+        "source_asset_id": 944387724,
+        "filename": "phone-guitar.apk",
+        "original_filename": "phone-guitar.apk",
+        "sha256": "2323c7c9b85edb2c1359a3cb8260590a14634408e25c14dc6e826e810c55a173",
+        "file_size": 19349983,
+        "architecture": "arm64-v8a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "mobile-phone-guitar-android-latest",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/mobile-phone-guitar-android-latest"
+  },
+  "handset-store": {
+    "source_repository": "sunraku-dev7/handset-store",
+    "source_release_id": 498019148,
+    "source_tag": "v2.0.0",
+    "source_published_at": "2026-12-26T03:58:57Z",
+    "synced_at": "2026-12-26T04:16:28.335512+00:00",
+    "assets": [
+      {
+        "source_asset_id": 944329575,
+        "filename": "handset-store-v2.0.0.apk",
+        "original_filename": "handset-store-v2.0.0.apk",
+        "sha256": "3d568d12bfce0847d8145fff7b2903e03a0531922dea5a44bd8a2f2ea43aa7ac",
+        "file_size": 3655092,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "handset-store-v2.0.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/handset-store-v2.0.0"
+  },
+  "modpack-optimization-assistant": {
+    "source_repository": "dspqle/Modpack-Optimization-Assistant",
+    "source_release_id": 498027443,
+    "source_tag": "beta",
+    "source_published_at": "2026-12-26T04:11:48Z",
+    "synced_at": "2026-12-26T04:16:32.944799+00:00",
+    "assets": [
+      {
+        "source_asset_id": 944375592,
+        "filename": "_1.1-beta.apk",
+        "original_filename": "_1.1-beta.apk",
+        "sha256": "d82980c7ec74cd4c69b3bb29a40458157ce4b538847c487bfe696f05004596b5",
+        "file_size": 3316308,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "modpack-optimization-assistant-beta",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/modpack-optimization-assistant-beta"
   }
 }
