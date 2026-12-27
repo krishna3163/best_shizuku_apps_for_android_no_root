@@ -1976,16 +1976,16 @@ A dedicated zero-dependency terminal companion to search 500+ apps, inspect meta
 
 | App | Developer | Version | Released | APK | Upstream |
 |:---|:---|:---|:---|:---|:---|
-| ⚡ **home-assistant-tv** | cpsaul-dev | `hogar-v0.3.62` | 2026-12-16 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/home-assistant-tv-hogar-v0.3.62) | [Upstream](https://github.com/cpsaul-dev/home-assistant-tv/releases) |
-| ⚡ **access-tech-hub** | prasanththonikkuzhiyil-png | `v1.44` | 2026-12-16 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/access-tech-hub-v1.44) | [Upstream](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases) |
-| ⚡ **tv** | drauch69-cmd | `lab-latest` | 2026-12-16 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/tv-lab-latest) | [Upstream](https://github.com/drauch69-cmd/tv/releases) |
-| ⚡ **shangyin-auto** | niezhenhao | `v4.2.2` | 2026-12-16 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/shangyin-auto-v4.2.2) | [Upstream](https://github.com/niezhenhao/shangyin-auto/releases) |
-| ⚡ **JemRec** | jemcik | `1.18.2` | 2026-12-16 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/jemrec-1.18.2) | [Upstream](https://github.com/jemcik/JemRec/releases) |
-| ⚡ **edgeswitch** | tbzmike | `v1.0.14` | 2026-12-16 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/edgeswitch-v1.0.14) | [Upstream](https://github.com/tbzmike/edgeswitch/releases) |
-| ⚡ **TelemetryCleaner** | Eynnzerr | `v1.7` | 2026-12-16 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/telemetrycleaner-v1.7) | [Upstream](https://github.com/Eynnzerr/TelemetryCleaner/releases) |
-| ⚡ **CarPToCarL** | jjuugk | `v1.3.18` | 2026-12-16 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/carptocarl-v1.3.18) | [Upstream](https://github.com/jjuugk/CarPToCarL/releases) |
-| ⚡ **InputSwitch** | Timqt | `v1.8.3` | 2026-12-16 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/inputswitch-v1.8.3) | [Upstream](https://github.com/Timqt/InputSwitch/releases) |
-| ⚡ **VADOS-BUBBLE** | VADITIM | `v0.38.3` | 2026-12-16 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/vados-bubble-v0.38.3) | [Upstream](https://github.com/VADITIM/VADOS-BUBBLE/releases) |
+| ⚡ **manager** | Tintloom | `build-85` | 2026-12-27 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/manager-build-85) | [Upstream](https://github.com/Tintloom/manager/releases) |
+| ⚡ **WaveLock** | Noname24-bot | `v1.3` | 2026-12-27 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/wavelock-v1.3) | [Upstream](https://github.com/Noname24-bot/WaveLock/releases) |
+| ⚡ **xiaozhi-speaker** | John-L-CN | `v1.12.32` | 2026-12-27 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/xiaozhi-speaker-v1.12.32) | [Upstream](https://github.com/John-L-CN/xiaozhi-speaker/releases) |
+| ⚡ **UsageGuard** | xiaodong541881 | `v2.7.1` | 2026-12-27 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/usageguard-v2.7.1) | [Upstream](https://github.com/xiaodong541881/UsageGuard/releases) |
+| ⚡ **n3k0-voice-changer** | N3K0CH1 | `v5.2.0` | 2026-12-27 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/n3k0-voice-changer-v5.2.0) | [Upstream](https://github.com/N3K0CH1/n3k0-voice-changer/releases) |
+| ⚡ **GVoice-Air** | ken-0819 | `v2.0.1` | 2026-12-27 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/gvoice-air-v2.0.1) | [Upstream](https://github.com/ken-0819/GVoice-Air/releases) |
+| ⚡ **Sidekey** | Maddex712 | `v0.12.1` | 2026-12-27 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/sidekey-v0.12.1) | [Upstream](https://github.com/Maddex712/Sidekey/releases) |
+| ⚡ **display-tweaks** | Bluscream | `v0.1.0` | 2026-12-27 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/display-tweaks-v0.1.0) | [Upstream](https://github.com/Bluscream/display-tweaks/releases) |
+| ⚡ **Service-Keeper** | shaunkleyn | `v2.2.0` | 2026-12-26 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/service-keeper-v2.2.0) | [Upstream](https://github.com/shaunkleyn/Service-Keeper/releases) |
+| ⚡ **80bee-app** | Endda | `v1.8.0` | 2026-12-26 | [⬇️ Download](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/80bee-app-v1.8.0) | [Upstream](https://github.com/Endda/80bee-app/releases) |
 
 </details>
 <!-- RECENT-UPDATES-END -->
