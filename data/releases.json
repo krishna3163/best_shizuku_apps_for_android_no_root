@@ -3178,22 +3178,30 @@
   },
   "shizako": {
     "source_repository": "xm1437/Shizako",
-    "source_release_id": 499351747,
-    "source_tag": "zako4.50",
-    "source_published_at": "2026-12-27T08:53:38Z",
-    "synced_at": "2026-12-27T12:23:09.552939+00:00",
+    "source_release_id": 505683263,
+    "source_tag": "zako4.51元旦特供",
+    "source_published_at": "2026-12-31T18:03:38Z",
+    "synced_at": "2026-12-31T19:26:06.479320+00:00",
     "assets": [
       {
-        "source_asset_id": 951520648,
-        "filename": "shizako-zako4.50-release.apk",
-        "original_filename": "shizako-zako4.50-release.apk",
-        "sha256": "610aa1f5131f2e1090fc824e380db337e2e7eaba99a488911501edb5c73f6e41",
-        "file_size": 7805206,
+        "source_asset_id": 979725085,
+        "filename": "shizako-fdroid-release.apk",
+        "original_filename": "shizako-fdroid-release.apk",
+        "sha256": "8c7f600bead9616ea96d3f243a0214e80fb0e1f0bef56d915b06c2b5c544e12a",
+        "file_size": 8017217,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      },
+      {
+        "source_asset_id": 979478056,
+        "filename": "shizako-zako4.51-release.apk",
+        "original_filename": "shizako-zako4.51-release.apk",
+        "sha256": "720af5687a665fdd64ac25656341e200b32ac0bc02c342a99b77a5c468e9e14f",
+        "file_size": 8127937,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "shizako-zako4.50",
-    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/shizako-zako4.50"
+    "mirror_release_tag": "shizako-zako4.51",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/shizako-zako4.51"
   },
   "aether": {
     "source_repository": "Zhou-Shilin/Aether",
@@ -53508,5 +53516,305 @@
     ],
     "mirror_release_tag": "tws-latency-v0.3.0",
     "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/tws-latency-v0.3.0"
+  },
+  "patch-aplikasi-android": {
+    "source_repository": "Putra1996/Patch-aplikasi-android",
+    "source_release_id": 505742051,
+    "source_tag": "patch-53022679940",
+    "source_published_at": "2026-12-31T19:10:25Z",
+    "synced_at": "2026-12-31T19:24:59.632970+00:00",
+    "assets": [
+      {
+        "source_asset_id": 979756193,
+        "filename": "patched.apk",
+        "original_filename": "patched.apk",
+        "sha256": "df0e0b526986424a75077e3b925ce75d074c3c76652b783d3744fb76aa9b7095",
+        "file_size": 26226972,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "patch-aplikasi-android-patch-53022679940",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/patch-aplikasi-android-patch-53022679940"
+  },
+  "otter": {
+    "source_repository": "SoFluffyOS/otter",
+    "source_release_id": 505379863,
+    "source_tag": "v0.2.0",
+    "source_published_at": "2026-12-31T13:13:40Z",
+    "synced_at": "2026-12-31T19:25:09.043802+00:00",
+    "assets": [
+      {
+        "source_asset_id": 978143152,
+        "filename": "Otter-0.2.0.apk",
+        "original_filename": "Otter-0.2.0.apk",
+        "sha256": "3c55d7e01c244f24359456b4d9ed0c30b1185534b84e7ee694f7fc3142289c59",
+        "file_size": 19144543,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 978143153,
+        "filename": "Otter-android.apk",
+        "original_filename": "Otter-android.apk",
+        "sha256": "3c55d7e01c244f24359456b4d9ed0c30b1185534b84e7ee694f7fc3142289c59",
+        "file_size": 19144543,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "otter-v0.2.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/otter-v0.2.0"
+  },
+  "motodash": {
+    "source_repository": "sockc/MotoDash",
+    "source_release_id": 505745941,
+    "source_tag": "v0.35.0",
+    "source_published_at": "2026-12-31T19:14:28Z",
+    "synced_at": "2026-12-31T19:25:13.698329+00:00",
+    "assets": [
+      {
+        "source_asset_id": 979775112,
+        "filename": "MotoDash-v0.35.0.apk",
+        "original_filename": "MotoDash-v0.35.0.apk",
+        "sha256": "c656e6551642660e9795a3b4dbb2214e3711bf93635ede8b47e7ddc298becd50",
+        "file_size": 10171071,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "motodash-v0.35.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/motodash-v0.35.0"
+  },
+  "celsuite-p2p": {
+    "source_repository": "HenryJayZ/CelSuite_P2P",
+    "source_release_id": 505711119,
+    "source_tag": "v2612.31.2",
+    "source_published_at": "2026-12-31T18:34:18Z",
+    "synced_at": "2026-12-31T19:25:17.849264+00:00",
+    "assets": [
+      {
+        "source_asset_id": 979606792,
+        "filename": "CelSuite-P2P-v2612.31.2.apk",
+        "original_filename": "CelSuite-P2P-v2612.31.2.apk",
+        "sha256": "1f5072ba056ee7cb6a34bd3e8d17956bc03b62368b9d95a33970c23ca8e08967",
+        "file_size": 6812035,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "celsuite-p2p-v2612.31.2",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/celsuite-p2p-v2612.31.2"
+  },
+  "kuicomic": {
+    "source_repository": "lovedongkui/kuicomic",
+    "source_release_id": 505745468,
+    "source_tag": "v0.4.0",
+    "source_published_at": "2026-12-31T19:13:50Z",
+    "synced_at": "2026-12-31T19:25:34.395280+00:00",
+    "assets": [
+      {
+        "source_asset_id": 979772900,
+        "filename": "kuicomic-0.4.0-arm64-v8a.apk",
+        "original_filename": "kuicomic-0.4.0-arm64-v8a.apk",
+        "sha256": "e2a46e36cc8dc5cecec5e4bd898c66639b545d80d5d92ae6317de74c13778eb3",
+        "file_size": 7781065,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 979773125,
+        "filename": "kuicomic-0.4.0-armeabi-v7a.apk",
+        "original_filename": "kuicomic-0.4.0-armeabi-v7a.apk",
+        "sha256": "da08afa2393cde27e8b349dc58dd86c5cd8aace08a925e94f7a6940db34cbbc1",
+        "file_size": 7505196,
+        "architecture": "armeabi-v7a"
+      },
+      {
+        "source_asset_id": 979773288,
+        "filename": "kuicomic-0.4.0-universal.apk",
+        "original_filename": "kuicomic-0.4.0-universal.apk",
+        "sha256": "2c994ab1e7e1cc04e46972c244fc5ea4f6509e3eef0834df2b22c9fba4d95c34",
+        "file_size": 9751745,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      },
+      {
+        "source_asset_id": 979773463,
+        "filename": "kuicomic-0.4.0-x86_64.apk",
+        "original_filename": "kuicomic-0.4.0-x86_64.apk",
+        "sha256": "e5d2d9dd97288512cbed50ebb269c96409e6572ace7a434a5e1e2a41c6b74a0f",
+        "file_size": 7882480,
+        "architecture": "x86_64"
+      }
+    ],
+    "mirror_release_tag": "kuicomic-v0.4.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/kuicomic-v0.4.0"
+  },
+  "monsole": {
+    "source_repository": "mesflit/monsole",
+    "source_release_id": 505697315,
+    "source_tag": "v1.1.1",
+    "source_published_at": "2026-12-31T18:18:45Z",
+    "synced_at": "2026-12-31T19:25:54.514246+00:00",
+    "assets": [
+      {
+        "source_asset_id": 979541089,
+        "filename": "Monsole-v1.1.1.apk",
+        "original_filename": "Monsole-v1.1.1.apk",
+        "sha256": "5cefa142d826d7f70320598e6d2530d360c1e734c856bf1085729f370b5582a3",
+        "file_size": 10956949,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "monsole-v1.1.1",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/monsole-v1.1.1"
+  },
+  "bitlockerdroid": {
+    "source_repository": "Linoleic/BitLockerDroid",
+    "source_release_id": 505717754,
+    "source_tag": "v1.6.0",
+    "source_published_at": "2026-12-31T18:41:52Z",
+    "synced_at": "2026-12-31T19:25:58.788350+00:00",
+    "assets": [
+      {
+        "source_asset_id": 979637882,
+        "filename": "app-release.apk",
+        "original_filename": "app-release.apk",
+        "sha256": "3dd413283874d232c4ef47f90aa1231b795233e10055a2e44d968bb9fd41c7a2",
+        "file_size": 11066403,
+        "architecture": "arm64-v8a, armeabi-v7a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "bitlockerdroid-v1.6.0",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/bitlockerdroid-v1.6.0"
+  },
+  "oniidroid": {
+    "source_repository": "mytop-project/oniidroid",
+    "source_release_id": 505742545,
+    "source_tag": "oniidroid-testing",
+    "source_published_at": "2026-12-31T19:10:51Z",
+    "synced_at": "2026-12-31T19:26:27.401840+00:00",
+    "assets": [
+      {
+        "source_asset_id": 979783290,
+        "filename": "oniidroid.apk",
+        "original_filename": "oniidroid.apk",
+        "sha256": "b040817883eccfa6f05f01c9d5c8450b69c2df50f7458672a0852fb8b7547a54",
+        "file_size": 291809525,
+        "architecture": "arm64-v8a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "oniidroid-oniidroid-testing",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/oniidroid-oniidroid-testing"
+  },
+  "resdrop-screen-resolution-dpi": {
+    "source_repository": "scabarix/ResDrop-Screen-Resolution-DPI",
+    "source_release_id": 505661422,
+    "source_tag": "v1.4",
+    "source_published_at": "2026-12-31T17:40:33Z",
+    "synced_at": "2026-12-31T19:26:31.125929+00:00",
+    "assets": [
+      {
+        "source_asset_id": 979374125,
+        "filename": "ResDrop-1.4-release.apk",
+        "original_filename": "ResDrop-1.4-release.apk",
+        "sha256": "14a9984f71195184294fb5e748b8897534198946b1da98e71276da99dcd8d70e",
+        "file_size": 562512,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "resdrop-screen-resolution-dpi-v1.4",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/resdrop-screen-resolution-dpi-v1.4"
+  },
+  "yuanmeng-farm-helper": {
+    "source_repository": "JERRYYZQ/yuanmeng-farm-helper",
+    "source_release_id": 505740191,
+    "source_tag": "v1.53-pc3.3",
+    "source_published_at": "2026-12-31T19:13:34Z",
+    "synced_at": "2026-12-31T19:26:34.746938+00:00",
+    "assets": [
+      {
+        "source_asset_id": 979746371,
+        "filename": "yuanmeng-farm-helper-android-v1.53.apk",
+        "original_filename": "yuanmeng-farm-helper-android-v1.53.apk",
+        "sha256": "3236328fdda0e4b86788f1ebd92a73f0487d0eb818362eac5e7d8a6056cc5fb1",
+        "file_size": 324980,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "yuanmeng-farm-helper-v1.53-pc3.3",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/yuanmeng-farm-helper-v1.53-pc3.3"
+  },
+  "idledeck": {
+    "source_repository": "pannpanns/IdleDeck",
+    "source_release_id": 505654297,
+    "source_tag": "v0.12.2",
+    "source_published_at": "2026-12-31T17:33:11Z",
+    "synced_at": "2026-12-31T19:26:47.439372+00:00",
+    "assets": [
+      {
+        "source_asset_id": 979596057,
+        "filename": "IdleDeck-Android-1.1.10.apk",
+        "original_filename": "IdleDeck-Android-1.1.10.apk",
+        "sha256": "bde530af189c611c3cd6c45cb80b790813bbf61aa1fb914e025b3c01fb24d8ac",
+        "file_size": 213469,
+        "architecture": "unknown"
+      },
+      {
+        "source_asset_id": 979636414,
+        "filename": "IdleDeck-Android-1.1.11.apk",
+        "original_filename": "IdleDeck-Android-1.1.11.apk",
+        "sha256": "ce6076dc8f183a847df659092254284ed1e6c1181d48276e9b104415435b7fee",
+        "file_size": 213466,
+        "architecture": "unknown"
+      },
+      {
+        "source_asset_id": 979351872,
+        "filename": "IdleDeck-Android-1.1.6.apk",
+        "original_filename": "IdleDeck-Android-1.1.6.apk",
+        "sha256": "54db400d1b1efa6eb0a4212f52853e84e7f94f802a7a53e3c448bf089a7ba809",
+        "file_size": 213468,
+        "architecture": "unknown"
+      },
+      {
+        "source_asset_id": 979483869,
+        "filename": "IdleDeck-Android-1.1.7.apk",
+        "original_filename": "IdleDeck-Android-1.1.7.apk",
+        "sha256": "5ca9c87ce18436e449ca65aa47605cce01a6528ad28ba8f2c40ece505a765ecb",
+        "file_size": 213466,
+        "architecture": "unknown"
+      },
+      {
+        "source_asset_id": 979533095,
+        "filename": "IdleDeck-Android-1.1.8.apk",
+        "original_filename": "IdleDeck-Android-1.1.8.apk",
+        "sha256": "9156c94f90e335bc5588e80d2036c07cee8b4ac695e5120347ec9d7bc4208d82",
+        "file_size": 213469,
+        "architecture": "unknown"
+      },
+      {
+        "source_asset_id": 979560555,
+        "filename": "IdleDeck-Android-1.1.9.apk",
+        "original_filename": "IdleDeck-Android-1.1.9.apk",
+        "sha256": "795022aa00c033bfa864ccccae2c65e44ffe41a92ee46e08a89e5d25dc7fc23e",
+        "file_size": 213466,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "idledeck-v0.12.2",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/idledeck-v0.12.2"
+  },
+  "forcemute": {
+    "source_repository": "sush667/ForceMute",
+    "source_release_id": 505748692,
+    "source_tag": "v0.2.7",
+    "source_published_at": "2026-12-31T19:17:55Z",
+    "synced_at": "2026-12-31T19:26:51.636184+00:00",
+    "assets": [
+      {
+        "source_asset_id": 979788066,
+        "filename": "ForceMute-0.2.7.apk",
+        "original_filename": "ForceMute-0.2.7.apk",
+        "sha256": "de82b2b6d000c75e141570b8d4e52ae14c00e3f942d464568396dd22af06c6cf",
+        "file_size": 7043931,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "forcemute-v0.2.7",
+    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/forcemute-v0.2.7"
   }
 }
